@@ -46,7 +46,7 @@ const PUNTOS: Punto[] = [
   <ol class="specs__grid">
     {PUNTOS.map((p, i) => (
       <li class="spec">
-        <span class="spec__n">{String(i + 1).padStart(2, '0')}</span>
+        <span class="spec__n" aria-hidden="true"></span>
         <h3>{p.titulo}</h3>
         <p>{p.desc}</p>
       </li>

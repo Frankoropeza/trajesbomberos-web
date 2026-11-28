@@ -8,7 +8,7 @@ const { stats } = Astro.props as Props;
 <ul class="sr">
   {stats.map((s) => (
     <li class="sr__item">
-      <span class="sr__n">{s.n}</span>
+      <span class="sr__n" aria-hidden="true"></span>
       <span class="sr__label">{s.label}</span>
       {s.note && <span class="sr__note">{s.note}</span>}
     </li>

@@ -39,7 +39,7 @@ const ERRORES: Error[] = [
   {ERRORES.map((e, i) => (
     <li class="mistake">
       <div class="mistake__error">
-        <span class="mistake__n">{String(i + 1).padStart(2, '0')}</span>
+        <span class="mistake__n" aria-hidden="true"></span>
         <h3>{e.error}</h3>
       </div>
       <p class="mistake__realidad">{e.realidad}</p>

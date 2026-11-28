@@ -5,7 +5,6 @@ import { responsive, SIZES } from '@lib/img';
 // desempeño real (las barreras, no el exterior que se ve).
 // Cero marcas afirmadas como propias: son referencia de material.
 interface Capa {
-  n: string;
   nombre: string;
   ingles: string;
   funcion: string;
@@ -14,25 +13,19 @@ interface Capa {
 }
 
 const CAPAS: Capa[] = [
-  {
-    n: '01',
-    nombre: 'Capa exterior',
+  { nombre: 'Capa exterior',
     ingles: 'Outer shell',
     funcion: 'Resiste flama, abrasión y desgarre. Es la que se ve y la que define el color, pero no es donde vive la mayor parte de la protección térmica.',
     materiales: ['PBI Matrix', 'PBI Max', 'Nomex · Kevlar', 'Armor AP', 'Kombat Flex'],
     dato: 'Se especifica en oz/yd²: a menor gramaje, menos peso y menos resistencia mecánica.',
   },
-  {
-    n: '02',
-    nombre: 'Barrera de humedad',
+  { nombre: 'Barrera de humedad',
     ingles: 'Moisture barrier',
     funcion: 'Impide el paso de agua, vapor a alta temperatura y contaminantes líquidos hacia adentro, dejando salir el sudor en forma de vapor.',
     materiales: ['GORE CROSSTECH', 'CROSSTECH Black', 'STEDAIR 4000', 'STEDAIR 3000'],
     dato: 'Es la capa que más se degrada con lavado incorrecto: la lavadora de carga superior está prohibida.',
   },
-  {
-    n: '03',
-    nombre: 'Barrera térmica',
+  { nombre: 'Barrera térmica',
     ingles: 'Thermal liner',
     funcion: 'Aísla del calor por conducción y radiación. Aquí se define la mayor parte del TPP del conjunto.',
     materiales: ['Caldura', 'Caldura Elite', 'Quantum3D', 'Glide Ice'],
@@ -55,7 +48,7 @@ const CAPAS: Capa[] = [
     {CAPAS.map((c) => (
       <li class="layer">
         <div class="layer__head">
-          <span class="layer__n">{c.n}</span>
+          <span class="layer__n" aria-hidden="true"></span>
           <div>
             <h3>{c.nombre}</h3>
             <span class="layer__en">{c.ingles}</span>

@@ -9,7 +9,7 @@ const { pasos } = Astro.props;
 <ol class="steps-grid">
   {pasos.map((p, i) => (
     <li class="step">
-      <span class="step__num">{String(i + 1).padStart(2, '0')}</span>
+      <span class="step__num" aria-hidden="true"></span>
       <h3>{p.title}</h3>
       <p>{p.desc}</p>
     </li>

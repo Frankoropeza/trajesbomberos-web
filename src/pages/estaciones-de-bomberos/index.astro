@@ -248,7 +248,7 @@ const cta: CtaPreset = {
       <ol class="metodo">
         {metodo.map((m, i) => (
           <li class="metodo__item">
-            <span class="metodo__num">{String(i + 1).padStart(2, '0')}</span>
+            <span class="metodo__num" aria-hidden="true"></span>
             <h3>{m.t}</h3>
             <p>{m.d}</p>
           </li>

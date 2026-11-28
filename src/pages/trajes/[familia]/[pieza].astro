@@ -204,7 +204,7 @@ const pageIndex = [
             {pz.errores.map((e, i) => (
               <li class="err__item">
                 <div class="err__head">
-                  <span class="err__n">{String(i + 1).padStart(2, '0')}</span>
+                  <span class="err__n" aria-hidden="true"></span>
                   <h3>{e.error}</h3>
                 </div>
                 <p>{e.realidad}</p>
