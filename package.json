@@ -8,7 +8,7 @@
     "build": "astro check && astro build",
     "preview": "astro preview",
     "check": "astro check",
-    "postbuild": "node scripts/check-dist-content.mjs"
+    "postbuild": "node scripts/build-id.mjs && node scripts/check-dist-content.mjs"
   },
   "dependencies": {
     "@astrojs/mdx": "^6.0.0",
