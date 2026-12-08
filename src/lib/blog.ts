@@ -10,9 +10,18 @@ import { BLOG_CATEGORIES, blogCategoria } from '@config/site';
 export type Post = CollectionEntry<'articulos'>;
 
 /** Todos los artículos publicados, del más reciente al más viejo. */
+// COD-08: el trabajo por URL se hace una vez. getPosts() lo llaman el molde del
+// artículo, el ranking de relacionadas y la barra, así que sin memoizar la
+// colección se recorría y ordenaba en cada uno de los renders.
+let _posts: Promise<Post[]> | null = null;
+
 export async function getPosts(): Promise<Post[]> {
-  const posts = await getCollection('articulos', ({ data }) => !data.draft);
-  return posts.sort((a, b) => b.data.fecha.valueOf() - a.data.fecha.valueOf());
+  if (!_posts) {
+    _posts = getCollection('articulos', ({ data }) => !data.draft).then((posts) =>
+      posts.sort((a, b) => b.data.fecha.valueOf() - a.data.fecha.valueOf()),
+    );
+  }
+  return _posts;
 }
 
 /** Artículos de una categoría, ya ordenados. */

@@ -25,6 +25,8 @@ interface Props extends SchemaInput {
   keywords?: readonly string[];                   // tripleta propia de la página
   menuItems?: { label: string; href: string }[];  // franja de secciones de ESTA página
   menuCta?: { label: string; mensaje: string };     // botón WhatsApp de esa franja (opcional)
+  /** Celda de conversión interna de la franja (DIS-10 + CNV-05). */
+  menuCtaInterno?: { label: string; href: string };
   heroImage?: { src: string; alt: string };  // en desuso: el hero es de color sólido en todo el sitio (2026-09-29)
   ogImage?: string;
   footerCta?: { title: string; text?: string; secondary?: { label: string; href: string } };
@@ -51,6 +53,7 @@ const {
   keywords,
   menuItems,
   menuCta,
+  menuCtaInterno,
   product,
   collection,
   estaciones,
@@ -104,7 +107,7 @@ const crumbs = [
     solid
   ><slot name="hero-badge" slot="badge" /></Hero>
 
-  <SectionMenu items={menuItems} cta={menuCta} />
+  <SectionMenu items={menuItems} cta={menuCta} ctaInterno={menuCtaInterno} />
 
   <slot />
 </BaseLayout>
