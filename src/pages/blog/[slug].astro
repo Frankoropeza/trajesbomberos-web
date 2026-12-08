@@ -6,15 +6,65 @@
 import type { GetStaticPaths } from 'astro';
 import PostLayout from '@layouts/PostLayout.astro';
 import { faqsDePost, getPosts, readingTime, relatedPosts, sinSeccionFaq } from '@lib/blog';
+import { FAQ_GENERAL, completarFaq } from '@lib/faq-general';
+
 
 export const getStaticPaths = (async () => {
   const posts = await getPosts();
+
+  /**
+   * Generales que un artículo concreto YA responde con sus propias palabras.
+   * Comparar el texto de la pregunta no basta: «¿Qué norma de producto aplica
+   * hoy al traje estructural?» y «¿Cuál es la norma vigente para trajes de
+   * bombero?» son la misma duda escrita distinto, y el módulo las publicaba
+   * juntas. La clave es el id del artículo; el valor, la pregunta general que
+   * se salta. Al saltarla, completarFaq sigue bajando por el banco hasta 8.
+   * Va DENTRO de getStaticPaths: Astro extrae esta función a su propio módulo
+   * y no ve las constantes del frontmatter.
+   */
+  const YA_RESPONDIDAS: Record<string, string[]> = {
+    'como-elegir-traje-para-bomberos': [
+      '¿Cuál es la norma vigente para trajes de bombero?',
+      '¿Qué diferencia hay entre un traje de brigadista y uno estructural?',
+    ],
+    'licitacion-trajes-bomberos-expediente': ['¿Cuál es la norma vigente para trajes de bombero?'],
+    'traje-estructural-o-brigadista': [
+      '¿Cuál es la norma vigente para trajes de bombero?',
+      '¿Qué diferencia hay entre un traje de brigadista y uno estructural?',
+    ],
+    'nfpa-1970-que-cambio': [
+      '¿Cuál es la norma vigente para trajes de bombero?',
+      // El artículo ya responde «¿La NFPA es obligatoria en México?».
+      '¿La ley mexicana obliga a comprar equipo certificado NFPA?',
+    ],
+    'traje-aluminizado-aproximacion-vs-entrada': ['¿La ley mexicana obliga a comprar equipo certificado NFPA?'],
+    'como-leer-la-etiqueta-traje-de-bombero': ['¿Cuál es la norma vigente para trajes de bombero?'],
+  };
+
+  // Una pregunta mal escrita aquí no excluiría nada y la repetición volvería
+  // sin avisar.
+  for (const [id, preguntas] of Object.entries(YA_RESPONDIDAS)) {
+    for (const pregunta of preguntas) {
+      if (!FAQ_GENERAL.some((general) => general.q === pregunta)) {
+        throw new Error(`YA_RESPONDIDAS[${id}]: «${pregunta}» no está en el banco general.`);
+      }
+    }
+    if (!posts.some((post) => post.id === id)) {
+      throw new Error(`YA_RESPONDIDAS: no existe el artículo «${id}».`);
+    }
+  }
 
   // COD-08: el trabajo por URL se hace AQUÍ, una vez: las preguntas del cuerpo,
   // los minutos de lectura, el ranking de relacionadas y el cuerpo ya sin la
   // sección de preguntas (que ahora pinta el módulo con formulario).
   return Promise.all(posts.map(async (post) => {
-    const faqs = faqsDePost(post.body ?? '');
+    // CNV-07: las preguntas del cuerpo se completan a 8 con las generales que
+    // publica la portada. Mismo arreglo para el módulo visible y el FAQPage.
+    const faqs = completarFaq(
+      faqsDePost(post.body ?? ''),
+      8,
+      FAQ_GENERAL.filter((general) => !(YA_RESPONDIDAS[post.id] ?? []).includes(general.q)),
+    );
     const ranking = await relatedPosts(post, Number.POSITIVE_INFINITY);
     return {
       params: { slug: post.id },
