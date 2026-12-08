@@ -5,13 +5,30 @@
 // homologados (mismo criterio que /trajes/[slug].astro).
 import type { GetStaticPaths } from 'astro';
 import PostLayout from '@layouts/PostLayout.astro';
-import { getPosts } from '@lib/blog';
+import { faqsDePost, getPosts, readingTime, relatedPosts, sinSeccionFaq } from '@lib/blog';
 
 export const getStaticPaths = (async () => {
   const posts = await getPosts();
-  return posts.map((post) => ({ params: { slug: post.id }, props: { post } }));
+
+  // COD-08: el trabajo por URL se hace AQUÍ, una vez: las preguntas del cuerpo,
+  // los minutos de lectura, el ranking de relacionadas y el cuerpo ya sin la
+  // sección de preguntas (que ahora pinta el módulo con formulario).
+  return Promise.all(posts.map(async (post) => {
+    const faqs = faqsDePost(post.body ?? '');
+    const ranking = await relatedPosts(post, Number.POSITIVE_INFINITY);
+    return {
+      params: { slug: post.id },
+      props: {
+        post,
+        faqs,
+        lectura: readingTime(post.body ?? ''),
+        ranking,
+        cuerpoSinFaq: sinSeccionFaq(post.body ?? ''),
+      },
+    };
+  }));
 }) satisfies GetStaticPaths;
 
-const { post } = Astro.props;
+const { post, faqs, lectura, ranking, cuerpoSinFaq } = Astro.props;
 ---
-<PostLayout post={post} />
+<PostLayout post={post} faqs={faqs} lectura={lectura} ranking={ranking} cuerpoSinFaq={cuerpoSinFaq} />

@@ -154,7 +154,9 @@ th { font-family: var(--font-display); }
 /* --- Retícula contenido + sidebar (compartida L3 y blog) ---- */
 .layout-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 280px;
+  /* DIS-22: la barra mide 20–24rem; con 280 px fijos la columna de lectura
+     quedaba más ancha de lo que pide la medida y la barra, más estrecha. */
+  grid-template-columns: minmax(0, 1fr) clamp(20rem, 24vw, 24rem);
   gap: clamp(2rem, 4vw, 4rem);
   align-items: start;
 }

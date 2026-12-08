@@ -51,6 +51,8 @@ export interface Tipo {
 }
 
 export interface Modelo {
+  fuenteFabricante?: string;
+  usoDeclarado?: string;
   id: string;
   /** SEO propio (≤ 60 / 130–160 car.). Si falta, la plantilla lo compone. */
   title?: string;

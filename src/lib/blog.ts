@@ -213,3 +213,13 @@ export function faqsDePost(body = ''): { q: string; a: string }[] {
     a: tipografia(sinMarkdown(a)),
   }));
 }
+
+/**
+ * El cuerpo del artículo SIN su sección «## Preguntas frecuentes».
+ * Las preguntas se publican una sola vez, en el módulo con formulario
+ * (CNV-07); dejarlas también en el cuerpo las duplicaba en la página y en el
+ * FAQPage. La fuente sigue siendo el Markdown: no hay que mover nada a mano.
+ */
+export function sinSeccionFaq(body = ''): string {
+  return body.replace(/^## Preguntas frecuentes[^\n]*\n[\s\S]*?(?=^## |(?![\s\S]))/m, '');
+}

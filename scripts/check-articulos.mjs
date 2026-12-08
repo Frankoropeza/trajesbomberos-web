@@ -9,7 +9,7 @@
 // ============================================================================
 import fs from 'node:fs';
 import path from 'node:path';
-import { analizarArticulo, claveFaqDominante, medidaLectura, partir, PERFILES } from './lib/con07.mjs';
+import { analizarArticulo, medidaLectura, partir, PERFILES } from './lib/con07.mjs';
 
 const DIR = 'src/content/articulos';
 
@@ -20,16 +20,35 @@ if (!fs.existsSync(DIR)) {
 
 const archivos = fs.readdirSync(DIR).filter((f) => f.endsWith('.mdx') || f.endsWith('.md'));
 const fuentes = archivos.map((f) => fs.readFileSync(path.join(DIR, f), 'utf8'));
-const claveFaq = claveFaqDominante(fuentes.map((raw) => partir(raw)?.fm ?? ''));
+// Este sitio guarda las preguntas en el CUERPO, bajo «## Preguntas frecuentes»
+// (las lee src/lib/blog.ts → faqsDePost), no en el frontmatter. Y su esquema
+// llama `imagen` y `fecha` a lo que la plantilla llama heroImage y pubDate.
+const CLAVES_SITIO = ['title:', 'description:', 'imagen:', 'fecha:'];
+const sinSeccionFaq = (raw) => raw.replace(/^## Preguntas frecuentes[^\n]*\n[\s\S]*?(?=^## |(?![\s\S]))/m, '');
+
+const preguntasEnCuerpo = (cuerpo) => {
+  const m = cuerpo.match(/^## Preguntas frecuentes[^\n]*\n([\s\S]*?)(?=^## |(?![\s\S]))/m);
+  return m ? [...m[1].matchAll(/^\*\*(¿[^\n]+?)\*\*/gm)].length : 0;
+};
 
 const fallos = [];
 let revisados = 0;
 
 archivos.forEach((f, i) => {
-  const { borrador, problemas } = analizarArticulo(fuentes[i], { claveFaq });
+  const partes = partir(fuentes[i]);
+  const { borrador, problemas } = analizarArticulo(sinSeccionFaq(fuentes[i]), {
+    ...PERFILES.gate,
+    clavesFrontmatter: CLAVES_SITIO,
+    // Las preguntas no están en el frontmatter: se cuentan en el cuerpo y se
+    // retira el aviso que el módulo compartido emite por no encontrarlas.
+    claveFaq: 'question',
+  });
+  const faqsCuerpo = partes ? preguntasEnCuerpo(partes.cuerpo) : 0;
+  const sinAviso = (problemas ?? []).filter((x) => !/preguntas en faqs/.test(x));
+  if (faqsCuerpo < 8) sinAviso.push(`${faqsCuerpo} preguntas en «## Preguntas frecuentes» (mínimo 8)`);
   if (borrador) return;
   revisados++;
-  if (problemas.length) fallos.push(`  ${f} — ${problemas.join('; ')}`);
+  if (sinAviso.length) fallos.push(`  ${f} — ${sinAviso.join('; ')}`);
 });
 
 // Medida de lectura: el CSS global debe acotar el texto corrido (WCAG 2.2 SC 1.4.8).

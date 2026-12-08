@@ -33,16 +33,28 @@ import {
 
 interface Props {
   post: Post;
+  /** Preguntas del cuerpo, extraídas por la ruta (COD-08). */
+  faqs?: { q: string; a: string }[];
+  /** Minutos de lectura del cuerpo. */
+  lectura?: number;
+  /** Ranking completo de relacionadas, calculado por la ruta. */
+  ranking?: Post[];
+  /** Cuerpo sin la sección «## Preguntas frecuentes»: esas preguntas las pinta
+   *  el módulo con formulario, una sola vez (CNV-07). */
+  cuerpoSinFaq?: string;
 }
-const { post } = Astro.props;
+const { post, faqs: faqsProp, lectura: lecturaProp, ranking: rankingProp, cuerpoSinFaq } = Astro.props;
 // Guías de compra institucional que cierran con el directorio de estaciones (B2B).
 const ENLACE_DIRECTORIO_POSTS = new Set(['licitacion-trajes-bomberos-expediente', 'equipar-bomberos-voluntarios-compra-por-pieza', 'equipo-de-bombero-completo', 'cuanto-cuesta-un-traje-de-bombero', 'vida-util-traje-bombero-nfpa-1850', 'nfpa-1970-que-cambio']);
 const d = post.data;
 
+// El cuerpo ya viene sin la sección de preguntas: la quita el plugin de remark
+// (src/lib/remark-sin-faq.mjs), porque render() ignora un `body` modificado a
+// mano. Las preguntas se pintan una sola vez, en el módulo con formulario.
 const { Content, headings } = await render(post);
 const path = postUrl(post);
 const url = new URL(path, SITE.url).href;
-const lectura = readingTime(post.body);
+const lectura = lecturaProp ?? readingTime(post.body);
 const palabras = wordCount(post.body);
 const cat = blogCategoria(d.categoria);
 // Enlazado interno: el sidebar («Más guías de {categoría}») y el
@@ -53,7 +65,7 @@ const cat = blogCategoria(d.categoria);
 // final toma las 4 siguientes del ranking de `relatedPosts`.
 // DECISIÓN DE FRANK (2026-09-29): el módulo final son 4 fichas en
 // una fila de 4 (como TileGrid del index). No volver a 3 por fila.
-const ranking = await relatedPosts(post, Number.POSITIVE_INFINITY);
+const ranking = rankingProp ?? (await relatedPosts(post, Number.POSITIVE_INFINITY));
 const relacionadosSidebar = ranking.slice(0, 3);
 const mismaCategoria = (await getPosts()).filter(
   (p) => p.id !== post.id && p.data.categoria === d.categoria,
@@ -85,7 +97,7 @@ const heroMeta = d.meta.length
   ? d.meta
   : [categoriaNombre(d.categoria), `${lectura} min de lectura`];
 
-const faqs = faqsDePost(post.body);
+const faqs = faqsProp ?? faqsDePost(post.body);
 
 const article = {
   headline: d.title,
@@ -206,7 +218,7 @@ const article = {
           title="Artículos relacionados"
           description={cat ? cat.desc : undefined}
         />
-        <ul class="reticula related-grid" role="list" data-post-grid>
+        <ul class="reticula" role="list" data-post-grid>
           {relacionados.map((p, i) => (
             <li><PostCard
               href={postUrl(p)}
@@ -288,11 +300,9 @@ const article = {
   .post__author p { margin: 0.35rem 0; }
   .post__author-name { color: var(--color-dark); font-weight: 800; }
   .post__author a { display: inline-block; margin-top: 0.35rem; color: var(--color-primary); font-weight: 800; text-decoration: none; }
-  .related-grid { display: grid; grid-template-columns: 1fr; gap: var(--gap-grid); }
   /* Relacionados: 4 fichas en fila de 4 (decisión de Frank 2026-09-29),
      mismos cortes que TileGrid del index. El listado del blog sigue en 3. */
   @media (min-width: 640px) { .related-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-  @media (min-width: 1024px) { .related-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }}
 
   .volver { margin: 2.2rem 0 0; }
   .volver a { font-weight: 800; text-decoration: none; }
