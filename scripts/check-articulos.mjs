@@ -45,7 +45,10 @@ archivos.forEach((f, i) => {
   });
   const faqsCuerpo = partes ? preguntasEnCuerpo(partes.cuerpo) : 0;
   const sinAviso = (problemas ?? []).filter((x) => !/preguntas en faqs/.test(x));
-  if (faqsCuerpo < 8) sinAviso.push(`${faqsCuerpo} preguntas en «## Preguntas frecuentes» (mínimo 8)`);
+  // CON-07 pide 4 preguntas AL ARTÍCULO. El mínimo de 8 es de CNV-07 y es de
+  // la PÁGINA: el módulo completa las del cuerpo con las generales del sitio,
+  // así que exigir 8 aquí medía la regla equivocada.
+  if (faqsCuerpo < 4) sinAviso.push(`${faqsCuerpo} preguntas en «## Preguntas frecuentes» (mínimo 4)`);
   if (borrador) return;
   revisados++;
   if (sinAviso.length) fallos.push(`  ${f} — ${sinAviso.join('; ')}`);
