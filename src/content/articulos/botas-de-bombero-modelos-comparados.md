@@ -18,7 +18,13 @@ imagenAlt: "Botas de hule estructurales, bota de piel estructural y botas forest
 productos: ["/botas/", "/botas/romak-workman-fire/", "/botas/skold-workman/", "/botas/croydon-filtrex/", "/botas/romak-fire-ranger-bota/", "/botas/strongfire-bota-forestal/", "/botas/bota-de-hule-estructural/", "/botas/bota-de-piel-estructural/"]
 ---
 
-Las botas de bombero protegen mientras conservan estabilidad, talla y traslape con el pantalón. Primero define si el trabajo es estructural o forestal; después revisa modelo, planta, puntera, entresuela y documentación publicada.
+Las botas de bombero protegen mientras conservan estabilidad, talla y traslape con el pantalón. Primero define si el trabajo es estructural o forestal; después revisa modelo, planta, **puntera**, entresuela y documentación publicada.
+
+> **En corto**
+> - Primero se define si el trabajo es **estructural o forestal**; después se compara modelo.
+> - Lo que protege es el conjunto: planta, puntera, entresuela y **traslape con el pantalón**.
+> - La **talla** decide la marcha: una bota que no ajusta cansa y expone.
+> - La comparación usa la **configuración declarada** donde existe ficha; cuando no la hay, se dice.
 
 ## Comparativa por modelo
 
@@ -30,29 +36,29 @@ Las botas de bombero protegen mientras conservan estabilidad, talla y traslape c
 | [Romak Fire Ranger](/botas/romak-fire-ranger-bota/) | Forestal | no publicado | sin ficha disponible | pedir documentación |
 | [Strong Fire](/botas/strongfire-bota-forestal/) | Piel hidrofugada | tubo 24 cm según talla | planta Kevlar antiperforación | uso forestal declarado |
 
-Los datos de norma de la tabla se comunican con el estatus de cada fabricante. Workman Fire declara NFPA 1971, ASTM F903-10 e ISO 9001:2008 para proceso; Filtrex declara NFPA 1971 y ASTM F903-10; Sköld declara ediciones NFPA 1971-2007, NFPA 1992-2005, ASTM F2413-05 y CSA Z195-02. Esas declaraciones deben acompañarse de documentación del modelo ofrecido; no se convierten en certificación verificada por aparecer en una comparación.
+Los datos de norma de la tabla se comunican con el estatus de cada fabricante. Workman Fire declara NFPA 1971, ASTM F903-10 e ISO 9001:2008 para proceso; Filtrex declara NFPA 1971 y ASTM F903-10; Sköld declara ediciones NFPA 1971-2007, NFPA 1992-2005, ASTM F2413-05 y CSA Z195-02. Esas declaraciones deben acompañarse de documentación del **modelo** ofrecido; no se convierten en certificación verificada por aparecer en una comparación.
 
 ## Hule estructural
 
 La [bota de hule estructural](/botas/bota-de-hule-estructural/) se revisa como barrera continua con forro, puntera, entresuela y suela. No asumas componentes por la silueta: confirma la configuración del modelo y prueba movilidad con pantalón y calcetín.
 
-El hule estructural favorece una superficie continua que puede limpiarse siguiendo la instrucción aplicable; no elimina inspección de caña, unión de planta, forro ni suela. La puntera protege una zona distinta de la entresuela: una cubre dedos y la otra ayuda a limitar perforación desde la planta cuando el modelo la declara. Ninguna de las dos garantiza estabilidad si el talón se levanta, si la caña roza con la pantalonera o si la suela perdió tracción.
+El **hule estructural** favorece una superficie continua que puede limpiarse siguiendo la instrucción aplicable; no elimina inspección de caña, unión de planta, forro ni suela. La puntera protege una zona distinta de la entresuela: una cubre dedos y la otra ayuda a limitar perforación desde la planta cuando el modelo la declara. Ninguna de las dos garantiza estabilidad si el talón se levanta, si la caña roza con la pantalonera o si la suela perdió tracción.
 
 La bota de piel no se debe considerar una versión “ligera” de la de hule. Piel, agujetas, cierre, forro y membrana cambian ajuste, cuidado y respuesta al terreno. Para ataque estructural selecciona el modelo y referencia requeridos por la operación; para línea de fuego, revisa la configuración forestal. La [guía para elegir botas de bombero](/blog/como-elegir-botas-de-bombero/) explica por qué la tarea autorizada va antes de material o apariencia.
 
 ## Workman y Filtrex
 
-Workman Fire declara 33 cm y tallas mexicanas de 26 a 31 cm; Filtrex declara 13 pulgadas y tallas de 25 a 31 cm. Sköld Workman comunica equivalencia de códigos. Ninguna medida sustituye la prueba física de ambos pies.
+Los modelos **Workman** Fire declara 33 cm y tallas mexicanas de 26 a 31 cm; Filtrex declara 13 pulgadas y tallas de 25 a 31 cm. Sköld Workman comunica equivalencia de códigos. Ninguna medida sustituye la prueba física de ambos pies.
 
-La Romak Fire Workman Fire, código BOT1004, declara caucho natural hecho a mano y vulcanizado en autoclave, capellada resistente a flama y calor según fabricante. También declara espuma aislante de PU e impermeable, suela antiderrapante, puntera y entresuela de acero antiperforación. Es negra con bandas amarillas, mide 33 cm y pesa 3,520 g promedio. Las tallas mexicanas van de 26 a 31 cm. En recepción se cotejan código, talla, bandas, suela, forro y condición de caucho; después de calor, golpe o contaminante, una duda sobre puntera o entresuela obliga a separar el par para evaluación.
+La Romak Fire Workman Fire, código BOT1004, declara caucho natural hecho a mano y vulcanizado en autoclave, capellada resistente a flama y calor según fabricante. También declara espuma aislante de PU e impermeable, suela antiderrapante, puntera y **entresuela** de acero antiperforación. Es negra con bandas amarillas, mide 33 cm y pesa 3,520 g promedio. Las tallas mexicanas van de 26 a 31 cm. En recepción se cotejan código, talla, bandas, suela, forro y condición de caucho; después de calor, golpe o contaminante, una duda sobre puntera o entresuela obliga a separar el par para evaluación.
 
-La Croydon Filtrex, código BOT1002, declara caucho vulcanizado, 13 pulgadas de altura, puntera y entresuela de acero, color negro con bandas amarillas y peso promedio de 3,520 g. Sus tallas son de 25 a 31 cm y está incluida en el kit estructural Profesional. Formar parte de un kit no sustituye probar ambos pies con calcetín de trabajo, controlar el talón, revisar espacio de dedos y comprobar el solape con pantalonera. La reposición debe repetir BOT1002 y componentes aprobados, no elegir por altura o color.
+La Croydon Filtrex, código BOT1002, declara caucho vulcanizado, 13 pulgadas de altura, puntera y entresuela de acero, color negro con bandas amarillas y peso promedio de 3,520 g. Sus tallas son de 25 a 31 cm y está incluida en el kit **estructural** Profesional. Formar parte de un kit no sustituye probar ambos pies con calcetín de trabajo, controlar el talón, revisar espacio de dedos y comprobar el solape con pantalonera. La reposición debe repetir BOT1002 y componentes aprobados, no elegir por altura o color.
 
 La Sköld Workman usa el código FPBSK y declara caucho natural hecho a mano y vulcanizado en autoclave, altura de 13 pulgadas y peso de 3,150 g. Su forro combina lana ignífuga, espuma insulada y PU expandido. Incorpora protector de tobillo, puntera y entresuela de acero, cambrión metálico, tacón moldeado, suela antideslizante, plantilla de caucho acolchada 100 % algodón, cinta reflejante lateral y agarraderas. También declara cargas eléctricas ESR. FPBSK-05 a FPBSK-11 equivalen a talla mexicana 5 a 11 y estadounidense 6 a 12; confirma la equivalencia con la persona usuaria, no sólo con una conversión de tabla.
 
 ## Fire Ranger y Strong Fire
 
-Fire Ranger se presenta como bota forestal de piel con agujetas, pero su ficha no publica material, norma, medida o componentes: solicítalos antes de asignarla. Strong Fire declara piel hidrofugada de 2.0 a 2.4 mm, cierre YKK, planta Kevlar y suela de hule acrilonitrilo para alta temperatura.
+Fire Ranger se presenta como bota **forestal** de piel con agujetas, pero su ficha no publica material, norma, medida o componentes: solicítalos antes de asignarla. Strong Fire declara piel hidrofugada de 2.0 a 2.4 mm, cierre YKK, planta Kevlar y suela de hule acrilonitrilo para alta temperatura.
 
 La Fire Ranger se identifica como Romak Fire forestal de piel negra, agujetas y caña alta. Su código se confirma al cotizar y no hay norma declarada. Por eso no se le deben atribuir altura, puntera, plantilla, membrana, impermeabilidad o desempeño térmico basándose en una fotografía. Pide ficha técnica, tabla de tallas, construcción, suela, cuidados y documentación de conformidad antes de compararla con una bota estructural o con otra forestal. La prueba con caminata, escalón y pendiente sólo valida ajuste; no llena los campos técnicos ausentes.
 

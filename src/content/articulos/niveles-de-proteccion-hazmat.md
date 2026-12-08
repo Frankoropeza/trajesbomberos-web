@@ -36,13 +36,19 @@ productos:
   - "/equipo-de-respiracion-autonoma/"
 ---
 
-Los niveles de protección Hazmat indican una configuración para un riesgo químico, no el grosor ni el color de un traje. Antes de elegir nivel A, B, C o D debes identificar sustancia, concentración, posibilidad de vapor o salpicadura, oxígeno disponible, temperatura, duración y maniobra. Sin esos datos no existe una base responsable para afirmar compatibilidad.
+Los niveles de protección Hazmat indican una configuración para un riesgo químico, no el grosor ni el color de un traje. Antes de elegir **nivel** A, B, C o D debes identificar sustancia, concentración, posibilidad de vapor o salpicadura, oxígeno disponible, temperatura, duración y maniobra. Sin esos datos no existe una base responsable para afirmar compatibilidad.
 
 El [traje Hazmat](/trajes/hazmat/) se completa con respiración, guantes, botas y una secuencia de descontaminación. La respuesta comienza por controlar la escena y consultar la ficha de compatibilidad del fabricante para el agente y condiciones reales; una tabla para otra concentración o mezcla no sustituye esa revisión.
 
+> **En corto**
+> - El nivel Hazmat es una **configuración** para un riesgo químico, no el grosor de un traje.
+> - Nivel A lleva traje encapsulado con **ERA interior**; nivel B, salpicadura con ERA exterior.
+> - Nivel C exige **ambiente conocido y controlado**: sin esa condición, no aplica.
+> - El conjunto se completa con respiración, guantes, botas y una **secuencia de descontaminación**.
+
 ## El nivel es una configuración, no una prenda
 
-Una barrera corporal puede resistir un agente en una condición y fallar en otra por concentración, temperatura, duración o forma de contacto. Por eso se revisa el conjunto completo: visor, cierre, capucha, puños, guantes, botas y, si aplica, la integración con equipo de aire. También se define si el material es reutilizable o desechable, cómo se inspecciona y qué condición obliga a retirarlo.
+Una barrera corporal puede resistir un agente en una condición y fallar en otra por concentración, temperatura, duración o forma de contacto. Por eso se revisa el conjunto completo: visor, cierre, capucha, puños, guantes, botas y, si aplica, la integración con equipo de aire. También se define si el material es reutilizable o **desechable**, cómo se inspecciona y qué condición obliga a retirarlo.
 
 NFPA es referencia voluntaria en México salvo que un pliego la incorpore. Las fichas del catálogo para nivel A y B citan NFPA 1990, edición 2022, como referencia publicada; esa información se conserva por configuración y no convierte a toda prenda química en equivalente. La [NOM-002-STPS-2010](/blog/nom-002-stps-2010-equipo-para-brigadas/) orienta la dotación de brigadas por riesgo, pero no reemplaza la compatibilidad química del modelo frente al agente específico.
 
@@ -55,7 +61,7 @@ NFPA es referencia voluntaria en México salvo que un pliego la incorpore. Las f
 | C | Barrera compatible con el agente | Respirador purificador cuando el ambiente lo permite | Contaminante y concentración conocidos, con monitoreo y condición respirable | Prenda, cartuchos, sello facial, guantes y botas |
 | D | Ropa de trabajo sin barrera química especializada | No aporta protección respiratoria química | Sin riesgo químico que requiera traje Hazmat | Uniforme y EPP definido por la tarea |
 
-La tabla es una guía de decisión, no un permiso de ingreso. Si el monitoreo cambia, el oxígeno no es suficiente, se desconoce el agente o la concentración puede variar, se abandona el área y se reevalúa la configuración. Ningún nivel se escoge para “estar más protegido” sin relación con una exposición identificada.
+La tabla es una guía de decisión, no un permiso de ingreso. Si el monitoreo cambia, el oxígeno no es suficiente, se desconoce el agente o la concentración puede variar, se abandona el área y se reevalúa la **configuración**. Ningún nivel se escoge para “estar más protegido” sin relación con una exposición identificada.
 
 ## Nivel A: traje encapsulado y ERA interior
 
@@ -69,7 +75,7 @@ La prueba de presión, la colocación asistida y el retiro en el corredor de des
 
 El [traje químico nivel B](/trajes/hazmat/traje-nivel-b/) combina una barrera corporal elegida para líquido o salpicadura con ERA exterior cuando el ambiente exige aire independiente. La diferencia frente a nivel A es esencial: el ERA queda accesible, pero no encapsulado. Si existe vapor que requiere proteger también el equipo de respiración, B ya no corresponde aunque el origen visible sea un líquido.
 
-La ficha publica NFPA 1990, edición 2022, como referencia y pide definir agente, concentración, presión, temperatura, altura de salpicadura y duración. Antes de asignarlo, prueba que arnés, correas, válvulas y regulador sean accesibles y que la prenda permita agacharse y subir sin tensar costuras. Guantes y botas se especifican como parte del mismo renglón técnico, no como accesorios elegidos después.
+La ficha publica NFPA 1990, edición 2022, como referencia y pide definir agente, concentración, presión, temperatura, altura de salpicadura y duración. Antes de asignarlo, prueba que arnés, correas, válvulas y regulador sean accesibles y que la **prenda** permita agacharse y subir sin tensar costuras. Guantes y botas se especifican como parte del mismo renglón técnico, no como accesorios elegidos después.
 
 ## Nivel C: ambiente conocido y controlado
 
@@ -79,7 +85,7 @@ Nivel C no sustituye B para una primera entrada en atmósfera desconocida ni par
 
 ## Nivel D y el límite del overol desechable
 
-Nivel D describe ropa de trabajo y EPP básico cuando no existe una exposición química que requiera barrera Hazmat especializada. No ofrece protección respiratoria química ni autoriza contacto con salpicadura. Cuando una tarea sí tiene agente identificado, se revisa qué barrera y respiración requiere; no se nombra D para simplificar una decisión pendiente.
+Nivel D describe ropa de trabajo y EPP básico cuando no existe una exposición química que requiera barrera Hazmat especializada. No ofrece protección respiratoria química ni autoriza contacto con **salpicadura**. Cuando una tarea sí tiene agente identificado, se revisa qué barrera y respiración requiere; no se nombra D para simplificar una decisión pendiente.
 
 El [overol químico desechable](/trajes/hazmat/overol-quimico-desechable/) puede formar parte de una configuración para polvo, salpicadura o tarea delimitada sólo dentro del alcance declarado de su material y costuras. “Desechable” describe una forma de control posterior, no compatibilidad con cualquier sustancia. La ficha técnica debe aclarar tipo de exposición, talla, capucha, cierre y método de retiro; si se perfora o se contamina fuera de lo previsto, se segrega conforme al procedimiento.
 
@@ -87,7 +93,7 @@ El [overol químico desechable](/trajes/hazmat/overol-quimico-desechable/) puede
 
 Las [botas químicas](/trajes/hazmat/botas-quimicas/) se eligen por agente, concentración, temperatura, piso, salpicadura y traslape con el traje. Puntera o suela no sustituyen compatibilidad química. Al probar el conjunto, observa si la pierna escurre de forma prevista, si hay pliegues que acumulen líquido y si la bota mantiene movilidad sin abrir la interfaz.
 
-Los guantes se revisan por permeación, degradación, penetración, longitud de puño y destreza. Un material puede no mostrar daño visible y aun así requerir un límite de uso frente a un agente. Ensaya válvulas, muestras, radio o herramientas con el guante que se cotiza y confirma que manga y puño no se enrollen. Si el escenario requiere capas interior y exterior, su retiro también se practica como parte de la secuencia de descontaminación.
+Los guantes se revisan por permeación, degradación, penetración, longitud de puño y destreza. Un material puede no mostrar daño visible y aun así requerir un límite de uso frente a un agente. Ensaya válvulas, muestras, radio o herramientas con el guante que se cotiza y confirma que manga y puño no se enrollen. Si el escenario requiere capas **interior** y exterior, su retiro también se practica como parte de la secuencia de descontaminación.
 
 ## Por qué el traje estructural no cubre un evento químico
 
@@ -97,9 +103,9 @@ Separar familias no significa que una emergencia química siempre se resuelva co
 
 ## Descontaminación, inspección y retiro
 
-La descontaminación se planea antes del ingreso: zona de trabajo, apoyo externo, método para controlar la superficie, secuencia de retiro, segregación y destino de filtros o piezas. Después, se revisan visor, cierre, guantes, botas y material por daño, contaminación o pérdida de ajuste. Una prenda sin manchas visibles no queda automáticamente lista para volver a servicio.
+La descontaminación se planea antes del ingreso: zona de trabajo, apoyo externo, método para controlar la superficie, secuencia de retiro, segregación y destino de filtros o piezas. Después, se revisan visor, cierre, **guantes**, botas y material por daño, contaminación o pérdida de ajuste. Una prenda sin manchas visibles no queda automáticamente lista para volver a servicio.
 
-Registra agente, concentración conocida, configuración utilizada, tiempo, condición y acción posterior. Esto permite distinguir una limpieza controlada de una exposición que obliga a evaluación o retiro. Los cartuchos usados no se guardan con existencias selladas y un traje encapsulado no se abre fuera de la secuencia establecida. La disciplina de salida protege tanto a quien entra como a quien recibe el equipo.
+Registra agente, concentración conocida, configuración utilizada, tiempo, condición y acción posterior. Esto permite distinguir una limpieza controlada de una exposición que obliga a evaluación o retiro. Los cartuchos usados no se guardan con existencias selladas y un **traje** encapsulado no se abre fuera de la secuencia establecida. La disciplina de salida protege tanto a quien entra como a quien recibe el equipo.
 
 ## Cómo lo cotizamos
 

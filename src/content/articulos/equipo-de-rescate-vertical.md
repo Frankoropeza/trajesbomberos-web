@@ -18,9 +18,15 @@ imagenAlt: "Rescatista con casco y arnés descendiendo por una cuerda estática 
 productos: ["/rescate/arnes-de-rescate/", "/rescate/cuerda-de-rescate/", "/rescate/mosquetones-de-rescate/", "/rescate/kit-de-rescate-vertical/", "/rescate/", "/cascos/casco-rescate-tecnico/", "/guantes/guante-rescate-extricacion/"]
 ---
 
-El rescate vertical no se compra como “una cuerda y unos mosquetones”. Arnés, cuerda, conectores, casco, guantes y kit se identifican por modelo, uso autorizado, compatibilidad y condición de servicio. La capacitación específica y los procedimientos de la corporación gobiernan cualquier operación en altura.
+El rescate **vertical** no se compra como “una cuerda y unos mosquetones”. Arnés, cuerda, conectores, casco, guantes y kit se identifican por modelo, uso autorizado, compatibilidad y condición de servicio. La capacitación específica y los procedimientos de la corporación gobiernan cualquier operación en altura.
 
 La [guía de rescate vehicular](/blog/traje-de-extricacion-rescate-vehicular/) recuerda que el EPP y las herramientas pertenecen a familias distintas. Aquí el criterio es mantener un sistema trazable, no explicar maniobras de ascenso, descenso o extracción.
+
+> **En corto**
+> - El rescate vertical no se compra como «una cuerda y unos mosquetones»: es un **sistema**.
+> - Arnés, cuerda, conectores, casco y guantes se identifican por modelo y **uso autorizado**.
+> - El EPP y las herramientas pertenecen a familias distintas y se inventarían aparte.
+> - La **condición** de la cuerda importa tanto como su tipo: lo que no se inspecciona, no se usa.
 
 ## El sistema antes que la pieza
 
@@ -28,7 +34,7 @@ Un [arnés de rescate](/rescate/arnes-de-rescate/) se compara por talla, puntos 
 
 La orden escribe cada componente y su interfaz. Si un dato de material, longitud, resistencia, certificación o compatibilidad no aparece en la ficha, se solicita al fabricante. Ninguna cifra de otro producto debe convertirse en especificación del sistema que se compra.
 
-El sistema se cierra desde el uso autorizado: usuario, punto de trabajo, componentes y método de resguardo. Si la ficha clasifica un arnés por tipo, clase o puntos de conexión, esa declaración debe quedar copiada en la partida; si no la publica, no se le asigna una clasificación genérica. El mismo criterio aplica a las terminaciones de cuerda y a cada pieza incluida en un kit.
+El sistema se cierra desde el uso autorizado: usuario, punto de trabajo, componentes y método de resguardo. Si la ficha clasifica un arnés por tipo, clase o puntos de conexión, esa declaración debe quedar copiada en la partida; si no la publica, no se le asigna una clasificación genérica. El mismo criterio aplica a las terminaciones de cuerda y a cada **pieza** incluida en un kit.
 
 ## Tabla del sistema vertical
 
@@ -43,9 +49,9 @@ El sistema se cierra desde el uso autorizado: usuario, punto de trabajo, compone
 
 El arnés se prueba por talla y ajuste con el [casco de rescate técnico](/cascos/casco-rescate-tecnico/) y [guante de rescate](/guantes/guante-rescate-extricacion/) previstos. El usuario debe poder identificar hebillas, puntos y etiquetas durante una revisión controlada. No cambies cintas, costuras o piezas para “adaptarlo”; un ajuste o daño se resuelve conforme a fabricante y procedimiento.
 
-El registro asocia modelo, talla, número de identificación, persona o unidad responsable y condición. Si una cinta, costura, hebilla o etiqueta presenta deterioro, se retira de servicio para evaluación. La apariencia limpia no prueba aptitud.
+El registro asocia modelo, talla, número de identificación, persona o unidad responsable y **condición**. Si una cinta, costura, hebilla o etiqueta presenta deterioro, se retira de servicio para evaluación. La apariencia limpia no prueba aptitud.
 
-La prueba de talla debe hacerse con la ropa y equipo que corresponden al trabajo autorizado, sin modificar cintas o añadir accesorios no previstos. Un arnés que no conserva ajuste o identificación legible no se mantiene en la rotación sólo porque aún pueda ponerse. El responsable registra la condición antes y después de cada uso para que una inspección posterior tenga contexto sobre el componente.
+La prueba de talla debe hacerse con la ropa y equipo que corresponden al trabajo autorizado, sin modificar cintas o añadir accesorios no previstos. Un arnés que no conserva **ajuste** o identificación legible no se mantiene en la rotación sólo porque aún pueda ponerse. El responsable registra la condición antes y después de cada uso para que una inspección posterior tenga contexto sobre el componente.
 
 ## Cuerda: tipo y condición
 
@@ -53,7 +59,7 @@ La cuerda se selecciona por el uso autorizado y por lo que la ficha declare. Cua
 
 Inspecciona funda, zonas aplastadas, cortes, contaminación, humedad y condición que indique retiro. Almacena limpia, seca y protegida de fuentes que puedan dañarla. Un historial de uso permite separar una cuerda que requiere evaluación antes de que se mezcle con material disponible.
 
-La construcción kernmantle organiza una funda exterior sobre un alma; durante la revisión ambas condiciones importan. Una funda abierta, una zona endurecida, aplastada o contaminada puede impedir valorar la cuerda como pieza de servicio. No se intenta corregir esos hallazgos con nudos permanentes, recortes o limpieza no autorizada: se separa la cuerda, se registra el motivo y se sigue el criterio de retiro del fabricante y la corporación.
+La construcción kernmantle organiza una funda exterior sobre un alma; durante la revisión ambas condiciones importan. Una funda abierta, una zona endurecida, aplastada o contaminada puede impedir valorar la cuerda como **pieza** de servicio. No se intenta corregir esos hallazgos con nudos permanentes, recortes o limpieza no autorizada: se separa la cuerda, se registra el motivo y se sigue el criterio de retiro del fabricante y la corporación.
 
 Las cuerdas estáticas y dinámicas no se reemplazan entre sí por conveniencia. Si el modelo las declara, conserva esa designación en la etiqueta de almacenamiento, el registro y la cotización; si el uso requiere una definición no publicada, debe confirmarse antes de la recepción. El almacenamiento se mantiene lejos de químicos, humedad persistente, radiación UV y herramientas con filo que puedan comprometer la funda o las terminaciones.
 
@@ -73,7 +79,7 @@ El [kit de rescate vertical](/rescate/kit-de-rescate-vertical/) se solicita con 
 
 La recepción prueba identificación, etiquetas, soporte y compatibilidad visible en una revisión controlada. El kit se vuelve operativo cuando inventario, capacitación y procedimiento reconocen la misma configuración.
 
-El registro por pieza debe incluir identificador, modelo, fecha de recepción, ubicación, persona responsable, inspecciones, uso relevante y disposición cuando sale de servicio. Ese nivel de detalle evita que una cuerda, arnés o conector sin historial regrese por error a una bolsa operativa. También permite pedir una reposición compatible sin sustituir silenciosamente un elemento del sistema.
+El registro por pieza debe incluir identificador, modelo, fecha de recepción, ubicación, persona responsable, inspecciones, uso relevante y disposición cuando sale de servicio. Ese nivel de detalle evita que una cuerda, arnés o conector sin historial regrese por error a una bolsa operativa. También permite pedir una reposición **compatible** sin sustituir silenciosamente un elemento del sistema.
 
 ## Inspección y retiro
 
@@ -83,7 +89,7 @@ No existe un atajo por tiempo en inventario. Una pieza sin historial, una cuerda
 
 ## Almacenamiento y trazabilidad
 
-Guarda el sistema seco, protegido, identificado y separado de herramientas con filo, contaminantes y fuentes de daño. El soporte evita que cuerda, arnés y conectores se mezclen o se pierdan. Registrar ubicación, responsable y condición permite localizar el sistema correcto antes de una salida.
+Guarda el sistema seco, protegido, identificado y separado de herramientas con filo, contaminantes y fuentes de daño. El soporte evita que cuerda, arnés y **conectores** se mezclen o se pierdan. Registrar ubicación, responsable y condición permite localizar el sistema correcto antes de una salida.
 
 La trazabilidad facilita cotizar reposiciones exactamente compatibles. Consulta también [herramientas de un bombero](/blog/herramientas-de-un-bombero/) para organizar compartimientos por función sin confundir un equipo vertical con entrada o líneas de agua.
 
@@ -91,7 +97,7 @@ Protege bolsas, cuerdas y arneses de luz solar directa cuando no están en uso, 
 
 ## Capacitación y límites
 
-Rescate vertical requiere entrenamiento, supervisión y procedimientos específicos. Este artículo no sustituye evaluación de anclajes, técnicas de cuerda ni decisiones de acceso. Si el sistema no coincide con capacitación, riesgo o procedimiento, se reevaluará antes de cualquier uso.
+Rescate **vertical** requiere entrenamiento, supervisión y procedimientos específicos. Este artículo no sustituye evaluación de anclajes, técnicas de cuerda ni decisiones de acceso. Si el sistema no coincide con capacitación, riesgo o procedimiento, se reevaluará antes de cualquier uso.
 
 La compra debe incluir documentación disponible, capacitación prevista y método de inspección. Así el componente recibido no queda aislado de la operación que la corporación realmente puede ejecutar.
 

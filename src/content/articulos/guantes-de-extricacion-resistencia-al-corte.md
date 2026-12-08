@@ -38,6 +38,12 @@ Un auto volcado, un parabrisas estrellado y un ocupante atrapado. Mientras el se
 
 El guante de extricación protege las manos durante la liberación de víctimas atrapadas en vehículos. Ahí el riesgo dominante es mecánico, y por eso se diseña distinto al estructural. En esta guía te explicamos cómo leer los niveles de corte, en qué se diferencia un [guante de rescate y extricación](/guantes/guante-rescate-extricacion/) de un guante estructural y qué pedir para que sirva en la maniobra real.
 
+> **En corto**
+> - En rescate vehicular el riesgo dominante es **mecánico**: vidrio, lámina y bordes cortantes.
+> - Extricación, estructural e industrial son guantes distintos, aunque se parezcan.
+> - Los **niveles de corte** se leen en la etiqueta y dicen más que el nombre comercial.
+> - La barrera contra fluidos y patógenos es parte del problema, no un extra.
+
 ## Lo que amenaza tus manos en un rescate vehicular
 
 - **Vidrio:** el templado se rompe en piezas pequeñas; el parabrisas laminado se corta y deja bordes largos.

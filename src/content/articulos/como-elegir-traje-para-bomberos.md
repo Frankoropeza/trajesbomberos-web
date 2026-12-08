@@ -38,6 +38,12 @@ Cada semana entra el mismo mensaje: *"Buenas tardes, necesito cotización de tra
 
 No es evasiva comercial. Es que en el mercado mexicano conviven seis familias de traje que se ven parecidas en una foto y protegen frente a riesgos que no tienen nada que ver. Si mandamos un precio antes de saber cuál te toca, lo más probable es que te mandemos el número equivocado.
 
+> **En corto**
+> - La primera pregunta no es el precio, es **para qué operación**: seis familias se parecen en una foto y protegen riesgos distintos.
+> - Una cotización solo es comparable cuando trae los **cinco datos** que la hacen comparable; sin ellos se comparan textos, no equipos.
+> - Las **tallas** son donde se pierde más dinero: un conjunto que no ajusta no protege como dice su ficha.
+> - Lo que no aparece en la cotización —accesorios, documentación, plazos— es lo que termina costando después.
+
 ## Primero la operación, después el catálogo
 
 Antes de mirar una sola ficha técnica, contesta estas cuatro preguntas por escrito. Con eso ya puedes pedir cotizaciones que se puedan comparar:
@@ -68,15 +74,15 @@ Si tu operación es estructural, el siguiente paso es comparar modelos concretos
 
 Una oferta que no traiga esto no se puede comparar con otra. Ni siquiera es una oferta: es un precio suelto.
 
-**1. El composite, capa por capa y con nombre comercial.** No aceptes "tela ignífuga de alta resistencia". Pide qué capa exterior, qué barrera de humedad y qué barrera térmica lleva, cada una con su nombre de material. Ahí está la mayor parte del costo y de la protección.
+1. **El composite, capa por capa y con nombre comercial.** No aceptes "tela ignífuga de alta resistencia". Pide qué capa exterior, qué barrera de humedad y qué barrera térmica lleva, cada una con su nombre de material. Ahí está la mayor parte del costo y de la protección.
 
-**2. La norma de referencia y la edición.** Hoy la referencia estructural es la **NFPA 1970**, que absorbió a la NFPA 1971. Una cotización que sigue citando únicamente la 1971 te está diciendo algo sobre qué tan actualizado está el proveedor.
+2. **La norma de referencia y la edición.** Hoy la referencia estructural es la **NFPA 1970**, que absorbió a la NFPA 1971. Una cotización que sigue citando únicamente la 1971 te está diciendo algo sobre qué tan actualizado está el proveedor.
 
-**3. A nombre de quién está la certificación.** La certificación es del **conjunto terminado y del fabricante listado ante el organismo certificador**, nunca de la tela suelta ni del distribuidor. Es la diferencia entre "usamos material certificado" y "el traje está certificado", que no son lo mismo.
+3. **A nombre de quién está la certificación.** La certificación es del **conjunto terminado y del fabricante listado ante el organismo certificador**, nunca de la tela suelta ni del distribuidor. Es la diferencia entre "usamos material certificado" y "el traje está certificado", que no son lo mismo.
 
-**4. El desglose por pieza.** Chaquetón, pantalonera, [casco](/cascos/), monja, [botas](/botas/), guantes. Un precio global impide comparar y complica la reposición: cuando se te rompa una pieza vas a querer pedir esa pieza, no el conjunto.
+4. **El desglose por pieza.** Chaquetón, pantalonera, [casco](/cascos/), monja, [botas](/botas/), guantes. Un precio global impide comparar y complica la reposición: cuando se te rompa una pieza vas a querer pedir esa pieza, no el conjunto.
 
-**5. Tiempo de entrega y condiciones, por escrito.** Talla de stock y traje a medida no tienen el mismo plazo. Si tu compra depende de un cierre de ejercicio fiscal, esto no es un detalle: es el proyecto completo.
+5. **Tiempo de entrega y condiciones, por escrito.** Talla de stock y traje a medida no tienen el mismo plazo. Si tu compra depende de un cierre de ejercicio fiscal, esto no es un detalle: es el proyecto completo.
 
 ## Tallas: donde se pierde más dinero del que crees
 
@@ -120,3 +126,10 @@ Preferimos perder el margen que venderte el traje equivocado. En este sector, un
 **¿Qué norma de producto aplica hoy al traje estructural?** La NFPA 1970, que absorbió a la NFPA 1971. Las NOM de la STPS obligan a dotar equipo conforme al análisis de riesgo, pero no dictan un modelo.
 
 **¿Qué costos no aparecen en la cotización del traje?** Lavado y mantenimiento conforme a la NFPA 1850, reposición por pieza, fecha de fabricación del lote y capacitación de uso. Conviene presupuestarlos desde la compra.
+
+## Fuentes
+
+- [NFPA 1950 — Standard on Protective Ensembles for Technical Rescue, Wildland and Urban Interface…](https://www.nfpa.org/codes-and-standards/nfpa-1950-standard-development/1950) — National Fire Protection Association.
+- [NFPA 1850 — Standard on Selection, Care, and Maintenance of Protective Ensembles](https://www.nfpa.org/codes-and-standards/nfpa-1850-standard-development/1850) — National Fire Protection Association.
+- [NFPA 1970 — Standard on Protective Ensembles for Structural and Proximity Firefighting…](https://www.nfpa.org/codes-and-standards/nfpa-1970-standard-development/1970) — National Fire Protection Association.
+- [NOM-017-STPS-2024, equipo de protección personal](https://dof.gob.mx/nota_detalle_popup.php?codigo=5753280) — Diario Oficial de la Federación, 28 de marzo de 2025.

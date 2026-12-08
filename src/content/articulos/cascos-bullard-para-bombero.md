@@ -20,9 +20,15 @@ imagenAlt: "Tres cascos para bombero en un anaquel: estructural moderno con viso
 productos: ["/cascos/", "/cascos/bullard-fh911h/", "/cascos/bullard-ltx/", "/cascos/bullard-ust-lw/", "/capuchas/", "/accesorios/lampara-de-casco/", "/accesorios/streamlight-vantage/", "/kits/kit-estructural/"]
 ---
 
-El casco Bullard correcto depende de la operación que autorizas, no del perfil que luce mejor con el uniforme. El FH911H corresponde a trabajo forestal y exterior; LTX y UST LW son configuraciones estructurales con accesorios y ajustes diferentes. Antes de comprar, prueba cada opción con la máscara, capucha y lámpara que usará la persona.
+El casco Bullard correcto depende de la operación que autorizas, no del perfil que luce mejor con el uniforme. El **FH911H** corresponde a trabajo forestal y exterior; LTX y UST LW son configuraciones estructurales con accesorios y ajustes diferentes. Antes de comprar, prueba cada opción con la máscara, capucha y lámpara que usará la persona.
 
-Un casco es una interfaz del conjunto. Si su suspensión se desplaza, el visor bloquea la máscara o la lámpara altera el balance, una buena ficha no basta. Esta comparación conserva las declaraciones publicadas por cada modelo y señala lo que debe confirmarse por escrito.
+Un casco es una interfaz del conjunto. Si su **suspensión** se desplaza, el visor bloquea la máscara o la lámpara altera el balance, una buena ficha no basta. Esta comparación conserva las declaraciones publicadas por cada modelo y señala lo que debe confirmarse por escrito.
+
+> **En corto**
+> - El casco correcto depende de **la operación que autorizas**, no del perfil que luce mejor.
+> - FH911H corresponde a trabajo **forestal**; LTX y UST LW son configuraciones estructurales.
+> - Un casco es **interfaz del conjunto**: suspensión, visor y lámpara afectan al resto del equipo.
+> - La comparación conserva las **declaraciones publicadas** por el fabricante, no impresiones.
 
 ## Qué comparar antes de elegir un casco Bullard
 
@@ -38,11 +44,11 @@ En una requisición escribe modelo, operación, color, visor o goggles, barbique
 | [Bullard LTX](/cascos/bullard-ltx/) | Estructural; termoplástico reforzado con fibra de vidrio, según ficha | NFPA 1971 ed. 2018, declarada | No publicado | Visor de policarbonato de cuatro pulgadas, cubrenuca y colgador; operación estructural |
 | [Bullard UST LW](/cascos/bullard-ust-lw/) | Estructural estilo Nueva York; fibra de vidrio con resina ignífuga termoestable | NFPA 1971-2018, declarada | Menor a 1.54 kg con ReTrack; menor a 1.77 kg con careta | ReTrack, careta o goggles opcionales y ajuste Sure-Lock; operación estructural |
 
-La tabla conserva la información disponible, no equivale a una certificación institucional para cualquier configuración. El FH911H cita una edición anterior de NFPA 1977; el catálogo usa NFPA 1950 como referencia actual forestal, por lo que debes contrastar el requisito de tu compra con el documento del modelo. LTX y UST LW declaran NFPA 1971; solicita el soporte documental aplicable antes de emitir una orden.
+La tabla conserva la información disponible, no equivale a una certificación institucional para cualquier configuración. El FH911H cita una edición anterior de NFPA 1977; el catálogo usa NFPA 1950 como referencia actual forestal, por lo que debes contrastar el requisito de tu compra con el documento del modelo. **LTX** y UST LW declaran NFPA 1971; solicita el soporte documental aplicable antes de emitir una orden.
 
 ## FH911H para operación forestal
 
-El FH911H combina carcasa de Ultem, suspensión automática de seis puntos y barbiquejo de Nomex ajustable. Sus clips retienen goggles y bandas reflejantes, mientras que los soportes aceptan viseras y pantallas faciales. Esas características ayudan a definir una configuración exterior, pero cada accesorio debe anotarse: no es válido asumir que se entrega con goggle, pantalla o banda sólo porque admite el soporte.
+El **FH911H** combina carcasa de Ultem, suspensión automática de seis puntos y barbiquejo de Nomex ajustable. Sus clips retienen goggles y bandas reflejantes, mientras que los soportes aceptan viseras y pantallas faciales. Esas características ayudan a definir una configuración exterior, pero cada accesorio debe anotarse: no es válido asumir que se entrega con goggle, pantalla o banda sólo porque admite el soporte.
 
 Para incendios de vegetación importa que el casco permanezca estable al caminar en pendiente, mirar al frente y moverte entre ramas. Prueba suspensión, barbiquejo, goggle y cubrenuca con la [protección forestal](/blog/equipo-de-proteccion-combatiente-forestal/) que opera tu cuadrilla. Un casco forestal no se selecciona para ataque interior: el riesgo y el conjunto requerido cambian.
 
@@ -50,7 +56,7 @@ El código publicado es FH911H y los colores reportados son amarillo, rojo, blan
 
 ## LTX para conjunto estructural
 
-El LTX declara carcasa de termoplástico reforzado con fibra de vidrio, protector de cuello y nuca de Nomex, barbiquejo de dos puntos con liberación rápida y visor de policarbonato de cuatro pulgadas. La ficha comunica NFPA 1971 edición 2018 como declaración de fabricante y no publica número de certificación; por eso LORICA lo presenta tal cual, sin convertir la mención en una afirmación mayor.
+El LTX declara carcasa de termoplástico reforzado con fibra de vidrio, protector de cuello y nuca de Nomex, barbiquejo de dos puntos con liberación rápida y **visor** de policarbonato de cuatro pulgadas. La ficha comunica NFPA 1971 edición 2018 como declaración de fabricante y no publica número de certificación; por eso LORICA lo presenta tal cual, sin convertir la mención en una afirmación mayor.
 
 El modelo aparece dentro del [kit estructural](/kits/kit-estructural/) Romak. Esto permite integrarlo a una partida, no saltar la revisión del sistema. Casco, [capucha de bombero](/capuchas/), chaquetón, guantes, botas y ERA deben conservar cobertura y movilidad al agacharte, mirar arriba o trabajar con la mano elevada.
 
@@ -58,7 +64,7 @@ Su código es CBOM1007 y la ficha publica amarillo o rojo según configuración.
 
 ## UST LW y el estilo Nueva York
 
-El UST LW declara fibra de vidrio con resina ignífuga termoestable, ajuste Sure-Lock con seis combinaciones de inclinación y altura, y barbiquejo de Nomex de dos piezas. El visor ReTrack viene integrado; la careta o los goggles dependen de la configuración. Su nuquera declara cubierta exterior de Nomex de seis onzas y tres capas de algodón FR.
+El **UST LW** declara fibra de vidrio con resina ignífuga termoestable, ajuste Sure-Lock con seis combinaciones de inclinación y altura, y barbiquejo de Nomex de dos piezas. El visor ReTrack viene integrado; la careta o los goggles dependen de la configuración. Su nuquera declara cubierta exterior de Nomex de seis onzas y tres capas de algodón FR.
 
 El peso publicado es menor a 1.54 kg con ReTrack y menor a 1.77 kg con careta. Ese valor describe configuraciones concretas y no elimina la prueba de balance. Coloca la máscara, el visor seleccionado y una [lámpara para casco](/accesorios/lampara-de-casco/) para confirmar que el campo visual, el ajuste y el centro de gravedad sirven a la tarea.
 
@@ -66,7 +72,7 @@ La ficha también describe acabado mate, componentes removibles para descontamin
 
 ## Capucha y máscara de ERA: la prueba necesaria
 
-La capucha cubre cuello, mandíbula y el traslape con el chaquetón; la máscara necesita sellar sobre el rostro. Por eso primero se coloca la capucha conforme al procedimiento de tu corporación, después la máscara, y luego se ajusta el casco. No jales tela sobre el sello ni elijas una apertura facial sólo por su medida aislada.
+La capucha cubre cuello, mandíbula y el traslape con el chaquetón; la máscara necesita sellar sobre el rostro. Por eso primero se coloca la capucha conforme al procedimiento de tu corporación, después la máscara, y luego se ajusta el **casco**. No jales tela sobre el sello ni elijas una apertura facial sólo por su medida aislada.
 
 Ensaya movimiento lateral, vista hacia arriba y acceso al regulador. El borde del visor, el cubrenuca y la máscara no deben competir entre sí. La guía de [partes del traje de bombero](/blog/partes-del-traje-de-bombero/) ayuda a revisar estas zonas como interfaces, no como piezas independientes.
 
@@ -84,7 +90,7 @@ No pintes, perfores ni pegues accesorios no previstos. La limpieza también debe
 
 ## Reposición y coherencia de inventario
 
-Cuando repones, confirma que casco, visor, suspensión y accesorios sean compatibles con el modelo asignado. Una partida puede requerir color, bandas o montaje institucionales; pedir sólo “casco Bullard” deja variables sin resolver. Si cambias de modelo, vuelve a probar capucha, máscara y lámpara antes de devolverlo a servicio.
+Cuando repones, confirma que casco, visor, suspensión y accesorios sean compatibles con el modelo asignado. Una partida puede requerir color, bandas o montaje institucionales; pedir sólo “casco **Bullard**” deja variables sin resolver. Si cambias de modelo, vuelve a probar capucha, máscara y lámpara antes de devolverlo a servicio.
 
 La elección también debe respetar el escenario. Para comparar equipos estructurales y su relación con la ropa de protección, consulta [trajes estructurales Romak comparados](/blog/trajes-estructurales-romak-comparativa/). El casco complementa esa protección; nunca la sustituye.
 

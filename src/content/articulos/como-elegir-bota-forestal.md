@@ -39,6 +39,12 @@ Tu brigada lleva tres días seguidos en la línea. Al tercer día, uno de tus co
 
 La bota forestal es la pieza que más trabaja durante un incendio en vegetación. Tu gente camina kilómetros en terreno irregular, pisa ceniza caliente y raíces y abre línea con herramienta manual. En esta guía te explicamos cómo elegir bota forestal: qué características debe tener una [bota forestal para bombero y brigadista](/botas/bota-forestal/), cómo elegir la talla, cómo domarla antes de la temporada y cuándo retirarla. Si buscas compararla con las botas estructurales, la guía de [cómo elegir botas de bombero](/blog/como-elegir-botas-de-bombero/) cubre el resto de la familia.
 
+> **En corto**
+> - La bota estructural no sirve en el monte: el terreno y las horas de marcha son otro problema.
+> - Hay cuatro características que no pueden faltar en una bota forestal.
+> - La **talla correcta** se busca con el calcetín de trabajo, no descalzo.
+> - Domar la bota **antes de la temporada** evita que el tercer día aparezcan las ampollas.
+
 ## Por qué la bota estructural no sirve en el monte
 
 La bota estructural de hule protege del agua y del calor dentro de una edificación, pero pesa, sujeta poco el tobillo y es inestable en pendiente. En una jornada forestal se traduce en cansancio, rozaduras y torceduras.

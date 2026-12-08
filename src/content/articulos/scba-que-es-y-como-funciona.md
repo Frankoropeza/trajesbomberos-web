@@ -34,9 +34,15 @@ productos:
   - "/equipo-de-respiracion-autonoma/cilindros-de-fibra-de-carbono/"
 ---
 
-SCBA es la sigla inglesa de *self-contained breathing apparatus*; en México normalmente se pide como equipo de aire autónomo o ERA. Lleva una reserva de aire independiente de la atmósfera y la entrega a una máscara de cara completa. Por eso se usa cuando humo, gases, una posible deficiencia de oxígeno o un espacio confinado impiden confiar en el aire ambiente.
+La sigla **SCBA** corresponde a la expresión inglesa de *self-contained breathing apparatus*; en México normalmente se pide como equipo de aire autónomo o ERA. Lleva una reserva de aire independiente de la atmósfera y la entrega a una máscara de cara completa. Por eso se usa cuando humo, gases, una posible deficiencia de oxígeno o un espacio confinado impiden confiar en el aire ambiente.
 
 No es suficiente comprar un equipo llamado SCBA. Debes definir escenario, alcance, referencia declarada, duración nominal, interfaz con casco y capucha, capacidad de carga y programa de mantenimiento. La [guía para elegir equipo de respiración autónoma](/blog/como-elegir-equipo-de-respiracion-autonoma/) aborda esa selección; aquí se explica cómo trabaja el sistema.
+
+> **En corto**
+> - **SCBA** es *self-contained breathing apparatus*; en México se pide como equipo de aire autónomo o ERA.
+> - Trabaja en **circuito abierto**: el aire exhalado sale al ambiente.
+> - Comprar «un SCBA» no basta: hay que definir escenario, **duración nominal** e interfaz con casco y capucha.
+> - La **máscara y el regulador de demanda** son donde se pierde o se gana el sello.
 
 ## Qué significa SCBA en la operación
 
@@ -46,21 +52,21 @@ El [equipo de respiración autónoma](/equipo-de-respiracion-autonoma/) publicad
 
 ## Cómo trabaja el circuito abierto
 
-En un SCBA de circuito abierto el cilindro almacena aire a alta presión. La válvula permite liberarlo al sistema; un regulador de primera etapa reduce esa presión y el regulador de demanda entrega aire a la máscara cuando el usuario inspira. El aire exhalado sale por la válvula de exhalación hacia el exterior, en vez de volver al cilindro para reutilizarse.
+En un SCBA de **circuito** abierto el cilindro almacena aire a alta presión. La válvula permite liberarlo al sistema; un regulador de primera etapa reduce esa presión y el regulador de demanda entrega aire a la máscara cuando el usuario inspira. El aire exhalado sale por la válvula de exhalación hacia el exterior, en vez de volver al cilindro para reutilizarse.
 
 Este recorrido explica por qué no debes mezclar componentes sin documentación de compatibilidad. Conexión, válvula, reguladores, máscara, mangueras y arnés pertenecen a una configuración definida por fabricante. Una conexión que parece encajar no demuestra que entregue aire o mantenga presión de forma segura. Prueba el conjunto conforme al procedimiento y reporta cualquier fuga, daño o respuesta anormal antes de usarlo.
 
 ## Componentes que forman el sistema
 
-El conjunto reúne máscara de cara completa, regulador de demanda, regulador reductor o de primera etapa, arnés o placa dorsal, cilindro, válvula, manómetro e indicadores o alarmas. En configuración de combate puede incluir PASS, dispositivo de alerta personal. Cada uno cumple una función, pero ninguno reemplaza las reglas de entrada o el seguimiento del equipo.
+El conjunto reúne máscara de cara completa, **regulador** de demanda, regulador reductor o de primera etapa, arnés o placa dorsal, cilindro, válvula, manómetro e indicadores o alarmas. En configuración de combate puede incluir PASS, dispositivo de alerta personal. Cada uno cumple una función, pero ninguno reemplaza las reglas de entrada o el seguimiento del equipo.
 
 La [guía de partes del equipo de respiración autónoma](/blog/partes-del-equipo-de-respiracion-autonoma/) desglosa qué inspeccionar por componente. Como regla de integración, máscara y regulador protegen el sello y la entrega; el cilindro reserva aire; la placa carga el sistema; manómetro y alarmas apoyan el control de presión. Si una sola parte no es compatible o está fuera de condición, el SCBA completo no debe ponerse en servicio.
 
 ## Máscara, sello y regulador de demanda
 
-La máscara no es sólo un visor. Debe sellar sobre el rostro, conservar campo de visión y recibir el regulador sin que casco, capucha, lentes, vello facial o comunicación interfieran. La talla, copa nasal, arnés de sujeción, mica y válvula de exhalación se revisan con la persona que lo usará. Ponerse una máscara por unos segundos no confirma que mantendrá sello durante giro, habla, ascenso o esfuerzo.
+La máscara no es sólo un visor. Debe sellar sobre el rostro, conservar campo de visión y recibir el regulador sin que casco, capucha, lentes, vello facial o comunicación interfieran. La talla, copa nasal, arnés de sujeción, mica y válvula de exhalación se revisan con la persona que lo usará. Ponerse una máscara por unos segundos no confirma que mantendrá **sello** durante giro, habla, ascenso o esfuerzo.
 
-El regulador de demanda entrega aire conforme a la respiración. Antes de entrar, verifica método de acople, estado de manguera y sellos, lectura de presión y prueba de sello según el procedimiento. La capucha se coloca de modo que cubra la interfaz sin empujar la pieza facial. Si no se logra sello, no se corrige apretando al azar: se revisa talla, interferencia y configuración.
+El regulador de demanda entrega aire conforme a la respiración. Antes de entrar, verifica método de acople, estado de manguera y sellos, lectura de presión y prueba de **sello** según el procedimiento. La capucha se coloca de modo que cubra la interfaz sin empujar la pieza facial. Si no se logra sello, no se corrige apretando al azar: se revisa talla, interferencia y configuración.
 
 ## Cilindro, presión y autonomía nominal
 
@@ -70,7 +76,7 @@ El manómetro y el procedimiento de control de aire son esenciales: revisa presi
 
 ### Alarmas y PASS: aviso, no sustituto
 
-El manómetro entrega una lectura de presión; las alarmas de baja presión ayudan a advertir una condición que requiere acción. El PASS puede emitir una alerta cuando la configuración lo incluye y se activa bajo las condiciones previstas. En ERA de combate, NFPA 1970 absorbió las referencias anteriores NFPA 1981 para SCBA de circuito abierto y NFPA 1982 para PASS.
+El manómetro entrega una lectura de presión; las alarmas de baja presión ayudan a advertir una condición que requiere acción. El PASS puede emitir una alerta cuando la configuración lo incluye y se activa bajo las condiciones previstas. En ERA de combate, NFPA 1970 absorbió las referencias anteriores NFPA 1981 para SCBA de **circuito** abierto y NFPA 1982 para PASS.
 
 Una alarma no calcula por sí sola la ruta de salida, no reemplaza comunicación y no rescata al usuario. Entrena respuesta a prealarma, alarma, retiro de emergencia y reporte de falla con el equipo real. Pide que la cotización indique expresamente PASS, manómetro, alarmas y fuente de alimentación si aplica, en lugar de asumir que se incluyen por llamar al conjunto “de combate”.
 
@@ -126,13 +132,13 @@ Para [cotizar equipo de aire autónomo](/contacto/), comparte la referencia que 
 
 ## Fuentes
 
-- `src/lib/catalogo/data/era.ts`: circuito abierto, configuraciones, presión, autonomía, aire de carga y referencias declaradas.
+- `src/lib/catalogo/data/era.ts`: circuito **abierto**, configuraciones, presión, autonomía, aire de carga y referencias declaradas.
 - [Cómo elegir equipo de respiración autónoma](/blog/como-elegir-equipo-de-respiracion-autonoma/): criterios de selección.
 - Ficha OCR de Sköld Phantöm: configuración de 60 minutos, 4,500 psi, CE EN 137:2006 y referencia NFPA declarada.
 
 ## Suministro de aire en atmósferas peligrosas
 
-El equipo de respiración autónoma lleva una botella de aire comprimido, máscara, regulador de presión y circuito de suministro de aire. Se usa cuando la atmósfera puede ser tóxica, nociva o peligrosa para respirar, como durante extinción de incendios o en espacios confinados.
+El equipo de respiración autónoma lleva una botella de aire comprimido, máscara, **regulador** de presión y circuito de suministro de aire. Se usa cuando la atmósfera puede ser tóxica, nociva o peligrosa para respirar, como durante extinción de incendios o en espacios confinados.
 
 La inspección incluye tanque, válvula, manómetro, alarma y conexiones. No confundas un aparato de circuito cerrado, una línea de aire o un equipo de escape con el SCBA de presión positiva que exige tu procedimiento operativo.
 

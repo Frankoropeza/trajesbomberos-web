@@ -24,6 +24,12 @@ imagenAlt: "Botas para bombero colocadas junto a equipo de protección personal"
 
 Las [botas para bombero](/botas/) se seleccionan desde el terreno y la operación. El pie enfrenta agua, lodo, objetos punzantes, carga, superficies calientes y muchas horas de marcha. La forma de protegerlo cambia entre una salida estructural, una brigada industrial y un incendio forestal. Elige por el riesgo dominante, no por cuál se ve más robusta.
 
+> **En corto**
+> - La selección empieza por **dónde caminará el usuario**, no por el material.
+> - El hule da barrera continua y ajuste de pantorrilla; la piel da movilidad y exige mantenimiento.
+> - La **talla mexicana**, el calcetín y el volumen del equipo cambian el número que se pide.
+> - La **interfaz** con pantalón y guantes es donde se pierde la protección.
+
 ## Primero define dónde caminará el usuario
 
 La bota acompaña cada maniobra y por eso se elige desde el terreno, no desde una fotografía. Un bombero estructural puede cruzar agua, vidrio, escombros, superficies calientes y residuos contaminados. Una brigada industrial puede transitar por pasillos, patios, áreas de proceso y un punto de reunión. En vegetación predominan pendiente, piedras, jornadas de marcha y calor ambiental. Ninguna de esas condiciones permite copiar una selección de otra sin revisarla. Si ya sabes qué tipo necesitas, compara los modelos en [botas de bombero: modelos comparados](/blog/botas-de-bombero-modelos-comparados/).
@@ -34,21 +40,21 @@ Si el usuario trabaja en línea de fuego, la guía de [cómo elegir bota foresta
 
 ## Hule: barrera continua y ajuste de pantorrilla
 
-Las botas de hule suelen elegirse cuando interesa una barrera continua frente a agua, lodo y contaminantes del piso. Esa construcción cambia la sensación de ajuste y el peso. Antes de decidir, el usuario debe caminar, subir y bajar escalones, ponerse de rodillas y flexionar con el pantalón de servicio. Si el borde superior roza, si el talón se levanta o si la bota no recibe correctamente la pantalonera, el problema aparecerá con mayor intensidad durante una emergencia.
+Las botas de hule suelen elegirse cuando interesa una barrera continua frente a agua, lodo y contaminantes del piso. Esa construcción cambia la sensación de ajuste y el peso. Antes de decidir, el **usuario** debe caminar, subir y bajar escalones, ponerse de rodillas y flexionar con el pantalón de servicio. Si el borde superior roza, si el talón se levanta o si la bota no recibe correctamente la pantalonera, el problema aparecerá con mayor intensidad durante una emergencia.
 
 Pide que la ficha precise el material, suela, puntera, plantilla y resistencias que declare el modelo. No atribuyas resistencia química a cualquier hule: se confirma frente a la sustancia y condiciones cuando ese es el riesgo. Después de cada exposición, limpia el exterior con el método indicado y revisa que no haya cortes, grietas, hinchamiento o zonas pegajosas.
 
 ## Piel: movilidad y mantenimiento disciplinado
 
-Una bota de piel puede dar otra sensación de movilidad y soporte, pero exige que el usuario y el responsable de equipo revisen piel, costuras, ojillos, cierre y suela. El cuidado no es un asunto estético. La humedad atrapada, los contaminantes y el secado con calor directo pueden acortar el servicio y cambiar el ajuste. Para un turno prolongado, una bota cómoda reduce fatiga; para una operación con agua o contaminación persistente, hay que valorar si su construcción es congruente con el escenario.
+Una bota de piel puede dar otra sensación de movilidad y soporte, pero exige que el usuario y el responsable de equipo revisen piel, costuras, ojillos, cierre y suela. El cuidado no es un asunto estético. La humedad atrapada, los contaminantes y el secado con calor directo pueden acortar el servicio y cambiar el **ajuste**. Para un turno prolongado, una bota cómoda reduce fatiga; para una operación con agua o contaminación persistente, hay que valorar si su construcción es congruente con el escenario.
 
-Elige por prueba, no por número de talla escrito en otra marca. La horma varía. Solicita pares de muestra o ajuste previo cuando la compra incluye muchas personas, y registra talla, ancho y observaciones por usuario. Ese registro evita pedir reposiciones con medidas aproximadas y ayuda a mantener el mismo ajuste cuando la bota llegue al final de su vida por condición.
+Elige por prueba, no por número de talla escrito en otra marca. La horma varía. Solicita pares de muestra o ajuste previo cuando la **compra** incluye muchas personas, y registra talla, ancho y observaciones por usuario. Ese registro evita pedir reposiciones con medidas aproximadas y ayuda a mantener el mismo ajuste cuando la bota llegue al final de su vida por condición.
 
 ## Talla mexicana, calcetín y volumen del equipo
 
-Mide ambos pies al final de una jornada o en condiciones parecidas a las de uso, cuando puede haber ligera variación. Prueba con el calcetín de trabajo, no con uno delgado de oficina. Deja espacio para mover dedos sin que el pie se deslice; revisa que el empeine no quede comprimido y que la pantorrilla permita el traslape con el pantalón. Una bota que parece firme sentado puede generar ampollas o adormecimiento después de caminar.
+Mide ambos pies al final de una jornada o en condiciones parecidas a las de uso, cuando puede haber ligera variación. Prueba con el calcetín de trabajo, no con uno delgado de oficina. Deja espacio para mover dedos sin que el pie se deslice; revisa que el empeine no quede comprimido y que la **pantorrilla** permita el traslape con el pantalón. Una bota que parece firme sentado puede generar ampollas o adormecimiento después de caminar.
 
-El pie derecho e izquierdo no siempre miden igual. Ajusta por el mayor y valida el otro con plantilla o configuración que el modelo permita. No compres una talla extra con la idea de corregirla con dos calcetines: cambia el apoyo, aumenta fricción y puede afectar estabilidad. Las tallas de mujeres y hombres también requieren prueba de horma; la disponibilidad por número no es una garantía de ajuste funcional.
+El pie derecho e izquierdo no siempre miden igual. Ajusta por el mayor y valida el otro con plantilla o configuración que el modelo permita. No compres una talla extra con la idea de corregirla con dos calcetines: cambia el apoyo, aumenta fricción y puede afectar estabilidad. Las tallas de mujeres y hombres también requieren prueba de horma; la disponibilidad por número no es una garantía de **ajuste** funcional.
 
 ## Interfaz con pantalón, guantes y terreno
 
@@ -80,7 +86,7 @@ Retira la bota por condición cuando ya no mantiene protección, ajuste o integr
 
 ## Entrega por usuario
 
-En la recepción comprueba talla, horma, pares completos y condición de suela antes de asignar. Haz una caminata de prueba con el equipo que se usará en servicio y conserva el registro del usuario. Corregir una talla al recibir evita que un par nuevo quede guardado por incomodidad y falte cuando sea necesario.
+En la recepción comprueba talla, horma, pares completos y condición de suela antes de asignar. Haz una caminata de prueba con el equipo que se usará en servicio y conserva el registro del **usuario**. Corregir una talla al recibir evita que un par nuevo quede guardado por incomodidad y falte cuando sea necesario.
 
 ## Preguntas frecuentes
 
@@ -95,3 +101,8 @@ En la recepción comprueba talla, horma, pares completos y condición de suela a
 **¿Puedo usar botas de hule para químicos?** Sólo si la compatibilidad está confirmada para la sustancia y la configuración. Una bota de hule no es una declaración universal de barrera química.
 
 **¿Cada cuánto se cambian?** No hay un plazo único: se retiran por condición, daño, pérdida de ajuste o cuando el fabricante así lo indique.
+
+## Fuentes
+
+- [NFPA 1970 — Standard on Protective Ensembles for Structural and Proximity Firefighting…](https://www.nfpa.org/codes-and-standards/nfpa-1970-standard-development/1970) — National Fire Protection Association.
+- [NOM-017-STPS-2024, equipo de protección personal](https://dof.gob.mx/nota_detalle_popup.php?codigo=5753280) — Diario Oficial de la Federación, 28 de marzo de 2025.

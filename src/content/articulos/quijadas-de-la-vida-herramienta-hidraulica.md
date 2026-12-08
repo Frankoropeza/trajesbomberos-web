@@ -18,15 +18,21 @@ imagenAlt: "Separador y cizalla hidráulicos de rescate sobre una lona junto a u
 productos: ["/rescate/herramienta-hidraulica-de-rescate/", "/rescate/", "/trajes/extricacion/", "/trajes/extricacion/conjunto/", "/guantes/guante-rescate-extricacion/", "/cascos/casco-rescate-tecnico/", "/accesorios/"]
 ---
 
-Las quijadas de la vida se especifican como parte de un sistema hidráulico de rescate: herramienta, fuente de poder, conexiones, accesorios, mantenimiento y personas capacitadas. El nombre popular no identifica capacidad, tipo de herramienta ni compatibilidad con el vehículo que atenderá.
+Las quijadas de la vida se especifican como parte de un sistema hidráulico de rescate: **herramienta**, fuente de poder, conexiones, accesorios, mantenimiento y personas capacitadas. El nombre popular no identifica capacidad, tipo de herramienta ni compatibilidad con el vehículo que atenderá.
 
 Antes de cotizar, define el riesgo, vehículos atendidos, materiales presentes, procedimiento y espacio de resguardo. La [guía de traje de extricación](/blog/traje-de-extricacion-rescate-vehicular/) complementa el equipo personal, pero no reemplaza la capacitación técnica.
+
+> **En corto**
+> - Las quijadas se especifican como **sistema hidráulico**: herramienta, fuente de poder y accesorios.
+> - Antes de cotizar se define riesgo, vehículos atendidos y **espacio de resguardo**.
+> - La **compatibilidad** con la fuente de poder decide tanto como la herramienta.
+> - El EPP del rescatista es otra familia de compra y no se mezcla con esta.
 
 ## Qué incluye una herramienta hidráulica
 
 La [herramienta hidráulica de rescate](/rescate/herramienta-hidraulica-de-rescate/) puede incluir separador, cizalla, herramienta combinada o ariete según lo que declare su ficha. La fuente de poder, mangueras o componentes asociados se cotizan como parte de la configuración real. No se asume que cualquier pieza hidráulica comparta función, conexión, presión, autonomía o alcance.
 
-La compra identifica modelo, tipo, fuente de poder, accesorios, ubicación y condiciones de recepción. Si una ficha no publica una medida, fuerza, peso o norma, ese dato se solicita antes de decidir; no se toma de otra línea ni se infiere por el tamaño de la herramienta.
+La compra identifica modelo, tipo, fuente de **poder**, accesorios, ubicación y condiciones de recepción. Si una ficha no publica una medida, fuerza, peso o norma, ese dato se solicita antes de decidir; no se toma de otra línea ni se infiere por el tamaño de la herramienta.
 
 El separador se solicita para la función de separación declarada; la cizalla, para corte autorizado; la combinada, para las funciones que su modelo indique; y el ariete, para empuje autorizado. Especificar el tipo evita el error de pedir “quijadas” como una sola partida. Cada renglón debe vincular herramienta, fuente, mangueras o elementos asociados y el soporte que llevará en la unidad.
 
@@ -51,9 +57,9 @@ Los vehículos actuales pueden incorporar materiales de alta resistencia y siste
 
 La fuente de poder se toma únicamente de la ficha del sistema propuesto. Identifica cómo se conecta, qué accesorios le corresponden, cuál es su método de carga o alimentación declarado y qué revisión exige. No mezcles mangueras, acoples, baterías o accesorios por apariencia.
 
-Antes de servicio, la corporación realiza comprobación controlada conforme al fabricante. Una fuga, acople dañado, mando irregular, cuerpo golpeado o manguera comprometida obliga a separar la pieza. El mantenimiento conserva el sistema; no autoriza modificaciones ni reparaciones improvisadas.
+Antes de servicio, la corporación realiza comprobación controlada conforme al fabricante. Una fuga, acople dañado, mando irregular, cuerpo golpeado o manguera comprometida obliga a separar la pieza. El **mantenimiento** conserva el sistema; no autoriza modificaciones ni reparaciones improvisadas.
 
-Cuando un sistema usa mangueras y acoples, ambos extremos se identifican por modelo y configuración compatible. La fuente, la herramienta y los accesorios se inspeccionan como conjunto para descubrir una fuga, una conexión mal asentada o una pieza ausente antes de que el sistema llegue a una escena. No se mezclan componentes de distintos equipos sólo porque encajen físicamente: la compatibilidad debe estar confirmada por el fabricante y el procedimiento de servicio.
+Cuando un sistema usa mangueras y acoples, ambos extremos se identifican por modelo y configuración compatible. La fuente, la herramienta y los accesorios se inspeccionan como conjunto para descubrir una fuga, una conexión mal asentada o una pieza ausente antes de que el sistema llegue a una escena. No se mezclan componentes de distintos equipos sólo porque encajen físicamente: la **compatibilidad** debe estar confirmada por el fabricante y el procedimiento de servicio.
 
 ## El EPP del rescatista
 
@@ -67,7 +73,7 @@ El conjunto debe permitir tomar controles, trasladar la herramienta y moverse si
 
 La inspección revisa cuerpo, puntas o filos, controles, mangueras, acoples, sellos, fuente de poder y soporte. Limpia contaminantes sin ocultar daño y registra modelo, condición y responsable. Mantener superficies limpias permite ver una fuga o golpe; no convierte una pieza dañada en apta.
 
-Sigue el calendario y los límites del fabricante para pruebas y servicio. Conserva historial de uso, revisión y retiro de cada componente. Al reemplazar, repite modelo y compatibilidad confirmados, no el nombre genérico “quijadas”.
+Sigue el calendario y los límites del fabricante para pruebas y servicio. Conserva historial de uso, revisión y retiro de cada componente. Al reemplazar, repite modelo y compatibilidad confirmados, no el **nombre** genérico “quijadas”.
 
 La inspección previa comprueba que la herramienta está completa y que controles, conexiones, mangueras y fuente no muestran una condición irregular. La posterior documenta exposición, limpieza, fugas, golpes o daños observados antes de devolver el sistema al soporte. Las pruebas deben realizarse según fabricante y programa de la corporación; una prueba improvisada no confirma rendimiento ni sustituye el servicio técnico requerido.
 
@@ -83,7 +89,7 @@ Para resguardo, inmoviliza cada pieza de modo que se pueda tomar y revisar sin e
 
 ## Inventario y recepción
 
-Cada unidad registra tipo, modelo, fuente, accesorios, ubicación, condición inicial y responsable. La recepción coteja la orden, conexiones y soportes con una revisión controlada. El inventario debe localizar un componente por función y sistema, no por una fotografía.
+Cada unidad registra tipo, modelo, fuente, accesorios, ubicación, condición inicial y responsable. La **recepción** coteja la orden, conexiones y soportes con una revisión controlada. El inventario debe localizar un componente por función y sistema, no por una fotografía.
 
 Los [accesorios para bombero](/accesorios/) se integran sólo si su compatibilidad está confirmada. Documentar la interfaz evita que una herramienta completa quede fuera de servicio por una conexión, soporte o componente auxiliar omitido.
 
@@ -122,9 +128,9 @@ Para [cotizar herramienta de rescate](/contacto/), incluye la función esperada,
 
 ## Rescate de personas atrapadas
 
-Las quijadas de la vida son un equipo hidráulico para rescate de personas atrapadas en un vehículo. El separador puede abrir, cortar o mover elementos del automóvil, pero sólo dentro de una maniobra dirigida por personal capacitado.
+Las quijadas de la vida son un equipo hidráulico para rescate de **personas** atrapadas en un vehículo. El separador puede abrir, cortar o mover elementos del automóvil, pero sólo dentro de una maniobra dirigida por personal capacitado.
 
-Antes de utilizar la herramienta, estabiliza el escenario y controla riesgos de incendio. Protección Civil, rescatistas y la corporación deben trabajar con comunicación, práctica y equipo de protección; liberar a una persona no justifica actuar sin un plan seguro.
+Antes de utilizar la herramienta, estabiliza el **escenario** y controla riesgos de incendio. Protección Civil, rescatistas y la corporación deben trabajar con comunicación, práctica y equipo de protección; liberar a una persona no justifica actuar sin un plan seguro.
 
 En accidentes, confirma que nadie permanezca atrapado antes de iniciar el movimiento del vehículo.
 

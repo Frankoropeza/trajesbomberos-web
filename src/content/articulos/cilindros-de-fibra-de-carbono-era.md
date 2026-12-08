@@ -33,11 +33,17 @@ productos:
   - "/equipo-de-respiracion-autonoma/era-de-escape/"
 ---
 
-Un cilindro de fibra de carbono para ERA guarda aire respirable a alta presión para el equipo de respiración autónoma. Su material reduce masa relativa frente a una solución de acero comparable, pero no elimina las obligaciones de inspección, carga, trazabilidad y compatibilidad. Cada cilindro debe trabajar con la válvula, el arnés y el regulador aprobados para su sistema.
+Un cilindro de fibra de carbono para ERA guarda aire respirable a alta presión para el equipo de respiración autónoma. Su material reduce **masa** relativa frente a una solución de acero comparable, pero no elimina las obligaciones de inspección, carga, trazabilidad y compatibilidad. Cada cilindro debe trabajar con la válvula, el arnés y el regulador aprobados para su sistema.
 
 La decisión útil no es “comprar un cilindro de carbono”, sino precisar presión de servicio, autonomía nominal, tipo de válvula, conexión, etiqueta y modelo de ERA. La [guía de partes del equipo de respiración autónoma](/blog/partes-del-equipo-de-respiracion-autonoma/) sitúa el cilindro dentro del conjunto; esta guía se concentra en su cuidado.
 
-La misma lógica aplica a un cilindro nuevo y a uno de reemplazo. Antes de incorporarlo a una unidad, compara la información de etiqueta con la requisición y verifica físicamente su montaje. Así la incompatibilidad se detecta antes de una guardia o de enviarlo a carga.
+La misma lógica aplica a un cilindro nuevo y a uno de reemplazo. Antes de incorporarlo a una unidad, compara la información de **etiqueta** con la requisición y verifica físicamente su montaje. Así la incompatibilidad se detecta antes de una guardia o de enviarlo a carga.
+
+> **En corto**
+> - El cilindro guarda aire respirable a alta presión: su material reduce **masa**, no cambia la física.
+> - La decisión útil no es «comprar carbono», sino precisar **presión de servicio**, válvula y conexión.
+> - La **autonomía nominal** no es el aire disponible: el consumo real depende de la persona y el esfuerzo.
+> - La **etiqueta del cilindro** es la que conserva el control de vida útil y pruebas.
 
 ## Qué almacena y por qué no es universal
 
@@ -49,7 +55,7 @@ El [equipo de respiración autónoma](/equipo-de-respiracion-autonoma/) se cotiz
 
 La categoría publicada declara cilindros de fibra de carbono. La construcción compuesta permite reducir masa relativa frente a acero, un beneficio importante al llevar máscara, arnés, traje, casco y herramientas. Esa ventaja no debe presentarse como un peso exacto si la ficha del cilindro específico no lo publica; compara el conjunto real con configuración y duración nominal requeridas. Lo que ese ahorro representa en la carga total del elemento se revisa en [cuánto pesa un traje de bombero](/blog/cuanto-pesa-un-traje-de-bombero/).
 
-La superficie compuesta requiere protección frente a golpes, cortes, abrasión, exposición a calor y químicos. Un cilindro puede estar presurizado y aun así no ser apto para uso si presenta daño o si no se puede confirmar su historial. La inspección se hace antes y después de uso, y el resultado se registra para evitar que una pieza observada vuelva al rack sin evaluación.
+La superficie **compuesta** requiere protección frente a golpes, cortes, abrasión, exposición a calor y químicos. Un cilindro puede estar presurizado y aun así no ser apto para uso si presenta daño o si no se puede confirmar su historial. La inspección se hace antes y después de uso, y el resultado se registra para evitar que una pieza observada vuelva al rack sin evaluación.
 
 ## Presión y volumen publicados
 
@@ -61,15 +67,15 @@ El [MSA G1 Industrial](/equipo-de-respiracion-autonoma/msa-g1-industrial/) debe 
 
 ## Autonomía nominal frente a aire disponible
 
-Los valores de 30, 45 o 60 minutos son autonomía nominal. El consumo cambia con esfuerzo, calor, estrés, ascenso, arrastre, condición física y tarea. Por ello, el número impreso no es autorización para permanecer ese tiempo ni sustituye la lectura frecuente del manómetro, punto de retorno, reserva y relevo que establezca el servicio.
+Los valores de 30, 45 o 60 minutos son autonomía **nominal**. El consumo cambia con esfuerzo, calor, estrés, ascenso, arrastre, condición física y tarea. Por ello, el número impreso no es autorización para permanecer ese tiempo ni sustituye la lectura frecuente del manómetro, punto de retorno, reserva y relevo que establezca el servicio.
 
-Un cilindro de mayor autonomía nominal puede reducir cambios, pero también cambia masa, balance y logística de carga. Analiza ruta de evacuación, número de usuarios, capacidad de recarga, cilindros de relevo y plan de rescate. Para una entrada industrial o espacio confinado, esas decisiones se completan antes de autorizar el ingreso; no se resuelven cuando la alarma ya está activa.
+Un **cilindro** de mayor autonomía nominal puede reducir cambios, pero también cambia masa, balance y logística de carga. Analiza ruta de evacuación, número de usuarios, capacidad de recarga, cilindros de relevo y plan de rescate. Para una entrada industrial o espacio confinado, esas decisiones se completan antes de autorizar el ingreso; no se resuelven cuando la alarma ya está activa.
 
 ## La etiqueta del cilindro conserva el control
 
 La etiqueta DOT contiene datos de servicio que deben permanecer visibles. Registra sus datos junto con número de serie, asignación, fecha de prueba y resultado de inspecciones. No tapes la etiqueta con pintura, cintas o marcajes improvisados. Si está ilegible, consulta el proceso autorizado antes de cargar, usar o devolver la pieza al inventario.
 
-La etiqueta también evita que se pierda el vínculo entre cilindro y programa aplicable. Una tarjeta de inventario sin identificación de la pieza no reemplaza el marcado del fabricante. Durante recepción, compara presión, modelo, válvula, conexión y documentación con la orden; después, conserva los mismos campos cada vez que el cilindro pasa por inspección, carga o mantenimiento.
+La etiqueta también evita que se pierda el vínculo entre cilindro y programa aplicable. Una tarjeta de inventario sin identificación de la pieza no reemplaza el marcado del fabricante. Durante recepción, compara presión, modelo, válvula, conexión y documentación con la orden; después, **conserva** los mismos campos cada vez que el cilindro pasa por inspección, carga o mantenimiento.
 
 ## Prueba hidrostática y vida de servicio
 
@@ -81,11 +87,11 @@ No afirmamos una vida total de servicio porque la ficha publicada no declara una
 
 Revisa cuerpo del cilindro por golpes, cortes, abrasión, fibra expuesta, contaminación, exposición a calor o químicos y cualquier condición que el fabricante clasifique como anormal. Examina válvula, roscas, protector y zona de conexión por daño, suciedad o dificultad de operación. No abras, repares ni lijes la superficie por cuenta propia.
 
-Después de montarlo, confirma que quede retenido en la placa dorsal y que la válvula, mangueras y regulador trabajen sin fuga. Si recibiste el cilindro tras una intervención, conserva la identificación de qué ocurrió y no lo devuelvas como “lleno y listo” sin inspección. Un reporte breve pero específico ofrece mejor control que una marca genérica de “revisado”.
+Después de montarlo, confirma que quede retenido en la placa dorsal y que la válvula, mangueras y regulador trabajen sin fuga. Si recibiste el cilindro tras una intervención, conserva la identificación de qué ocurrió y no lo devuelvas como “lleno y listo” sin inspección. Un reporte breve pero específico ofrece mejor **control** que una marca genérica de “revisado”.
 
 ## Llenado con aire respirable
 
-El catálogo declara que la carga requiere aire respirable grado D o superior. Requiere además personal, equipo y proceso compatibles que controlen presión, temperatura, conexión y llenado. Un compresor común sin control de calidad no equivale a una fuente autorizada de aire respirable. No transfieras aire entre equipos ni improvises adaptadores.
+El catálogo declara que la carga requiere **aire** respirable grado D o superior. Requiere además personal, equipo y proceso compatibles que controlen presión, temperatura, conexión y llenado. Un compresor común sin control de calidad no equivale a una fuente autorizada de aire respirable. No transfieras aire entre equipos ni improvises adaptadores.
 
 Al terminar, verifica presión conforme a la indicación aplicable, cierre de válvula y ausencia de fuga. Documenta la carga con el control que emplea tu servicio. Si el cilindro, válvula o conexión genera duda, detén el proceso y consulta a quien tenga autorización técnica. La presión alta exige disciplina, no velocidad de rotación.
 

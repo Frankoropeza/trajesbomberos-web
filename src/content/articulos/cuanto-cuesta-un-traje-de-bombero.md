@@ -30,25 +30,38 @@ imagen: "/images/escenas/bomberos-ataque-incendio-manguera.avif"
 imagenAlt: "Bomberos con equipo de protección durante el ataque a un incendio con manguera"
 ---
 
-La pregunta “¿cuánto cuesta un traje de bombero?” parece pedir un dato único, pero describe compras que pueden ser técnicamente muy distintas. Un equipo para brigada, un conjunto estructural certificado y una prenda de aproximación no cubren la misma exposición, no tienen la misma construcción ni se deben evaluar como equivalentes. Una respuesta responsable empieza por definir la operación y termina con una cotización que permita comparar exactamente lo mismo.
+La pregunta “¿cuánto cuesta un **traje** de bombero?” parece pedir un dato único, pero describe compras que pueden ser técnicamente muy distintas. Un equipo para brigada, un conjunto estructural certificado y una prenda de aproximación no cubren la misma exposición, no tienen la misma construcción ni se deben evaluar como equivalentes. Una respuesta responsable empieza por definir la operación y termina con una cotización que permita comparar exactamente lo mismo.
 
 En esta guía no publicamos cifras ni rangos porque ocultarían las variables que cambian una propuesta real: configuración, tallas, volumen, documentación requerida y condiciones de entrega. El objetivo es que quien compra pueda pedir [trajes para bomberos](/trajes/) con criterios verificables y sepa por qué dos ofertas con el mismo nombre pueden ser diferentes.
 
+> **En corto**
+> - «¿Cuánto cuesta?» parece una pregunta de dato único y describe compras técnicamente muy distintas.
+> - Aquí no se publican cifras ni rangos: ocultarían las variables que cambian una propuesta real.
+> - Lo que mueve el precio es la **familia**, el **composite**, la certificación declarada, las tallas y el volumen.
+> - Los accesorios se cotizan por separado: pedirlos dentro del conjunto es lo que descuadra una comparación.
+
 ## La familia de traje es el primer factor
 
-La primera división es funcional. El [traje de brigadista](/trajes/brigadista/) se selecciona para el alcance que defina el análisis de riesgo y la función de la brigada, por ejemplo control inicial y apoyo a evacuación. No sustituye un conjunto destinado a ataque interior. El [traje estructural](/trajes/estructural/) está pensado como sistema para intervención en incendios estructurales, con una construcción de capas y componentes que se evalúan en conjunto.
+La primera división es **funcional**. El [traje de brigadista](/trajes/brigadista/) se selecciona para el alcance que defina el análisis de riesgo y la función de la brigada, por ejemplo control inicial y apoyo a evacuación. No sustituye un conjunto destinado a ataque interior. El [traje estructural](/trajes/estructural/) está pensado como sistema para intervención en incendios estructurales, con una construcción de capas y componentes que se evalúan en conjunto.
 
-También existen prendas de aproximación para exposiciones específicas. No deben llamarse estructurales por conveniencia comercial ni compararse con brigadista sólo porque ambas tengan chaquetón y pantalonera. Antes de solicitar una cotización, documenta qué hará el usuario, si entrará a una atmósfera con humo, qué capacitación tiene y qué equipo complementario llevará. La familia correcta se decide por el riesgo, no por la apariencia ni por el monto disponible.
+También existen prendas de aproximación para exposiciones específicas. No deben llamarse **estructurales** por conveniencia comercial ni compararse con brigadista sólo porque ambas tengan chaquetón y pantalonera. Antes de solicitar una cotización, documenta qué hará el usuario, si entrará a una atmósfera con humo, qué capacitación tiene y qué equipo complementario llevará. La familia correcta se decide por el riesgo, no por la apariencia ni por el monto disponible.
+
+
+| Familia | Para qué se selecciona | Qué NO es |
+| --- | --- | --- |
+| Brigadista | El alcance que defina el análisis de riesgo y la función de la brigada | No es un estructural certificado |
+| Estructural | Ataque interior en edificaciones, con composite de tres capas | No es ropa de estación |
+| Aproximación | Exposiciones específicas | No debe llamarse estructural por conveniencia comercial |
 
 ## El composite y los materiales cambian la configuración
 
 En un estructural, el costo se define sobre el **composite** completo: capa exterior, barrera de humedad y barrera térmica. Las fibras y materiales pueden incluir PBI, Nomex, Kevlar, Stedair o Crosstech según la configuración declarada. Nombrar un material no basta para comparar; hay que saber en qué capa está, cuál es su función, qué combinación exacta integra el conjunto y si corresponde al modelo ofrecido.
 
-Una capa exterior resistente no describe por sí sola la barrera frente a humedad o vapor, ni el aislamiento térmico. Dos chaquetones de apariencia parecida pueden usar composites distintos y ofrecer datos técnicos diferentes. Para profundizar en cómo se leen los indicadores del conjunto, revisa [TPP y THL en traje estructural](/blog/tpp-y-thl-traje-estructural/). La solicitud correcta pide materiales por capa y reporte aplicable a la configuración ofertada, no sólo una lista de fibras en un folleto.
+Una **capa exterior resistente** no describe por sí sola la barrera frente a humedad o vapor, ni el **aislamiento térmico**. Dos chaquetones de **apariencia parecida** pueden usar composites distintos y ofrecer datos técnicos diferentes. Para profundizar en cómo se leen los indicadores del conjunto, revisa [TPP y THL en traje estructural](/blog/tpp-y-thl-traje-estructural/). La solicitud correcta pide materiales por capa y reporte aplicable a la configuración ofertada, no sólo una lista de fibras en un folleto.
 
 ## Certificación, norma y estatus declarado
 
-Para conjuntos estructurales, NFPA 1970, edición 2025, consolidó las referencias previas NFPA 1971, 1975, 1981 y 1982. Para otras familias pueden aplicar referencias distintas, como NFPA 1950, edición 2025, que consolidó 1951, 1977 y 1999. La norma debe coincidir con la familia y con el alcance que se está solicitando.
+Para conjuntos estructurales, NFPA 1970, edición 2025, consolidó las referencias previas NFPA 1971, 1975, 1981 y 1982. Para otras familias pueden aplicar referencias distintas, como NFPA 1950, edición 2025, que consolidó 1951, 1977 y 1999. La norma debe coincidir con la **familia** y con el alcance que se está solicitando.
 
 La cotización debe indicar si el fabricante declara una certificación, bajo qué norma y edición, y qué documento la respalda para el modelo completo. “Equivalente” necesita una explicación concreta: qué desempeño, configuración o documento se está comparando. No es correcto inferir certificación porque aparezca una tela conocida o porque un catálogo use vocabulario técnico.
 
@@ -122,3 +135,10 @@ También es frecuente no revisar la fecha de fabricación. El plazo de vida de s
 **¿El casco, las botas y el ERA están incluidos?** No debe suponerse. Pide que cada pieza aparezca por partida y confirma qué se incluye, qué es compatible y qué se entrega por separado.
 
 **¿Qué fecha de fabricación debo pedir?** Inclúyela como condición de aceptación y verifícala al recibir cada pieza. La vida de servicio del conjunto estructural se cuenta desde esa fecha.
+
+## Fuentes
+
+- [NFPA 1950 — Standard on Protective Ensembles for Technical Rescue, Wildland and Urban Interface…](https://www.nfpa.org/codes-and-standards/nfpa-1950-standard-development/1950) — National Fire Protection Association.
+- [NFPA 1850 — Standard on Selection, Care, and Maintenance of Protective Ensembles](https://www.nfpa.org/codes-and-standards/nfpa-1850-standard-development/1850) — National Fire Protection Association.
+- [NFPA 1970 — Standard on Protective Ensembles for Structural and Proximity Firefighting…](https://www.nfpa.org/codes-and-standards/nfpa-1970-standard-development/1970) — National Fire Protection Association.
+- [NOM-017-STPS-2024, equipo de protección personal](https://dof.gob.mx/nota_detalle_popup.php?codigo=5753280) — Diario Oficial de la Federación, 28 de marzo de 2025.

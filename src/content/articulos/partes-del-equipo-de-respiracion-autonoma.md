@@ -34,31 +34,37 @@ productos:
   - "/capuchas/"
 ---
 
-Las partes del equipo de respiración autónoma no se inspeccionan como accesorios independientes. El ERA sólo cumple su función cuando la máscara conserva sello, los reguladores entregan aire, el cilindro está conectado y en condición, el arnés carga el sistema y los indicadores permiten aplicar el control de aire. Una falla en la interfaz puede inutilizar todo el conjunto.
+Las partes del equipo de respiración autónoma no se inspeccionan como accesorios independientes. El ERA sólo cumple su función cuando la máscara conserva sello, los reguladores entregan aire, el cilindro está conectado y en condición, el arnés carga el sistema y los indicadores permiten aplicar el control de aire. Una falla en la interfaz puede inutilizar todo el **conjunto**.
 
 Este artículo complementa [SCBA: qué es y cómo funciona](/blog/scba-que-es-y-como-funciona/) sin repetir su selección por escenario. La inspección y el mantenimiento siempre siguen el manual del fabricante y el procedimiento de tu servicio; las observaciones siguientes sirven para saber qué debe comprobarse y registrarse.
+
+> **En corto**
+> - Las partes del ERA **no se inspeccionan por separado**: el equipo cumple como conjunto.
+> - El **sello facial** es la condición: sin él, lo demás no protege.
+> - El **regulador de demanda** y el reductor de presión son piezas distintas con fallas distintas.
+> - La inspección y el registro son lo que sostiene el equipo entre salidas.
 
 ## El conjunto se revisa antes de dividirlo
 
 Comienza por identificar modelo, cilindro, máscara y configuración asignada. Revisa que no falten piezas, que no existan daños evidentes y que las conexiones correspondan entre sí. No armes un ERA con elementos visualmente parecidos de otras familias o marcas sin compatibilidad documentada. La [guía de equipo de aire autónomo](/equipo-de-respiracion-autonoma/) señala que válvula, conexión y montaje se definen como sistema.
 
-Después realiza la prueba funcional definida por fabricante: inspección visual, presión, apertura y cierre, fuga, respuesta de regulador, lectura de manómetro y señales de alarma. Este orden evita que una buena máscara o un cilindro lleno oculten una conexión incorrecta. Si alguna etapa no se completa, separa el conjunto y registra la condición antes de volverlo a asignar.
+Después realiza la prueba funcional definida por fabricante: inspección visual, **presión**, apertura y cierre, fuga, respuesta de regulador, lectura de manómetro y señales de alarma. Este orden evita que una buena máscara o un cilindro lleno oculten una conexión incorrecta. Si alguna etapa no se completa, separa el conjunto y registra la condición antes de volverlo a asignar.
 
 ## Máscara, visor y sello facial
 
-La máscara de cara completa crea la interfaz entre usuario y aire suministrado. Revisa mica o visor por rayas, fisuras, opacidad o suciedad; copa nasal, válvula de exhalación, arnés de cabeza y sello facial por desgaste, deformación o contaminación. La talla debe permitir prueba de ajuste y sellar durante movimiento, no sólo cuando la persona está quieta.
+La máscara de cara completa crea la interfaz entre usuario y aire suministrado. Revisa mica o **visor** por rayas, fisuras, opacidad o suciedad; copa nasal, válvula de exhalación, arnés de cabeza y sello facial por desgaste, deformación o contaminación. La talla debe permitir prueba de ajuste y sellar durante movimiento, no sólo cuando la persona está quieta.
 
 Lentes, patillas, vello facial, casco, comunicación y capucha pueden interferir. Prueba la máscara con [capucha para bombero](/capuchas/), casco y cuello del traje en la secuencia real. La [comparación de capucha tradicional y antipartículas](/blog/capucha-de-bombero-tradicional-vs-antiparticulas/) ayuda a considerar cobertura, pero no autoriza una capucha que empuje el sello. Si no se logra sello, se detiene la asignación para corregir la causa.
 
 ## Regulador de demanda
 
-El regulador de demanda se conecta a la máscara y entrega aire conforme a la inhalación. Inspecciona acople, seguros, manguera, sellos y método de desconexión conforme al modelo. No fuerces una pieza que ofrece resistencia ni asumas que un acople con apariencia compatible corresponde al mismo sistema. La fuga o entrega irregular de aire exige sacar el conjunto de servicio y seguir el procedimiento autorizado.
+El regulador de demanda se conecta a la máscara y entrega aire conforme a la inhalación. Inspecciona acople, seguros, manguera, sellos y método de desconexión conforme al modelo. No fuerces una pieza que ofrece resistencia ni asumas que un acople con apariencia compatible corresponde al mismo sistema. La fuga o entrega irregular de aire exige sacar el **conjunto** de servicio y seguir el procedimiento autorizado.
 
 Al probarlo, confirma que el usuario conoce conexión, desconexión de emergencia, lectura de presión y respuesta a alarma. El regulador debe llegar limpio y protegido de golpes durante almacenamiento y transporte. No lo limpies con químicos no indicados ni dejes que una capucha o un elemento de comunicación obstruya el acople. El componente depende tanto de su estado como de la secuencia correcta de uso.
 
 ## Reductor de presión y mangueras
 
-El regulador de primera etapa o reductor recibe el aire de alta presión del cilindro y lo baja antes de que llegue al regulador de demanda. Revisa su conexión con válvula y líneas, estado de mangueras, fijaciones y cualquier signo de rozadura, corte, aplastamiento o fuga. No desmontes o ajustes internamente un reductor fuera del mantenimiento autorizado.
+El regulador de primera etapa o reductor recibe el aire de alta presión del cilindro y lo baja antes de que llegue al regulador de demanda. Revisa su conexión con válvula y líneas, estado de **mangueras**, fijaciones y cualquier signo de rozadura, corte, aplastamiento o fuga. No desmontes o ajustes internamente un reductor fuera del mantenimiento autorizado.
 
 La presión de un cilindro no llega directamente a la máscara; por eso la condición del reductor es crítica aunque quede fuera de la vista durante el uso. La prueba funcional debe confirmar la respuesta del sistema sin que se escuchen fugas o existan daños observables. Registra modelo y servicio realizado para que el técnico autorizado tenga información completa si debe evaluar la pieza.
 
@@ -76,7 +82,7 @@ La alarma ayuda a ejecutar una salida, pero no reemplaza las lecturas periódica
 
 ## Arnés y placa dorsal
 
-El arnés y la placa dorsal distribuyen la masa del cilindro y fijan el sistema al usuario. Revisa correas, hebillas, puntos de anclaje, almohadillas y mecanismos de retención por corte, desgaste, suciedad o cierre incompleto. Ajusta el conjunto con la persona que lo usará y prueba movilidad de hombros, giro de cabeza, agachamiento y acceso a válvula y manómetro.
+El arnés y la **placa** dorsal distribuyen la masa del cilindro y fijan el sistema al usuario. Revisa correas, hebillas, puntos de anclaje, almohadillas y mecanismos de retención por corte, desgaste, suciedad o cierre incompleto. Ajusta el conjunto con la persona que lo usará y prueba movilidad de hombros, giro de cabeza, agachamiento y acceso a válvula y manómetro.
 
 Un arnés demasiado flojo puede desplazar el peso; uno mal ajustado puede limitar movilidad o chocar con el traje. El [ERA de combate](/equipo-de-respiracion-autonoma/era-de-combate/) se debe probar junto con casco, capucha, chaquetón y guantes. No agregues accesorios al arnés sin confirmar que no alteran montaje, escape, comunicaciones o mantenimiento del modelo.
 
@@ -105,11 +111,11 @@ NFPA 1970 absorbió las referencias anteriores NFPA 1981 y NFPA 1982 para ERA de
 | Cilindro y válvula | Almacena y libera aire | Etiqueta, daño, cierre, conexión y fijación |
 | PASS, si aplica | Alerta personal | Activación y estado según manual |
 
-La tabla organiza una inspección; no sustituye los intervalos ni el método del fabricante. Mantén un registro que diga qué se revisó, por quién, con qué resultado y qué pieza se retiró. Así un problema de máscara, válvula o arnés puede rastrearse sin confundirlo con la condición de todo el inventario.
+La tabla organiza una inspección; no sustituye los intervalos ni el método del fabricante. Mantén un registro que diga qué se revisó, por quién, con qué resultado y qué pieza se retiró. Así un problema de máscara, **válvula** o arnés puede rastrearse sin confundirlo con la condición de todo el inventario.
 
 ## Interfaces con casco, capucha y traje
 
-El equipo respiratorio se usa junto con otras barreras. Coloca máscara, capucha, arnés, casco y chaquetón en el orden definido por la corporación; comprueba sello, cobertura de cuello, campo visual, movimiento, acceso al regulador y lectura de manómetro. La prueba puede revelar que una talla o accesorio interfiere aunque cada pieza individual esté en buen estado.
+El equipo respiratorio se usa junto con otras barreras. Coloca máscara, capucha, arnés, casco y chaquetón en el orden definido por la corporación; comprueba **sello**, cobertura de cuello, campo visual, movimiento, acceso al regulador y lectura de manómetro. La prueba puede revelar que una talla o accesorio interfiere aunque cada pieza individual esté en buen estado.
 
 Las interfaces deben revisarse con el modelo exacto. Un cambio de casco, capucha, comunicación o máscara exige volver a probar el conjunto. LORICA puede reunir los componentes cotizados, pero la validación de ajuste y el procedimiento operativo siguen siendo responsabilidad de la organización usuaria.
 

@@ -38,6 +38,12 @@ Piensa en el regreso de un incendio largo. La cuadrilla sube a la unidad todaví
 
 El 1 de julio de 2022, la Agencia Internacional de Investigación sobre el Cáncer (IARC), de la OMS, clasificó la exposición ocupacional como bombero en el Grupo 1: cancerígena para los humanos. Es su categoría más alta, la misma que comparten el asbesto o el humo de tabaco. El cáncer en bomberos dejó de ser una sospecha, y la buena noticia es que buena parte de la exposición se puede reducir con equipo adecuado y hábitos claros. Esta guía no sustituye la orientación médica ni el programa de salud ocupacional de tu corporación; su objetivo es que el equipo trabaje a favor de quien lo usa.
 
+> **En corto**
+> - La **IARC** clasificó la exposición ocupacional como bombero en el **Grupo 1**: cancerígena para los humanos (1 de julio de 2022).
+> - Los contaminantes entran por vía **dérmica y respiratoria**, también después de apagar.
+> - La **capucha** es la pieza que más se ensucia y la que más contacto tiene con la piel.
+> - La descontaminación empieza **en la escena**, no al llegar a la estación.
+
 ## Qué estableció la IARC
 
 La evaluación encontró evidencia suficiente de que la exposición ocupacional como bombero causa mesotelioma y cáncer de vejiga. También encontró evidencia limitada para cáncer de colon, próstata, testículo, melanoma de piel y linfoma no Hodgkin.

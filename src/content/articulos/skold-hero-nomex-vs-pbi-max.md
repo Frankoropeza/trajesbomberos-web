@@ -37,9 +37,15 @@ productos:
   - "/equipo-de-respiracion-autonoma/skold-phantom/"
 ---
 
-La comparación Sköld Hero Nomex vs PBI Max no se resuelve diciendo que una fibra “gana” a otra. Ambos son trajes estructurales del catálogo, con cuello tipo escudo, DRD, puño Kevlar, refuerzos Stedshield y elementos que deben probarse con ERA. Lo que cambia de forma verificable es el exterior que declaran, las opciones de configuración y el estatus normativo publicado.
+La comparación Sköld **Hero** Nomex vs PBI Max no se resuelve diciendo que una fibra “gana” a otra. Ambos son trajes estructurales del catálogo, con cuello tipo escudo, DRD, puño Kevlar, refuerzos Stedshield y elementos que deben probarse con ERA. Lo que cambia de forma verificable es el exterior que declaran, las opciones de configuración y el estatus normativo publicado.
 
-Si vas a solicitar un traje Sköld, exige que la cotización diga el modelo completo, capa exterior, talla, accesorios y documento correspondiente. Esto evita elegir una línea por nombre y recibir una configuración distinta a la evaluada.
+Si vas a solicitar un traje Sköld, exige que la cotización diga el modelo completo, capa **exterior**, talla, accesorios y documento correspondiente. Esto evita elegir una línea por nombre y recibir una configuración distinta a la evaluada.
+
+> **En corto**
+> - La comparación no se resuelve diciendo que una fibra «gana»: son configuraciones distintas.
+> - Ambos son trajes estructurales del catálogo, con **capa exterior** diferente.
+> - La alternativa de exterior **debe quedar escrita** en la cotización, no sobreentendida.
+> - Pide modelo completo, exterior, talla, accesorios y el documento correspondiente.
 
 ## Lo que comparten los dos Hero
 
@@ -64,13 +70,13 @@ El [Sköld Hero Nomex IIIA](/trajes/estructural/modelos/skold-hero-nomex/) se pu
 
 La ficha agrega porta linternas y bolsillo porta radios. En la prueba, usa radio y lámpara reales con guante puesto para comprobar acceso y que no interfieran con máscara o correas del ERA. Al recibir, coteja exterior, color, talla, bolsillos, refuerzos y MH60435 contra la orden.
 
-Una partida puede redactarse con el modelo Hero Nomex IIIA, la alternativa de exterior elegida, talla, bolsillos y accesorios, seguida de la referencia UL publicada. Ese nivel de detalle permite cotejar la entrega con la ficha sin convertir las opciones de la línea en características implícitas de todas las prendas.
+Una partida puede redactarse con el modelo Hero **Nomex** IIIA, la alternativa de exterior elegida, talla, bolsillos y accesorios, seguida de la referencia UL publicada. Ese nivel de detalle permite cotejar la entrega con la ficha sin convertir las opciones de la línea en características implícitas de todas las prendas.
 
 ## Hero PBI MAX: exterior específico, estatus distinto
 
 Hero PBI MAX declara capa exterior PBI MAX, cuello escudo y DRD en espalda. También identifica un bolsillo superior derecho y dos inferiores, además de bies y banda reflectante. El fabricante comunica una referencia equivalente a NFPA 1971 edición 2018; la ficha no lo presenta como certificado UL. Esta diferencia se debe conservar literalmente en un expediente o pliego.
 
-Las barreras interiores y el peso total no están publicados en la ficha disponible. Se confirman al cotizar para la configuración solicitada. No atribuyas a este modelo la certificación de Hero Nomex IIIA, ni asumas que una fibra exterior define por sí misma la protección final del composite.
+Las barreras interiores y el peso total no están publicados en la ficha disponible. Se confirman al cotizar para la configuración solicitada. No atribuyas a este modelo la certificación de Hero Nomex **IIIA**, ni asumas que una fibra exterior define por sí misma la protección final del composite.
 
 ## Cuándo conviene evaluar cada uno
 
@@ -98,19 +104,19 @@ El DRD debe seguir accesible con ERA puesto. Los bolsillos deben abrirse con gua
 
 ### Documentos que conviene pedir
 
-Pide modelo, capa exterior, talla, accesorios, configuración y declaración aplicable. Para Hero Nomex IIIA solicita la documentación que corresponda a UL MH60435 y configuración elegida. Para Hero PBI MAX solicita la declaración de equivalencia y las capas que deben confirmarse. En ambos casos separa prendas, casco, guantes, botas, capucha y ERA por partida.
+Pide modelo, capa exterior, talla, accesorios, configuración y declaración aplicable. Para Hero **Nomex** IIIA solicita la documentación que corresponda a UL MH60435 y configuración elegida. Para Hero PBI MAX solicita la declaración de equivalencia y las capas que deben confirmarse. En ambos casos separa prendas, casco, guantes, botas, capucha y ERA por partida.
 
 Una comparación entre propuestas necesita que ambas describan el mismo alcance. La [comparativa de trajes estructurales Romak](/blog/trajes-estructurales-romak-comparativa/) usa ese mismo principio: no hay equivalencia defendible cuando cambian materiales o documentos sin declararlo.
 
 ## Errores frecuentes al comprar trajes Sköld
 
-Un error frecuente es ordenar Hero Nomex IIIA por la certificación y dejar abierta la alternativa de exterior. Otro es pedir Hero PBI MAX con una condición normativa distinta a la que su ficha comunica. Ambos problemas se evitan separando modelo, exterior, barreras a confirmar, talla, componentes y declaración en la misma partida. La comparación honesta no completa esos campos con experiencia de otra línea.
+Un error frecuente es ordenar Hero Nomex IIIA por la certificación y dejar abierta la **alternativa** de exterior. Otro es pedir Hero PBI MAX con una condición normativa distinta a la que su ficha comunica. Ambos problemas se evitan separando modelo, exterior, barreras a confirmar, talla, componentes y declaración en la misma partida. La comparación honesta no completa esos campos con experiencia de otra línea.
 
 Para licitación, conserva los documentos de cada componente en expedientes separados. Un casco Viking, una bota Workman o un ERA Phantöm no adquieren la certificación del chaquetón por compartir marca. Del mismo modo, una declaración de una bota no define el alcance de una prenda. Esta separación simplifica aclaraciones y hace más clara la recepción.
 
-Después de uso, inspecciona bies, banda, zipper, velcro, puños, tirantes y Stedshield conforme a las instrucciones aplicables. Ante daño o contaminación, aparta la pieza y evalúa su condición antes de reintegrarla. El registro de la configuración inicial permite saber qué se modifica y qué interfaz debe probarse otra vez.
+Después de uso, inspecciona bies, banda, zipper, velcro, puños, tirantes y Stedshield conforme a las instrucciones aplicables. Ante daño o contaminación, aparta la pieza y evalúa su condición antes de reintegrarla. El registro de la configuración inicial permite saber qué se modifica y qué **interfaz** debe probarse otra vez.
 
-Al comparar alternativas, pide que cualquier sustitución quede escrita antes de la entrega. Un cambio de exterior, bolsillo o componente de retención requiere revisar la ficha y repetir la maniobra que puede afectar. Mantener esa disciplina evita que el nombre Hero o la marca Sköld oculten una diferencia operativa.
+Al comparar alternativas, pide que cualquier sustitución quede **escrita** antes de la entrega. Un cambio de exterior, bolsillo o componente de retención requiere revisar la ficha y repetir la maniobra que puede afectar. Mantener esa disciplina evita que el nombre Hero o la marca Sköld oculten una diferencia operativa.
 
 ## Cómo lo cotizamos
 

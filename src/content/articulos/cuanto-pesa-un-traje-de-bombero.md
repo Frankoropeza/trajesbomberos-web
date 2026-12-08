@@ -41,11 +41,17 @@ Cuando preguntas cuánto pesa un traje de bombero, la respuesta útil no es el p
 
 Como referencia orientativa, un equipo completo con ERA puede quedar entre 20 y 35 kg según configuración; un ERA con cilindro de fibra de carbono ronda de forma orientativa 10 a 15 kg. No son cifras de masa de un modelo específico ni sustituyen la ficha técnica: sirven para dimensionar la carga que se debe probar antes de comprar.
 
+> **En corto**
+> - El peso útil no es el de la prenda colgada: es el del **conjunto que carga la persona**.
+> - Un equipo completo con ERA queda, como referencia orientativa, entre **20 y 35 kg**.
+> - El conjunto **pesa más durante el uso**: el agua y el esfuerzo cambian la carga real.
+> - Cada familia de protección tiene su propio peso: estructural, forestal y aproximación no se comparan.
+
 ## El peso del traje no es el peso del equipo completo
 
 El [traje estructural](/trajes/estructural/) se compone de chaquetón y pantalonera, normalmente con tres capas. Su masa depende de exterior, barrera de humedad, barrera térmica, refuerzos, cinta reflejante, herrajes y talla. A eso se suman las piezas que protegen las transiciones del cuerpo; por eso un dato de una sola prenda no describe la carga operativa.
 
-Separar la pregunta en dos evita una compra equivocada. Primero pregunta qué pesa la pieza que vas a reponer. Después pregunta cuánto pesa la configuración que la persona usará en guardia. Si el fabricante no declara un peso del conjunto en su ficha, se confirma al cotizar y no se debe inventar un número para compararlo.
+Separar la pregunta en dos evita una compra equivocada. Primero pregunta qué pesa la pieza que vas a reponer. Después pregunta cuánto pesa la configuración que la persona usará en guardia. Si el fabricante no declara un **peso** del conjunto en su ficha, se confirma al cotizar y no se debe inventar un número para compararlo.
 
 ## Qué se suma, pieza por pieza
 
@@ -63,18 +69,18 @@ Después se integran casco, capucha, guantes y botas. La bota suele sentirse má
 
 ## Por qué el peso importa en una emergencia
 
-Más carga puede aumentar fatiga y el esfuerzo para subir, gatear, arrastrar manguera o levantar una herramienta. También contribuye al estrés térmico: el trabajo físico genera calor dentro de un sistema que debe proteger frente a calor externo. El objetivo no es perseguir el equipo más ligero, sino elegir un conjunto con alcance comprobable y una configuración que la persona pueda usar correctamente.
+Más carga puede aumentar fatiga y el esfuerzo para subir, gatear, arrastrar manguera o levantar una herramienta. También contribuye al estrés térmico: el trabajo físico genera calor dentro de un sistema que debe proteger frente a calor externo. El objetivo no es perseguir el equipo más ligero, sino elegir un **conjunto** con alcance comprobable y una configuración que la persona pueda usar correctamente.
 
 La movilidad importa igual. Un equipo que se desplaza al levantar brazos puede abrir interfaces en cuello, muñecas, cintura o bota. En la guía de [partes del traje de bombero](/blog/partes-del-traje-de-bombero/) explicamos por qué esas uniones se prueban con el conjunto puesto. Una talla demasiado grande puede sumar material que estorba; una pequeña puede obligar al cuerpo a pelear contra las capas.
 
 ## Lo que hace que el conjunto pese más durante el uso
 
-La cifra de una ficha se toma en condición seca y con una configuración definida. En servicio aparecen factores que la ficha de una prenda no puede anticipar:
+La cifra de una **ficha** se toma en condición seca y con una configuración definida. En servicio aparecen factores que la ficha de una prenda no puede anticipar:
 
 - La humedad retenida después de agua, sudor o limpieza agrega carga y modifica el confort.
 - Refuerzos de rodilla, hombro, codo o talón suman material donde hay desgaste.
 - Bolsillos ocupados, radio, iluminación y dispositivo PASS concentran peso en el frente o en el cinturón.
-- Una capa adicional debajo del traje cambia ajuste y capacidad de movimiento.
+- Una capa adicional debajo del **traje** cambia ajuste y capacidad de movimiento.
 - El cilindro y los accesorios del ERA se eligen para una operación concreta, no como relleno de una partida.
 
 No uses estos factores para justificar una configuración sin datos. Úsalos para preparar una prueba física: caminar, subir escalera, arrodillarse, mirar hacia arriba, alcanzar el radio y colocarse la máscara. La relación entre [TPP y THL del traje estructural](/blog/tpp-y-thl-traje-estructural/) también importa, porque protección térmica y liberación de calor se leen sobre el composite, no sobre el peso total.
@@ -83,7 +89,7 @@ No uses estos factores para justificar una configuración sin datos. Úsalos par
 
 El estructural integra tres capas y se selecciona para la operación que exige ese alcance. Un traje brigadista, forestal o de aproximación no se puede declarar “más ligero” o “más pesado” sin decir modelo y configuración; sus construcciones y riesgos son distintos. El [traje brigadista](/trajes/brigadista/) puede priorizar otra forma de trabajo, mientras el [traje forestal](/trajes/forestal/) suele plantearse para jornadas de vegetación con una construcción distinta.
 
-La consecuencia práctica es simple: no reduzcas carga bajando de familia sin que el análisis de riesgo lo permita. Un brigadista no sustituye a un estructural para ataque interior, y un estructural no se vuelve la opción automática para una jornada forestal. La protección correcta define el punto de partida; después ajustas talla, accesorios y configuración.
+La consecuencia práctica es simple: no reduzcas carga bajando de **familia** sin que el análisis de riesgo lo permita. Un brigadista no sustituye a un estructural para ataque interior, y un estructural no se vuelve la opción automática para una jornada forestal. La protección correcta define el punto de partida; después ajustas talla, accesorios y configuración.
 
 ## Modelos donde la ficha permite hablar de construcción ligera
 
@@ -101,13 +107,13 @@ Ordena los accesorios. Una radio en una bolsa compatible, una lámpara prevista 
 
 ### La prueba de carga debe hacerse con todo el conjunto
 
-Una prueba de talla útil no se hace con pantalón de calle ni con el traje aislado. La persona debe usar botas, guantes, capucha, casco y, si corresponde, máscara y ERA. Observa cuello, muñecas, cintura y transición pantalón-bota mientras realiza movimientos de trabajo. Si una interfaz se abre o un componente bloquea el acceso a radio, el problema se corrige antes de liberar la orden.
+Una prueba de talla útil no se hace con pantalón de calle ni con el **traje** aislado. La persona debe usar botas, guantes, capucha, casco y, si corresponde, máscara y ERA. Observa cuello, muñecas, cintura y transición pantalón-bota mientras realiza movimientos de trabajo. Si una interfaz se abre o un componente bloquea el acceso a radio, el problema se corrige antes de liberar la orden.
 
 También registra modelo, talla, exterior, barreras, complementos y responsable. Ese registro permite reponer una pieza sin alterar la configuración de servicio. Si vas a armar un conjunto desde cero, toma el [kit estructural](/kits/kit-estructural/) como punto de partida de componentes, pero especifica cada pieza por separado.
 
 ## Registro de prueba y configuración
 
-Antes de aprobar una configuración, registra usuario, talla, piezas, accesorios y observaciones de movilidad. Ese registro permite comparar la carga real entre configuraciones y repetir la prueba cuando cambia una pieza, sin atribuir un peso no publicado a un modelo.
+Antes de aprobar una configuración, registra usuario, talla, piezas, accesorios y observaciones de movilidad. Ese registro permite comparar la carga real entre configuraciones y repetir la prueba cuando cambia una **pieza**, sin atribuir un peso no publicado a un modelo.
 
 Si la compra contempla varios turnos, prueba una muestra representativa de tallas y funciones antes de cerrar el listado. La carga debe ser funcional tanto para quien usa radio como para quien opera con ERA o lleva una herramienta; una sola medición no describe todas las asignaciones.
 

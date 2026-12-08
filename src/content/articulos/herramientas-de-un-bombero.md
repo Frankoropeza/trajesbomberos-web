@@ -37,13 +37,19 @@ productos:
   - "/kits/"
 ---
 
-Las herramientas de un bombero forman una dotación funcional, no una colección de objetos parecidos. Define primero qué operaciones autoriza la corporación, quién las ejecuta y dónde quedará cada pieza; después compara medidas, materiales y compatibilidad con el equipo existente.
+Las **herramientas** de un bombero forman una dotación funcional, no una colección de objetos parecidos. Define primero qué operaciones autoriza la corporación, quién las ejecuta y dónde quedará cada pieza; después compara medidas, materiales y compatibilidad con el equipo existente.
 
 Una compra completa también prevé inspección, limpieza, resguardo y reemplazo. La [guía de equipo de bombero completo](/blog/equipo-de-bombero-completo/) ayuda a ubicar las herramientas dentro del conjunto de protección, pero ninguna pieza sustituye el mando, el procedimiento ni la capacitación de la cuadrilla.
 
+> **En corto**
+> - La dotación es **funcional**: primero las operaciones que la corporación autoriza, después la compra.
+> - Cada operación tiene su mapa de herramientas; mezclarlas produce equipo que nadie usa.
+> - **Entrada forzada**, ventilación, revisión e iluminación son familias distintas.
+> - Una compra completa prevé inspección, limpieza, resguardo y **reemplazo**.
+
 ## La operación determina la herramienta
 
-La dotación comienza con una pregunta concreta: ¿qué maniobra debe resolver cada unidad? Una herramienta manual puede servir para corte, golpe, alcance o apalancamiento; un sistema hidráulico atiende rescate técnico; una manguera conduce agua; una linterna conserva visibilidad. Juntarlas bajo el nombre de “equipo de bomberos” impide revisar si realmente cubren el riesgo.
+La dotación comienza con una pregunta concreta: ¿qué maniobra debe resolver cada unidad? Una **herramienta** manual puede servir para corte, golpe, alcance o apalancamiento; un sistema hidráulico atiende rescate técnico; una manguera conduce agua; una linterna conserva visibilidad. Juntarlas bajo el nombre de “equipo de bomberos” impide revisar si realmente cubren el riesgo.
 
 La compra debe nombrar una función y una ubicación. Pide una [herramienta para bomberos](/herramientas/) con su tipo de cabeza, mango, longitud y soporte; pide un componente de rescate con sus interfaces; pide una línea con diámetro, longitud, acoples y roscas. Cuando la ficha no publica peso, medida o certificación, no se debe completar el dato por costumbre: se solicita al fabricante antes de cerrar la partida.
 
@@ -65,11 +71,11 @@ La tabla no prescribe una maniobra. Sirve para que inventario, capacitación y r
 
 La [hacha de bombero](/herramientas/hacha-de-bombero/) combina corte y golpe según su cabeza y mango; la [barra Halligan](/herramientas/barra-halligan/) aporta extremos para apalancamiento; el [gancho bichero](/herramientas/gancho-bichero/) permite alcance, jalado o revisión desde una posición definida. El juego no convierte estas operaciones en seguras por sí mismo: se emplea únicamente bajo los procedimientos de entrada forzada y con la capacitación de la corporación. La guía de [entrada forzada con hacha, barra Halligan y gancho](/blog/entrada-forzada-hacha-halligan-gancho/) compara las tres herramientas con los datos de ficha.
 
-Compara cada una por la tarea, espacio de giro, distancia posible, material, longitud y método de sujeción. La ficha de la Halligan Romak HAC1007 declara acero inoxidable, 91 cm de largo, 90 cm de extremo a extremo y 6 lb (3.36 kg). Esos datos sirven para comprobar el soporte de la unidad, no para afirmar que toda barra tiene esa medida. Las fichas de herramienta manual no publican una norma específica general; se conserva la especificación declarada por modelo.
+Compara cada una por la tarea, espacio de giro, distancia posible, material, longitud y método de sujeción. La ficha de la **Halligan** Romak HAC1007 declara acero inoxidable, 91 cm de largo, 90 cm de extremo a extremo y 6 lb (3.36 kg). Esos datos sirven para comprobar el soporte de la unidad, no para afirmar que toda barra tiene esa medida. Las fichas de herramienta manual no publican una norma específica general; se conserva la especificación declarada por modelo.
 
 ## Ventilación, revisión e iluminación
 
-Una revisión requiere controlar qué se alcanza y qué puede moverse, no sólo disponer de una herramienta larga. El gancho se selecciona por punta, tipo de mango, longitud y protección para transporte. No se utiliza como palanca improvisada ni sobre elementos cuya energía, carga o estabilidad no estén evaluadas. Mantén a las personas fuera de una trayectoria posible y remite la técnica a entrenamiento y procedimiento corporativo.
+Una revisión requiere controlar qué se alcanza y qué puede moverse, no sólo disponer de una herramienta larga. El **gancho** se selecciona por punta, tipo de mango, longitud y protección para transporte. No se utiliza como palanca improvisada ni sobre elementos cuya energía, carga o estabilidad no estén evaluadas. Mantén a las personas fuera de una trayectoria posible y remite la técnica a entrenamiento y procedimiento corporativo.
 
 La iluminación apoya la lectura del entorno, pero no sustituye atmósfera segura ni comunicación. Para una [linterna de bombero](/accesorios/linterna-de-bombero/), pide tipo de montaje, autonomía y datos que la ficha publique, además del soporte que evite que golpee otro equipo. Prueba el conjunto con guantes y casco si esa es su ubicación. Una lámpara encendida en recepción no confirma que conserve posición, acceso y estado de carga durante una guardia.
 
@@ -101,7 +107,7 @@ Los [adaptadores y conexiones](/mangueras-y-accesorios/conexiones-y-adaptadores/
 
 La inspección de salida busca deformación, corrosión, puntas o filos dañados, uniones flojas, mangueras agrietadas, juntas alteradas y soportes incompletos. La limpieza remueve tierra, humedad, ceniza y residuos para revelar condiciones; no corrige una fisura, un mango astillado, una rosca cruzada o una pala deformada. Retira la pieza y registra qué modelo, condición y ubicación necesita evaluación o reemplazo.
 
-Un inventario útil registra función, modelo, medida declarada, ubicación, responsable, fecha de revisión y condición. Agrupa por unidad y no sólo por almacén: una llave sin el hidrante que atiende o una Halligan sin soporte no están disponibles de manera confiable. La recepción coteja cada dato contra la orden y prueba las interfaces en una revisión controlada antes de asignar al servicio.
+Un inventario útil registra función, modelo, medida declarada, ubicación, responsable, fecha de **revisión** y condición. Agrupa por unidad y no sólo por almacén: una llave sin el hidrante que atiende o una Halligan sin soporte no están disponibles de manera confiable. La recepción coteja cada dato contra la orden y prueba las interfaces en una revisión controlada antes de asignar al servicio.
 
 **Qué se cotiza como kit.**
 
@@ -139,4 +145,4 @@ Para [cotizar equipo de bomberos](/contacto/), incluye fotos o medidas del compa
 
 Las herramientas de bomberos se organizan por función: herramientas de entrada forzada, líneas de agua, rescate y operación forestal. Una barra Halligan, hacha de bombero, gancho o herramienta de entrada se entrega con inspección y capacitación para la maniobra autorizada.
 
-El equipo contra incendios también incluye manguera, boquilla, casco de bombero y guante. Para una emergencia, registra estado, agarre, mango, filo y accesorios; no uses una herramienta portátil de rescate como sustituto de equipo para apagar o ventilar.
+El equipo contra incendios también incluye manguera, boquilla, casco de bombero y guante. Para una emergencia, registra estado, agarre, mango, filo y accesorios; no uses una **herramienta** portátil de rescate como sustituto de equipo para apagar o ventilar.

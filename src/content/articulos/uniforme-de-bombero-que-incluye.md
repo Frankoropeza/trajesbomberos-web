@@ -35,6 +35,12 @@ Cuando alguien pide un **uniforme de bombero**, puede estar hablando de cosas mu
 
 La forma útil de ordenar la conversación no es por color ni por fotografía, sino por exposición. La ropa de estación identifica al personal y sirve para actividades rutinarias. El equipo de protección personal se selecciona para un riesgo definido. Un [traje de bombero](/trajes/) reúne familias distintas; ninguna se vuelve intercambiable porque comparta una silueta o una cinta reflejante. Si lo que necesitas es equipar a una persona para la emergencia, parte de la lista de [equipo de bombero completo](/blog/equipo-de-bombero-completo/) y de las [partes del traje de bombero](/blog/partes-del-traje-de-bombero/).
 
+> **En corto**
+> - «Uniforme de bombero» nombra cosas distintas: ropa de estación y **conjunto de protección**.
+> - La conversación se ordena por **exposición**, no por color ni fotografía.
+> - La ropa de estación identifica al personal; **no debe asumirse como protección para el fuego**.
+> - En brigada industrial lo que se compra es **dotación de EPP**, no uniforme.
+
 ## Qué se entiende por uniforme de bombero en México
 
 En uso cotidiano, el uniforme es la ropa de estación o de diario: prendas que permiten identificar al cuerpo de bomberos, mantener una imagen uniforme y trabajar en guardia, capacitación, inspecciones o traslado. Puede incluir camisa, pantalón, botas de estación, gorra e identificación. Su diseño debe facilitar movilidad y mantenimiento, pero no se debe asumir que sustituye una barrera contra calor, humo o flama.
@@ -42,6 +48,13 @@ En uso cotidiano, el uniforme es la ropa de estación o de diario: prendas que p
 El traje de protección es otra categoría. Un [traje estructural](/trajes/estructural/) se usa para la intervención en incendios estructurales y se construye como un sistema de capas. Un traje de brigadista atiende la función definida para una brigada contra incendio. Un equipo forestal responde a vegetación y a otra carga de trabajo. Llamar “uniforme” a todo puede ser cómodo en una orden de compra, pero borra diferencias que importan al momento de usarlo.
 
 También existe una razón operativa para mantener la separación. Quien llega a estación con ropa de diario tiene que conservar limpio y disponible el EPP para una salida. Usar el conjunto estructural como uniforme cotidiano incrementa desgaste, contamina el área de trabajo y hace que el equipo deje de estar listo cuando realmente se necesita.
+
+
+| Qué se pide | Qué es | Para qué sirve |
+| --- | --- | --- |
+| Ropa de estación | Camisa, pantalón y emblemas | Identificar al personal durante el turno |
+| Conjunto de protección | Chaquetón y pantalonera con casco, monja, guantes y botas | Trabajar frente al fuego |
+| Dotación de brigada | EPP asignado por nivel de actuación | Responder un conato sin convertirlo en ataque interior |
 
 ## Las piezas de la ropa de estación
 
@@ -117,3 +130,9 @@ Por último, evita elegir con base exclusiva en color, parches o fotografía. La
 Las características del uniforme deben responder al usuario y a su jornada. La vestimenta de estación puede incluir camisa, pantalón y tirante, mientras que el traje de protección integra piezas distintas para incendio, rescate o brigada.
 
 Una norma o estándar se revisa contra el modelo completo. Si se pide tela Nomex, confirma su alcance documental y no la presentes como sustituto de una prenda para combate de incendios.
+
+## Fuentes
+
+- [NFPA 1950 — Standard on Protective Ensembles for Technical Rescue, Wildland and Urban Interface…](https://www.nfpa.org/codes-and-standards/nfpa-1950-standard-development/1950) — National Fire Protection Association.
+- [NOM-017-STPS-2024, equipo de protección personal](https://dof.gob.mx/nota_detalle_popup.php?codigo=5753280) — Diario Oficial de la Federación, 28 de marzo de 2025.
+- [NOM-002-STPS-2010, prevención y protección contra incendios en los centros de trabajo](https://dof.gob.mx/normasOficiales/4228/stps/stps.htm) — Diario Oficial de la Federación.

@@ -20,9 +20,15 @@ imagenAlt: "Bombero con guantes y traje estructural apoyado en un hacha y una ba
 productos: ["/herramientas/hacha-de-bombero/", "/herramientas/barra-halligan/", "/herramientas/gancho-bichero/", "/herramientas/romak-hac1007/", "/herramientas/", "/guantes/guante-estructural/", "/trajes/estructural/"]
 ---
 
-Una hacha de bombero corta o golpea según su cabeza; una barra Halligan permite apalancamiento; un gancho bichero da alcance para jalar o revisar. Comprar las tres como si fueran variantes de una misma pieza deja sin definir la maniobra, el espacio y el soporte de la unidad.
+Una **hacha** de bombero corta o golpea según su cabeza; una barra Halligan permite apalancamiento; un gancho bichero da alcance para jalar o revisar. Comprar las tres como si fueran variantes de una misma pieza deja sin definir la maniobra, el espacio y el soporte de la unidad.
 
 Estas herramientas no enseñan entrada forzada. Su empleo exige personal capacitado, mando, evaluación de escena y el [equipo de bombero completo](/blog/equipo-de-bombero-completo/) que corresponde al riesgo.
+
+> **En corto**
+> - Tres herramientas, tres funciones: cortar o golpear, **apalancar** y dar alcance.
+> - Comprar las tres sin definir la maniobra deja equipo que nadie usa.
+> - El juego de **hacha y Halligan** trabaja en pareja: es un sistema, no dos compras.
+> - Estas herramientas no enseñan entrada forzada: exigen personal capacitado y mando.
 
 ## Tres herramientas, tres funciones
 
@@ -30,9 +36,9 @@ La [hacha de bombero](/herramientas/hacha-de-bombero/) se elige por tipo de cabe
 
 La [barra Halligan](/herramientas/barra-halligan/), también llamada Hooligan en algunas fichas, tiene extremos y pico para apalancamiento. El [gancho bichero](/herramientas/gancho-bichero/) no es una palanca: ayuda a alcanzar, jalar o revisar desde posición definida. Sus puntas, mango y longitud requieren protección y una zona de trabajo controlada.
 
-La hacha de cabeza plana concentra una superficie de golpe y un filo; una hacha con pico añade una punta posterior. Esa diferencia se describe en la orden porque cambia la función que se pretende cubrir, la funda necesaria y el modo en que se acomodará. No convierte una cabeza en sustituta automática de la otra: el mando define la herramienta conforme a la tarea autorizada y al entrenamiento de la dotación.
+La hacha de cabeza plana concentra una superficie de golpe y un **filo**; una hacha con pico añade una punta posterior. Esa diferencia se describe en la orden porque cambia la función que se pretende cubrir, la funda necesaria y el modo en que se acomodará. No convierte una cabeza en sustituta automática de la otra: el mando define la herramienta conforme a la tarea autorizada y al entrenamiento de la dotación.
 
-En la Halligan, la horquilla, la cuña o *adz* y la punta son extremos con geometrías distintas para las tareas de apalancamiento previstas. Pide la forma de extremos y no sólo el nombre de la barra. El soporte debe cubrir o inmovilizar esos extremos para que no golpeen los acoples, el ERA, las mangueras o el EPP durante el desplazamiento de la unidad.
+En la **Halligan**, la horquilla, la cuña o *adz* y la punta son extremos con geometrías distintas para las tareas de apalancamiento previstas. Pide la forma de extremos y no sólo el nombre de la barra. El soporte debe cubrir o inmovilizar esos extremos para que no golpeen los acoples, el ERA, las mangueras o el EPP durante el desplazamiento de la unidad.
 
 ## Comparativa de selección
 
@@ -48,13 +54,13 @@ La tabla ordena una requisición; no prescribe técnicas. El comprador debe prob
 
 La combinación se solicita cuando el procedimiento requiere herramientas complementarias de corte, golpe y apalancamiento. No se adquiere por tradición: confirma que ambas puedan sujetarse sin soltarse durante traslado, que las puntas no dañen mangueras o EPP y que las personas asignadas tengan entrenamiento vigente para la tarea. La guía de [herramientas de un bombero](/blog/herramientas-de-un-bombero/) ayuda a separar esta dotación de rescate, forestal y abastecimiento.
 
-No escribas “juego de entrada” sin identificar las piezas. Incluye modelo de hacha, modelo de barra, fundas, soportes, cantidad por unidad y cualquier dato publicado. Así evitas recibir una barra de tamaño distinto o un hacha con mango incompatible con la política de mantenimiento.
+No escribas “**juego** de entrada” sin identificar las piezas. Incluye modelo de hacha, modelo de barra, fundas, soportes, cantidad por unidad y cualquier dato publicado. Así evitas recibir una barra de tamaño distinto o un hacha con mango incompatible con la política de mantenimiento.
 
 ## Datos publicados de la Romak HAC1007
 
 La ficha de [Romak HAC1007](/herramientas/romak-hac1007/) declara barra Halligan de acero inoxidable, extremos y pico para apalancamiento, 91 cm de largo, 90 cm de extremo a extremo y 6 lb (3.36 kg). También la sitúa en operaciones de rescate y entrada forzada. Estas dimensiones permiten revisar soporte y transporte; no establecen una medida operativa universal.
 
-La ficha indica que no aplica una norma publicada para esta barra. Por eso una cotización debe decir HAC1007, material, medidas y accesorios ofrecidos, no añadir una certificación genérica. Para cualquier alternativa, pide su propia ficha antes de compararla con esta referencia.
+La ficha indica que no aplica una norma publicada para esta barra. Por eso una cotización debe decir **HAC1007**, material, medidas y accesorios ofrecidos, no añadir una certificación genérica. Para cualquier alternativa, pide su propia ficha antes de compararla con esta referencia.
 
 El peso publicado ayuda a revisar quién puede trasladarla, cómo se fija y si el compartimiento admite la longitud sin que las puntas queden expuestas. No permite predecir el resultado de una maniobra ni sustituye una prueba de recepción con el soporte real. La misma revisión debe confirmar que la herramienta se libera sin requerir quitar equipo esencial de la cabina.
 
@@ -66,7 +72,7 @@ Prueba la interacción con [guante estructural](/guantes/guante-estructural/) y 
 
 ## Límites operativos y capacitación
 
-El análisis previo identifica trayectoria, personas expuestas, estabilidad del elemento, servicios energizados y ruta de salida. No se emplea el hacha para palanca improvisada, la Halligan si perdió geometría, ni el gancho sobre carga o energía desconocida. Las prácticas de acceso y revisión se ejecutan según capacitación, mando y procedimientos de la corporación; este artículo no es una guía de maniobras.
+El análisis previo identifica trayectoria, personas expuestas, estabilidad del elemento, servicios energizados y ruta de salida. No se emplea el hacha para palanca improvisada, la Halligan si perdió geometría, ni el gancho sobre carga o energía desconocida. Las prácticas de acceso y revisión se ejecutan según **capacitación**, mando y procedimientos de la corporación; este artículo no es una guía de maniobras.
 
 El EPP reduce riesgos propios de su familia, pero no convierte un área en segura. Consulta las [partes del traje de bombero](/blog/partes-del-traje-de-bombero/) para revisar interfaces de guante, manga y casco antes de incorporar la herramienta a una práctica autorizada.
 
@@ -94,7 +100,7 @@ LORICA compara estas características con la operación que describes y entrega 
 
 En la recepción, verifica que los extremos, mango, funda y soporte correspondan a la descripción de cada renglón. Una revisión controlada debe confirmar que la hacha se fija sin dejar el filo expuesto, que la Halligan conserva sus tres extremos protegidos y que el gancho no puede engancharse con otro equipo. La [guía de equipo de bombero completo](/blog/equipo-de-bombero-completo/) sirve para revisar esa interfaz con casco, guante y traje antes de asignar la dotación.
 
-La lista de inspección de una guardia puede ser breve, pero debe distinguir pieza y condición: filo, fisuras, mango, uniones, corrosión, geometría y soporte. Marcar sólo “herramientas completas” no indica si falta una funda o si la barra fue golpeada. Ese detalle permite separar una sola pieza sin declarar operativa una dotación incompleta.
+La lista de inspección de una guardia puede ser breve, pero debe distinguir pieza y condición: filo, fisuras, mango, uniones, corrosión, geometría y soporte. Marcar sólo “**herramientas** completas” no indica si falta una funda o si la barra fue golpeada. Ese detalle permite separar una sola pieza sin declarar operativa una dotación incompleta.
 
 ## Cómo lo cotizamos
 
@@ -119,7 +125,7 @@ Para [cotizar herramientas de entrada](/contacto/), comparte la ficha requerida,
 ## Fuentes
 
 - Fichas de [hacha](/herramientas/hacha-de-bombero/), [Halligan](/herramientas/barra-halligan/) y [gancho](/herramientas/gancho-bichero/): función, materiales por tipo, inspección y resguardo.
-- `src/lib/catalogo/data/herramientas.ts`, modelo Romak HAC1007: material, medidas, peso y estatus de norma.
+- `src/lib/catalogo/data/herramientas.ts`, modelo **Romak** HAC1007: material, medidas, peso y estatus de norma.
 
 ## Hacha para bombero y control de la maniobra
 

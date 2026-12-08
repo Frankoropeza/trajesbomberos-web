@@ -38,6 +38,12 @@ Pocas herramientas han cambiado tanto el trabajo interior de los bomberos como l
 
 Pero no hace milagros. No ve a través de las paredes y no te confirma por sí sola que un espacio es seguro. Si estás por comprar una, esta guía te ayuda a saber cómo elegir cámara térmica: cómo funciona, qué especificaciones comparar en una [cámara térmica para bombero](/accesorios/camara-termica/) y qué límites tiene que conocer quien la opera.
 
+> **En corto**
+> - La cámara muestra lo que el ojo no distingue, pero **no ve a través de las paredes**.
+> - No confirma por sí sola que un espacio es seguro: es una herramienta de lectura.
+> - De las especificaciones, solo algunas cambian el trabajo real de la cuadrilla.
+> - Los **errores de lectura** son el riesgo principal: la imagen se interpreta, no se obedece.
+
 ## Cómo «ve» una cámara térmica
 
 Todo objeto emite radiación infrarroja según su temperatura. La cámara capta esa radiación con un sensor y la convierte en imagen: lo más caliente aparece más claro y lo más frío, más oscuro. En los equipos para bomberos, ese sensor suele ser un microbolómetro que trabaja en la banda infrarroja de onda larga.

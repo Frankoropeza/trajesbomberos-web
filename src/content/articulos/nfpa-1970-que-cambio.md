@@ -35,6 +35,12 @@ La **NFPA 1971** fue la norma de la NFPA que fijaba cómo debe diseñarse, proba
 
 Durante décadas, en México pedir un traje estructural certificado significaba escribir tres palabras y un número: NFPA 1971. Estaba en los pliegos, en las requisiciones, en las fichas de los distribuidores y en la etiqueta cosida dentro del chaquetón. Por eso todavía aparece en casi todos los expedientes que nos llegan.
 
+> **En corto**
+> - La **NFPA 1971** fijaba cómo se diseña, prueba y certifica el conjunto estructural.
+> - La **NFPA 1970** consolidó varias normas en un solo documento.
+> - Escribir «NFPA 1971» en un pliego sigue siendo común: conviene saber qué quedó dentro y qué no.
+> - Lo que importa en la compra es **cómo se cita la norma** y qué declara el certificado.
+
 ## ¿Qué cubría la NFPA 1971?
 
 La 1971 no era una norma de tela. Era una norma de conjunto. Pedía que el traje terminado pasara pruebas de protección térmica (el TPP), de pérdida de calor total (el THL), de barrera contra líquidos y patógenos de la sangre, de resistencia de costuras y de desempeño de cierres, cintas reflejantes y etiquetas. Y pedía que todo eso lo certificara un organismo independiente, a nombre del fabricante del conjunto.
@@ -71,11 +77,11 @@ Esto es lo que más confusión provoca en México:
 
 Sí, con matices. Hay tres consecuencias prácticas, en orden de importancia. Lo que la norma exige ver impreso en la prenda se explica en [cómo leer la etiqueta de un traje de bombero](/blog/como-leer-la-etiqueta-traje-de-bombero/).
 
-**1. La cita cambia de forma.** Ya no basta con "cumple NFPA 1971". Hoy se escribe indicando el documento vigente y el capítulo aplicable al conjunto estructural. Un proveedor que en 2026 sigue citando exclusivamente la 1971 te está diciendo, sin querer, cuándo actualizó por última vez su catálogo.
+1. **La cita cambia de forma.** Ya no basta con "cumple NFPA 1971". Hoy se escribe indicando el documento vigente y el capítulo aplicable al conjunto estructural. Un proveedor que en 2026 sigue citando exclusivamente la 1971 te está diciendo, sin querer, cuándo actualizó por última vez su catálogo.
 
-**2. La certificación sigue siendo del conjunto, no de la tela.** Esto no cambió y sigue siendo el punto donde más se confunde el comprador mexicano. El fabricante del traje terminado es quien está listado ante el organismo certificador. "Fabricado con material certificado" no equivale a "traje certificado". Si la ficha no dice a nombre de quién está la certificación y ante qué laboratorio, todavía no tienes el dato.
+2. **La certificación sigue siendo del conjunto, no de la tela.** Esto no cambió y sigue siendo el punto donde más se confunde el comprador mexicano. El fabricante del traje terminado es quien está listado ante el organismo certificador. "Fabricado con material certificado" no equivale a "traje certificado". Si la ficha no dice a nombre de quién está la certificación y ante qué laboratorio, todavía no tienes el dato.
 
-**3. Los periodos de transición existen.** Cuando entra una edición nueva, el mercado convive un tiempo con equipo certificado bajo la edición anterior. Eso no lo vuelve inseguro ni ilegal, pero sí es algo que tu pliego debe resolver explícitamente: o aceptas ediciones anteriores, o no. Si no lo dices, lo vas a discutir en la junta de aclaraciones.
+3. **Los periodos de transición existen.** Cuando entra una edición nueva, el mercado convive un tiempo con equipo certificado bajo la edición anterior. Eso no lo vuelve inseguro ni ilegal, pero sí es algo que tu pliego debe resolver explícitamente: o aceptas ediciones anteriores, o no. Si no lo dices, lo vas a discutir en la junta de aclaraciones.
 
 ## ¿Cómo se cita la norma en un pliego?
 
@@ -96,7 +102,7 @@ No se sustituyen entre sí: cubren cosas distintas.
 - La **NFPA** es una norma de **producto**: define cómo debe estar hecho y probado el equipo. En México no es obligatoria por sí misma; se vuelve exigible cuando tu pliego o tu contrato la invocan.
 - Las **NOM de la STPS** son obligaciones **patronales**: la NOM-002-STPS-2010 te obliga a dotar de equipo de protección a los integrantes de la brigada contra incendio. La NOM-017-STPS-2024 rige la selección y uso del equipo de protección personal conforme al análisis de riesgo de tu centro de trabajo.
 
-Dicho corto: **la NOM te dice que tienes que proteger a tu gente; la NFPA te da el criterio técnico para saber si el equipo que compraste realmente protege.** En una compra seria se citan las dos.
+Dicho corto: la **NOM** te dice que tienes que proteger a tu gente; la **NFPA** te da el criterio técnico para saber si el equipo que compraste realmente protege. En una compra seria se citan las dos.
 
 ## ¿Qué se citaba antes y qué se cita ahora?
 
@@ -134,11 +140,11 @@ En las fichas de LORICA cada modelo publica la norma tal como la declara el fabr
 
 Tres casos que vemos seguido y cómo se resuelven:
 
-**Un cuerpo de bomberos municipal que repone trajes para incendio estructural.** Su pliego de hace cinco años decía "NFPA 1971 edición 2013". Hoy conviene escribir NFPA 1970 en su edición vigente y decir en el mismo párrafo si se acepta equipo certificado bajo la NFPA 1971 edición 2018. Si no lo dice, en la junta de aclaraciones cada licitante lo interpreta a su favor.
+Caso 1: un cuerpo de bomberos municipal que repone **trajes estructurales**. Su pliego de hace cinco años decía "NFPA 1971 edición 2013". Hoy conviene escribir NFPA 1970 en su edición vigente y decir en el mismo párrafo si se acepta equipo certificado bajo la NFPA 1971 edición 2018. Si no lo dice, en la junta de aclaraciones cada licitante lo interpreta a su favor.
 
-**Una brigada industrial de una planta que compra trajes de brigadista.** Muchas veces el pliego copia "NFPA 1971" porque es la norma que todos conocen. Si la brigada solo atiende el conato y no hace ataque interior, esa cita puede dejar fuera a trajes adecuados para su operación o encarecer la compra sin necesidad. La obligación de dotar equipo viene de la NOM-002-STPS-2010; la norma de producto se elige según lo que hace la brigada.
+Caso 2: una brigada industrial de una planta que compra **trajes de brigadista**. Muchas veces el pliego copia "NFPA 1971" porque es la norma que todos conocen. Si la brigada solo atiende el conato y no hace ataque interior, esa cita puede dejar fuera a trajes adecuados para su operación o encarecer la compra sin necesidad. La obligación de dotar equipo viene de la NOM-002-STPS-2010; la norma de producto se elige según lo que hace la brigada.
 
-**Un cuerpo que también combate incendio forestal en temporada de estiaje.** El equipo forestal no se cita con la 1971 ni con la 1970, sino con la NFPA 1950. Mezclar las dos referencias en una sola partida es una de las causas más comunes de propuestas descalificadas.
+Caso 3: un cuerpo que también combate **incendio forestal** en temporada de estiaje. El equipo forestal no se cita con la 1971 ni con la 1970, sino con la NFPA 1950. Mezclar las dos referencias en una sola partida es una de las causas más comunes de propuestas descalificadas.
 
 ## ¿Qué revisar hoy en tu expediente?
 

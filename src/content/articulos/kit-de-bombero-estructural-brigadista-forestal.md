@@ -39,12 +39,18 @@ Imagina que tu corporación recibe presupuesto para equipar a diez elementos nue
 
 Un kit de bombero bien armado evita todo eso. No es un paquete cerrado: es una selección de traje, casco, capucha, guantes y botas pensada para un tipo de fuego y probada en el cuerpo de cada persona. En esta guía te mostramos los tres kits que cubren casi todas las operaciones en México, qué trae cada uno y cómo elegir el tuyo.
 
+> **En corto**
+> - La pregunta que ordena la compra es **a qué fuego entra** cada persona.
+> - Un kit no es un paquete cerrado: es una selección pensada para un tipo de fuego.
+> - Pedir «diez kits completos» sin definir operación es cómo llega equipo que no se usa.
+> - Estructural, brigadista y forestal responden a **riesgos distintos**, no a presupuestos distintos.
+
 ## Primero, una pregunta: ¿a qué fuego vas a entrar?
 
 Antes de hablar de marcas o de tallas, define la operación. De ahí sale todo lo demás.
 
 - **¿Tu gente entra a combatir dentro de edificaciones?** Necesitas el [kit estructural](/kits/kit-estructural/).
-- **¿Es una brigada de empresa que atiende conatos, evacúa y apoya desde afuera?** El [kit brigadista](/kits/kit-brigadista/) es el que corresponde.
+- ¿Es una **brigada de empresa** que atiende conatos, evacúa y apoya desde afuera? El [kit brigadista](/kits/kit-brigadista/) es el que corresponde.
 - **¿Trabajan en incendios de pastizal, bosque o interfaz urbano-forestal?** Te conviene el [kit forestal](/kits/kit-forestal/).
 
 Si tu corporación atiende más de un escenario, lo normal es combinar: kit estructural para la dotación urbana y kit forestal para la temporada de incendios en vegetación.

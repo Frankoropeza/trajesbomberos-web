@@ -35,6 +35,12 @@ Hay una pregunta que aparece siempre a la mitad de una cotización, casi como co
 
 La respuesta corta es diez años. La respuesta útil es más larga. Es la que decide si tu inversión te va a durar esos diez años o si a los cuatro vas a tener equipo que se ve bien y ya no protege.
 
+> **En corto**
+> - La respuesta corta es **diez años** desde la fabricación; la útil es qué hace que el traje llegue a ellos protegiendo.
+> - El ciclo de cuidado —lavado, inspección y registro— es lo que separa una estación seria de una improvisada.
+> - Hay cuatro errores que acortan la vida del equipo, y todos ocurren en la estación, no en el incendio.
+> - La **bitácora** es la que permite demostrar cuándo se inspeccionó y por qué se retiró una prenda.
+
 ## De dónde sale la regla de los diez años
 
 El retiro del conjunto estructural a los **diez años contados desde la fecha de fabricación** viene del cuerpo normativo de selección, cuidado y mantenimiento, que hoy vive en la **NFPA 1850**. Ese documento consolidó las anteriores NFPA 1851 y NFPA 1852, y su primera edición consolidada es la de 2026. La fecha de fabricación se lee en la etiqueta: [cómo leer la etiqueta de un traje de bombero](/blog/como-leer-la-etiqueta-traje-de-bombero/).
@@ -43,10 +49,10 @@ La [calculadora de vida útil del equipo de bombero](/calculadora-vida-util-equi
 
 Dos precisiones que cambian decisiones de compra:
 
-1. **La fecha es de fabricación, no de entrega ni de puesta en servicio.** Un traje que estuvo dos años en bodega llega a tu estación con dos años ya consumidos.
-2. **Es un límite máximo, no una garantía.** Un traje puede tener que retirarse mucho antes por daño, contaminación o degradación.
+1. La fecha es **de fabricación**, no de entrega ni de puesta en servicio. Un traje que estuvo dos años en bodega llega a tu estación con dos años ya consumidos.
+2. Es un **límite máximo**, no una garantía. Un traje puede tener que retirarse mucho antes por daño, contaminación o degradación.
 
-Por eso, al recibir un pedido, lo primero que hay que hacer no es probarse el chaquetón: es **leer la etiqueta interior y anotar la fecha de fabricación de cada pieza**. Si compraste saldo de bodega y nadie revisó esto, ya perdiste vida útil que pagaste.
+Por eso, al recibir un pedido, lo primero que hay que hacer no es probarse el chaquetón: es leer la **etiqueta interior** y anotar la **fecha de fabricación** de cada pieza. Si compraste saldo de bodega y nadie revisó esto, ya perdiste vida útil que pagaste.
 
 ## El ciclo real de cuidado
 
@@ -60,13 +66,13 @@ Por eso, al recibir un pedido, lo primero que hay que hacer no es probarse el ch
 
 ## Los cuatro errores que acortan la vida de un traje
 
-**1. Lavarlo en la lavadora de la estación con detergente doméstico.** El detergente equivocado y el agua demasiado caliente degradan la barrera de humedad. El traje sale oliendo a limpio y protegiendo menos. Es el daño más común y el más invisible.
+1. **Lavarlo en la lavadora de la estación con detergente doméstico.** El detergente equivocado y el agua demasiado caliente degradan la barrera de humedad. El traje sale oliendo a limpio y protegiendo menos. Es el daño más común y el más invisible.
 
-**2. Secarlo al sol.** La radiación ultravioleta degrada las fibras. El secado va a la sombra, con ventilación, o en el equipo que indique el fabricante.
+2. **Secarlo al sol.** La radiación ultravioleta degrada las fibras. El secado va a la sombra, con ventilación, o en el equipo que indique el fabricante.
 
-**3. Guardarlo sucio en el compartimento del camión.** El hollín de un incendio estructural no es solo suciedad: es una mezcla de productos de combustión que quedan en contacto con la tela y con la piel de quien se lo vuelve a poner. Guardar sucio es también un tema de salud ocupacional, no solo de conservación.
+3. **Guardarlo sucio en el compartimento del camión.** El hollín de un incendio estructural no es solo suciedad: es una mezcla de productos de combustión que quedan en contacto con la tela y con la piel de quien se lo vuelve a poner. Guardar sucio es también un tema de salud ocupacional, no solo de conservación.
 
-**4. Repararlo por fuera.** Un parche cosido por alguien sin acreditación puede perforar la barrera de humedad. Y una barrera perforada es un traje que dejó de ser un conjunto certificado, aunque la etiqueta siga cosida.
+4. **Repararlo por fuera.** Un parche cosido por alguien sin acreditación puede perforar la barrera de humedad. Y una barrera perforada es un traje que dejó de ser un conjunto certificado, aunque la etiqueta siga cosida.
 
 ## Qué invalida un traje antes de tiempo
 

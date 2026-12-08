@@ -37,6 +37,12 @@ Abres la palanca y el pitón te jala hacia adelante con más fuerza de la que es
 
 El pitón, también llamado chiflón o boquilla, es el último componente de la línea y el que tu gente controla con las manos. Abre y cierra el paso del agua, decide si sale como chorro compacto o como cortina de niebla y, sobre todo, define cuánta agua llega al fuego. En esta guía repasamos los tipos de pitón contra incendio y cómo se relacionan caudal, presión y reacción. También verás qué datos debe llevar tu pedido de [pitón o boquilla](/mangueras-y-accesorios/piton-boquilla/) para que funcione con la línea que ya tienes.
 
+> **En corto**
+> - El pitón es el **último componente** de la línea y el que se controla con las manos.
+> - Caudal, presión y **reacción** explican por qué la línea jala al abrir.
+> - El patrón de chorro se elige por la maniobra, no por cómo se ve.
+> - Hay cuatro tipos y cada uno resuelve un problema distinto de ataque.
+
 ## Conoce sus partes
 
 Aunque cada marca tiene su diseño, casi todos los pitones manuales comparten los mismos componentes:

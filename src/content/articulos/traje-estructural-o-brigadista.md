@@ -35,9 +35,15 @@ Es la llamada más común que recibimos de una planta industrial: *"Necesitamos 
 
 De esa respuesta depende una diferencia de precio que puede ser de tres a cinco veces. Y algo más importante: depende si tu gente va a estar protegida o disfrazada.
 
+> **En corto**
+> - «Trajes de bombero para la brigada» puede significar dos compras con **tres a cinco veces** de diferencia.
+> - El **estructural** lleva tres capas para ataque interior; el **brigadista**, conato en industria.
+> - Cada capa hace un trabajo distinto: exterior, barrera de humedad y barrera térmica.
+> - La ley mexicana obliga a proporcionar EPP adecuado; la norma NFPA entra cuando el pliego la incorpora.
+
 ## La diferencia en una frase
 
-**El traje estructural está hecho para entrar; el de brigadista, para controlar y salir.**
+El traje estructural está hecho **para entrar**; el de brigadista, **para controlar y salir**.
 
 Todo lo demás (capas, telas, certificaciones y presupuesto) se desprende de ahí.
 
@@ -97,7 +103,7 @@ Cuesta menos que estructurar a toda la brigada, protege de verdad a quien sí va
 
 ## Y el traje forestal: las tres familias comparadas
 
-La pregunta completa casi nunca es de dos opciones. Un cuerpo municipal con zona serrana, o una planta con predio arbolado, también necesita saber dónde entra el **traje forestal**. La respuesta corta: **el estructural protege del calor de un interior, el forestal protege durante horas de trabajo físico al aire libre y el de brigadista cubre la primera respuesta en un centro de trabajo.** Son tres riesgos distintos, con tres construcciones distintas.
+La pregunta completa casi nunca es de dos opciones. Un cuerpo municipal con zona serrana, o una planta con predio arbolado, también necesita saber dónde entra el **traje forestal**. La respuesta corta: el estructural protege del **calor de un interior**, el forestal protege durante **horas de trabajo físico al aire libre** y el de brigadista cubre la primera respuesta en un centro de trabajo. Son tres riesgos distintos, con tres construcciones distintas.
 
 | Criterio | [Estructural](/trajes/estructural/) | [Forestal](/trajes/forestal/) | [Brigadista (industrial)](/trajes/brigadista/) |
 | --- | --- | --- | --- |

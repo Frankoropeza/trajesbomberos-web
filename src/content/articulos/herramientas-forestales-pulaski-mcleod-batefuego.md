@@ -18,9 +18,15 @@ imagenAlt: "Pulaski, McLeod, batefuego, rastrillo forestal y bomba de mochila so
 productos: ["/herramientas/pulaski/", "/herramientas/mcleod/", "/herramientas/batefuego/", "/herramientas/rastrillo-forestal/", "/herramientas/bomba-de-mochila-forestal/", "/kits/kit-forestal/", "/trajes/forestal/", "/guantes/guante-forestal/"]
 ---
 
-El McLeod, la Pulaski y los batefuegos no son herramientas intercambiables. Una dotación forestal se construye a partir de combustible, terreno, estrategia autorizada, distancia de abastecimiento y capacidad de la cuadrilla para operar con su EPP.
+El McLeod, la Pulaski y los batefuegos no son herramientas intercambiables. Una **dotación** forestal se construye a partir de combustible, terreno, estrategia autorizada, distancia de abastecimiento y capacidad de la cuadrilla para operar con su EPP.
 
-Su uso exige capacitación, mando y procedimientos de la corporación. Esta guía describe selección, cuidado e inventario, no técnicas paso a paso para construir brecha ni liquidar un incendio.
+Su uso exige capacitación, mando y procedimientos de la corporación. Esta guía describe **selección**, cuidado e inventario, no técnicas paso a paso para construir brecha ni liquidar un incendio.
+
+> **En corto**
+> - McLeod, Pulaski y batefuego **no son intercambiables**.
+> - La dotación se construye desde el **combustible, el terreno y la estrategia autorizada**.
+> - Esta guía trata selección, cuidado e inventario; la técnica de línea exige capacitación y mando.
+> - Cada herramienta tiene su función: rastrillar, cortar y azadonar, o golpear y sofocar.
 
 ## Una dotación por función
 
@@ -40,21 +46,21 @@ La herramienta no decide la táctica. La cuadrilla evalúa terreno, pendiente, v
 
 ## Pulaski: hacha y azadón
 
-La Pulaski concentra dos superficies de trabajo en una cabeza; el catálogo señala acero y mango de fibra de vidrio o madera según modelo. Pide el material real, largo de mango, peso si se publica y protector de filo. El equilibrio se revisa con EPP puesto y área de transporte definida, no sólo sosteniendo la pieza en una bodega.
+La **Pulaski** concentra dos superficies de trabajo en una cabeza; el catálogo señala acero y mango de fibra de vidrio o madera según modelo. Pide el material real, largo de mango, peso si se publica y protector de filo. El equilibrio se revisa con EPP puesto y área de transporte definida, no sólo sosteniendo la pieza en una bodega.
 
 Antes de usarla, el procedimiento de la corporación delimita espacio de giro y separación. Después, remueve tierra y savia para examinar filo, corrosión, cabeza y mango. Una grieta, astilla o holgura obliga a separar la herramienta; la cinta no devuelve condición de servicio.
 
-En una brecha o en trabajo de remoción, la Pulaski aporta el filo y el azadón de su cabeza combinada; por eso se pide cuando ambas funciones están contempladas en el plan de la cuadrilla. El comprador no debe describirla como un rastrillo ni recibirla como sustituto de un McLeod. El rol asignado, el tipo de mango y la forma de resguardo hacen que una reposición conserve la misma función.
+En una brecha o en trabajo de remoción, la Pulaski aporta el filo y el azadón de su cabeza combinada; por eso se pide cuando ambas funciones están contempladas en el plan de la cuadrilla. El comprador no debe describirla como un rastrillo ni recibirla como sustituto de un McLeod. El rol asignado, el tipo de mango y la forma de resguardo hacen que una reposición conserve la misma **función**.
 
 El origen, las partes, la técnica en la línea de control y el afilado se explican en [qué es una Pulaski y cómo se usa](/blog/herramienta-pulaski-que-es-y-como-se-usa/).
 
 ## McLeod: rastrillo y azadón
 
-El McLeod combina dientes de rastrillo con hoja tipo azadón. Su selección pide ancho y condición de cabeza, cantidad de dientes si la ficha lo declara, mango y capacidad de resguardo. No reemplaza la Pulaski ni un rastrillo ligero: cambia el trabajo sobre suelo y combustible, así como la carga para la persona usuaria.
+El McLeod combina dientes de rastrillo con hoja tipo **azadón**. Su selección pide ancho y condición de cabeza, cantidad de dientes si la ficha lo declara, mango y capacidad de resguardo. No reemplaza la Pulaski ni un rastrillo ligero: cambia el trabajo sobre suelo y combustible, así como la carga para la persona usuaria.
 
 La limpieza diaria revela dientes torcidos, corrosión, hoja deformada y uniones flojas. Guárdalo seco y sujeto, de manera que los dientes no dañen ropa, mangueras u otros equipos. Una cabeza que ya no conserva forma se retira para evaluación, no se endereza de improviso.
 
-Durante la preparación de brecha y en la liquidación conforme a la estrategia aprobada, los dientes ayudan a manejar combustible vegetal y el borde tipo azadón trabaja el suelo. Esa doble función no elimina la necesidad de un rastrillo dedicado cuando el plan necesita mover material de manera más ligera. La requisición debe conservar dimensiones, dientes y mango que declare el modelo para evitar comparar herramientas por una fotografía.
+Durante la preparación de brecha y en la liquidación conforme a la estrategia aprobada, los dientes ayudan a manejar combustible vegetal y el borde tipo azadón trabaja el suelo. Esa doble función no elimina la necesidad de un **rastrillo** dedicado cuando el plan necesita mover material de manera más ligera. La requisición debe conservar dimensiones, dientes y mango que declare el modelo para evitar comparar herramientas por una fotografía.
 
 ## Batefuego y rastrillo forestal
 
@@ -100,7 +106,7 @@ Si la unidad también atiende acceso o rescate, conserva esas familias en compar
 
 ## Cómo lo cotizamos
 
-LORICA recibe tipo de operación, número de cuadrillas, vehículos, condiciones de almacenamiento y EPP existente. Cotizamos Pulaski, McLeod, batefuego, rastrillo y bomba de mochila por pieza, con material, medidas y peso sólo cuando están publicados en la ficha.
+LORICA recibe tipo de operación, número de cuadrillas, vehículos, condiciones de almacenamiento y EPP existente. Cotizamos Pulaski, **McLeod**, batefuego, rastrillo y bomba de mochila por pieza, con material, medidas y peso sólo cuando están publicados en la ficha.
 
 Para [cotizar herramientas forestales](/contacto/), indica función, cantidad por unidad y requisitos de soporte o repuestos. Si un dato técnico no está declarado, se marca para confirmación antes de armar la partida.
 
@@ -120,7 +126,7 @@ Para [cotizar herramientas forestales](/contacto/), indica función, cantidad po
 
 ## Fuentes
 
-- `src/lib/catalogo/data/herramientas.ts`: funciones, materiales por tipo, componentes, inspección y resguardo de Pulaski, McLeod, batefuego, rastrillo y bomba de mochila.
+- `src/lib/catalogo/data/herramientas.ts`: **funciones**, materiales por tipo, componentes, inspección y resguardo de Pulaski, McLeod, batefuego, rastrillo y bomba de mochila.
 - Fichas de [traje forestal](/trajes/forestal/) y [guante forestal](/guantes/guante-forestal/): integración del EPP por operación.
 
 ## Rastrillo McLeod para línea de control

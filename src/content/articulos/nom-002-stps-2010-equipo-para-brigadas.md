@@ -26,11 +26,17 @@ imagen: "/images/blog/nom-002-stps-2010-equipo-para-brigadas.avif"
 imagenAlt: "Brigada contra incendio durante una práctica de respuesta en centro de trabajo"
 ---
 
-La NOM-002-STPS-2010 no es una lista de marcas ni una orden para comprar el equipo más aparatoso. Su punto de partida es el riesgo de incendio del centro de trabajo. A partir de esa evaluación se organizan medidas de prevención, medios de respuesta, brigadas, capacitación y equipo de protección personal.
+La NOM-002-STPS-2010 no es una lista de marcas ni una orden para comprar el equipo más aparatoso. Su punto de partida es el riesgo de incendio del centro de trabajo. A partir de esa evaluación se organizan medidas de prevención, medios de **respuesta**, brigadas, capacitación y equipo de protección personal.
+
+> **En corto**
+> - La norma organiza una **respuesta**, no un carrito de compra.
+> - Primero los **roles** de la brigada; las cantidades salen de ahí.
+> - Un **conato** se interviene sin convertirlo en ataque interior.
+> - La **NOM-002** obliga a dotar de EPP a la brigada; la **NOM-017** rige su selección, uso y manejo.
 
 ## La norma organiza una respuesta, no un carrito de compra
 
-La NOM-002-STPS-2010 establece obligaciones de prevención y protección contra incendios en los centros de trabajo. Para quien compra equipo, la idea central es sencilla: el EPP debe responder a la función que realmente tendrá cada integrante de la brigada. No conviene leer la norma como catálogo ni intentar resolverla con una sola prenda para todos. El análisis de riesgo, el programa de respuesta, la capacitación y el inventario de equipo deben contar la misma historia.
+La NOM-002-STPS-2010 establece obligaciones de prevención y protección contra incendios en los centros de trabajo. Para quien compra equipo, la idea central es sencilla: el EPP debe responder a la función que realmente tendrá cada integrante de la brigada. No conviene leer la **norma** como catálogo ni intentar resolverla con una sola prenda para todos. El análisis de riesgo, el programa de respuesta, la capacitación y el inventario de equipo deben contar la misma historia.
 
 En términos generales, el centro identifica su grado de riesgo de incendio, conserva medidas de prevención y define cómo actuará ante una emergencia. La clasificación ordinaria o alta no es una etiqueta de marketing: orienta el nivel de organización, los medios disponibles y la forma en que se prepara a las personas. Si el análisis cambia por procesos, materiales o distribución, la selección de equipo también debe revisarse.
 
@@ -44,7 +50,7 @@ Haz una matriz sencilla: puesto, escenario de actuación, límite de intervenci�
 
 En una respuesta a conato, la brigada puede actuar con extintor, apoyar el control inicial, cerrar una fuente si el procedimiento lo permite y facilitar evacuación. El [traje de brigadista](/trajes/brigadista/) y el [kit brigadista](/kits/kit-brigadista/) se seleccionan para ese alcance. Deben incluir las piezas que correspondan al riesgo identificado, estar en talla, permanecer disponibles y acompañarse de entrenamiento para usarlas.
 
-Un uniforme parecido al de bombero no autoriza a entrar a un espacio con humo o fuego desarrollado. Si el plan contempla ataque interior, el nivel de protección, respiración, capacitación, mando y control cambia por completo. La decisión debe quedar por escrito antes de una emergencia. En una auditoría y, sobre todo, durante la respuesta, importa que el límite de actuación sea claro para todos.
+Un uniforme parecido al de bombero no autoriza a entrar a un espacio con humo o fuego desarrollado. Si el plan contempla **ataque** interior, el nivel de protección, respiración, capacitación, mando y control cambia por completo. La decisión debe quedar por escrito antes de una emergencia. En una auditoría y, sobre todo, durante la respuesta, importa que el límite de actuación sea claro para todos.
 
 ## Ataque interior: alcance, no apariencia
 
@@ -54,19 +60,19 @@ No establezcas este tipo de intervención por costumbre ni por la tardanza de ap
 
 ## NOM-017 y asignación del EPP
 
-La NOM-017-STPS-2024 aporta el criterio de selección de EPP desde el riesgo. En la práctica, la empresa debe identificar qué amenaza enfrenta cada puesto y entregar equipo adecuado sin costo, con información para su uso, revisión y reemplazo. Un inventario sin tallas ni responsables no demuestra que el usuario tenga una protección funcional.
+La **NOM-017**-STPS-2024 aporta el criterio de selección de EPP desde el riesgo. En la práctica, la empresa debe identificar qué amenaza enfrenta cada puesto y entregar equipo adecuado sin costo, con información para su uso, revisión y reemplazo. Un inventario sin tallas ni responsables no demuestra que el usuario tenga una protección funcional.
 
 Para protección de cabeza, la NOM-115-STPS-2009 es una referencia de seguridad industrial que se revisa junto con la tarea. Para ojos y cara, el riesgo puede ser de partículas, salpicadura, calor o radiación, y por eso visor, goggles o lentes se definen desde la exposición. La sección de [cascos para bombero](/cascos/) sirve para explorar configuraciones, pero no elimina la necesidad de revisar compatibilidad con capucha, máscara o protección ocular. Si la brigada atiende fugas o derrames de sustancias químicas, la selección sigue otra lógica: revisa los [niveles de protección hazmat](/blog/niveles-de-proteccion-hazmat/).
 
 ## Capacitación, simulacros y condición del equipo
 
-El EPP sólo protege cuando la persona sabe cuándo colocarlo, cómo verificarlo y cuándo detener una acción. La capacitación debe incluir el límite del rol, la ruta de evacuación, comunicación, selección del equipo asignado y reporte de fallas. Los simulacros permiten comprobar algo que una factura no muestra: si el equipo está donde debe, si la talla coincide y si se puede poner sin demoras.
+El EPP sólo protege cuando la persona sabe cuándo colocarlo, cómo verificarlo y cuándo detener una acción. La capacitación debe incluir el límite del rol, la ruta de evacuación, comunicación, selección del equipo asignado y reporte de fallas. Los **simulacros** permiten comprobar algo que una factura no muestra: si el equipo está donde debe, si la talla coincide y si se puede poner sin demoras.
 
 Después de cada simulacro o incidente, registra hallazgos prácticos. Una bota que no ajusta, un casco que no trabaja con goggles, guantes extraviados o un cilindro sin control no son detalles menores. Corrígelos en el programa de inspección y reposición. La conservación también importa: equipo húmedo, contaminado, sin etiqueta o guardado en lugar inaccesible no está disponible aunque aparezca en inventario.
 
 ## Cómo solicitar cotizaciones que sí se puedan comparar
 
-Pide una partida por rol y por pieza. Incluye número de usuarios, tallas, actividad, exposición, configuración, requisitos de documentación, plazo que necesites confirmar y método de entrega. Pregunta qué incluye y qué no incluye cada conjunto; casco, guantes, botas y protección ocular con frecuencia se cotizan por separado. La comparación por precio total sin desglose oculta diferencias de alcance.
+Pide una partida por rol y por pieza. Incluye número de usuarios, tallas, actividad, exposición, configuración, requisitos de documentación, plazo que necesites confirmar y método de entrega. Pregunta qué incluye y qué no incluye cada conjunto; casco, guantes, botas y protección ocular con frecuencia se cotizan por separado. La comparación por precio total sin desglose oculta diferencias de **alcance**.
 
 | Rol | Alcance documentado | Qué debe definirse |
 | --- | --- | --- |
@@ -81,13 +87,13 @@ La NOM-002-STPS-2010 se publicó en el Diario Oficial de la Federación el 9 de 
 
 | Obligación | Riesgo de incendio ordinario | Riesgo de incendio alto | Numeral |
 | --- | --- | --- | --- |
-| Brigada contra incendio | No es obligatoria por esta norma; se organiza la respuesta según el plan | **Obligatoria**, en los términos del capítulo 9 | 5.6 |
-| Simulacros de incendio | Al menos **una vez al año** | Al menos **dos veces al año** | 5.7 |
+| Brigada contra incendio | No es obligatoria por esta norma; se organiza la respuesta según el plan | Obligatoria, en los términos del capítulo 9 | 5.6 |
+| Simulacros de incendio | Al menos una vez al año | Al menos dos veces al año | 5.7 |
 | Capacitación | Programa anual teórico-práctico para trabajadores y brigadas | Programa anual teórico-práctico para trabajadores y brigadas | 5.8 |
 | Equipo de protección personal de brigadistas | Según funciones y riesgos, conforme a la NOM-017-STPS | Según funciones y riesgos, conforme a la NOM-017-STPS | 5.9 |
 | Ubicación del EPP de la brigada en el croquis | Sí, si hay brigada | Sí | 5.2 f) |
 
-El numeral 5.9 es el que toca directamente la compra: obliga a **dotar de equipo de protección personal a los integrantes de las brigadas contra incendio, considerando las funciones y riesgos a que estarán expuestos**. Además remite a la Guía de Referencia III de la propia norma, que describe los componentes y características generales de ese equipo. Las guías de referencia orientan; la obligación está en el numeral.
+El numeral 5.9 es el que toca directamente la compra: obliga a dotar de **equipo de protección personal** a los integrantes de las brigadas contra incendio, considerando las **funciones y riesgos** a que estarán expuestos. Además remite a la Guía de Referencia III de la propia norma, que describe los componentes y características generales de ese equipo. Las guías de referencia orientan; la obligación está en el numeral.
 
 ## Equipo mínimo por nivel de brigada
 

@@ -36,11 +36,17 @@ productos:
   - "/empresa/"
 ---
 
-Equipar a un cuerpo de bomberos voluntarios no exige esperar a tener una sola compra completa. La forma más controlable es priorizar por riesgo y por persona. Identifica qué salidas atiende cada integrante, qué protección está completa, qué pieza ya no puede usarse y qué complemento falta para que un conjunto funcione. Compra por pieza no significa comprar sin criterio; significa mantener cada configuración verificable.
+Equipar a un cuerpo de bomberos voluntarios no exige esperar a tener una sola compra completa. La forma más controlable es priorizar por **riesgo** y por persona. Identifica qué salidas atiende cada integrante, qué protección está completa, qué pieza ya no puede usarse y qué complemento falta para que un conjunto funcione. Compra por pieza no significa comprar sin criterio; significa mantener cada configuración verificable.
 
 Los cuerpos voluntarios y particulares pueden armar conjunto completo o reponer sólo chaquetón, pantalonera, casco, guante o bota sin mínimo. La clave es no convertir una necesidad urgente en una mezcla de familias. Revisa primero el [equipo de bombero completo](/blog/equipo-de-bombero-completo/) y define si la respuesta autorizada es estructural, brigadista, forestal, rescate u otra especializada.
 
 La lista inicial debe distinguir equipo asignado, equipo pendiente de evaluación y piezas separadas por daño o contaminación.
+
+> **En corto**
+> - No hace falta esperar a una compra completa: se prioriza por **riesgo** y por persona.
+> - Un kit es punto de partida, no promesa universal de protección.
+> - Se puede reponer **por pieza** sin mínimo, siempre que no se rompa el sistema.
+> - La **talla y la asignación individual** son parte de la compra, no un trámite posterior.
 
 ## Primero se prioriza el riesgo, no la apariencia
 
@@ -59,7 +65,7 @@ La dotación se revisa por persona y función. Quien entra a una operación defi
 | Reposición de desgaste | Pieza dañada con mismo modelo o configuración validada | Mantiene al usuario operativo sin desarmar la dotación |
 | Reserva documentada | Complementos por talla y condición | Da continuidad mientras una pieza se inspecciona o limpia |
 
-No uses la tabla para definir una secuencia automática. El análisis de riesgo de la corporación manda: si la función autorizada requiere una configuración completa antes de intervenir, no se divide esa protección sólo por disponibilidad. La compra escalonada funciona cuando cada etapa deja una condición más controlada, no cuando normaliza salir con equipo incompleto.
+No uses la tabla para definir una secuencia automática. El análisis de riesgo de la corporación manda: si la función autorizada requiere una configuración completa antes de intervenir, no se divide esa protección sólo por disponibilidad. La **compra** escalonada funciona cuando cada etapa deja una condición más controlada, no cuando normaliza salir con equipo incompleto.
 
 ## Kits como punto de partida, no como promesa universal
 
@@ -69,7 +75,7 @@ El [kit forestal](/kits/kit-forestal/) integra ropa, casco, goggles, guantes, bo
 
 ## Compra por pieza sin perder el sistema
 
-Una pantalonera se puede reponer sin sustituir chaquetón si talla, corte y compatibilidad se revisan. Igual ocurre con casco, guante o bota: la pieza nueva se prueba con las que seguirán en servicio. No uses una reposición como oportunidad para bajar de familia, cambiar material o asignar una talla estimada sólo para cerrar la urgencia.
+Una pantalonera se puede reponer sin sustituir chaquetón si talla, corte y compatibilidad se revisan. Igual ocurre con casco, guante o bota: la **pieza** nueva se prueba con las que seguirán en servicio. No uses una reposición como oportunidad para bajar de familia, cambiar material o asignar una talla estimada sólo para cerrar la urgencia.
 
 Conserva por usuario modelo, talla, fecha de entrega, accesorios y observaciones de movilidad. Si el elemento cambia de función o la pieza afecta una interfaz, repite prueba. La guía de [cuánto pesa un traje de bombero](/blog/cuanto-pesa-un-traje-de-bombero/) muestra por qué las piezas se evalúan con el conjunto y no sólo en una mesa: botas, casco, guantes, tirantes y ERA cambian movimiento y carga.
 
@@ -81,13 +87,13 @@ Registra la configuración por elemento, no por turno genérico. Esto reduce int
 
 ## Donaciones y equipo usado: qué revisar
 
-Una donación puede ayudar si se evalúa con el mismo rigor que una compra. Identifica fabricante, modelo, talla, etiqueta, fecha de fabricación cuando aplique, historial disponible, contaminación, cortes, costuras, cierres, barreras, visor, suspensión, suela y estado de complementos. No aceptes que una prenda parezca nueva como prueba de que conserva desempeño; la condición y documentación son las que permiten decidir.
+Una donación puede ayudar si se evalúa con el mismo rigor que una compra. Identifica fabricante, modelo, talla, etiqueta, fecha de fabricación cuando aplique, historial disponible, contaminación, cortes, costuras, cierres, barreras, visor, suspensión, suela y estado de complementos. No aceptes que una prenda parezca nueva como **prueba** de que conserva desempeño; la condición y documentación son las que permiten decidir.
 
 Para estructural, la [vida útil del traje de bombero](/blog/vida-util-traje-bombero-nfpa-1850/) publicada por el sitio indica retiro a los diez años desde fabricación conforme a NFPA 1850, además de inspección y cuidado. Si falta etiqueta, se desconoce exposición o hay daño que no se puede evaluar, no inventes una fecha ni atribuyas certificación. Separa la pieza y pide documentación o decide no integrarla a una función de riesgo crítico.
 
 ## Documentación para patronato, donante o gobierno local
 
-Una partida clara facilita que patronato, donante o gobierno local sepa qué recibió la corporación. La documentación puede incluir cotización, factura CFDI, ficha técnica por partida, relación de modelos, tallas, cantidades, accesorios, estatus de norma declarado y acta o lista de entrega cuando la institución la requiera. No llames certificado a un dato que la ficha sólo publica como declarado; conserva el documento del modelo exacto.
+Una **partida** clara facilita que patronato, donante o gobierno local sepa qué recibió la corporación. La documentación puede incluir cotización, factura CFDI, ficha técnica por partida, relación de modelos, tallas, cantidades, accesorios, estatus de norma declarado y acta o lista de entrega cuando la institución la requiera. No llames certificado a un dato que la ficha sólo publica como declarado; conserva el documento del modelo exacto.
 
 Si habrá proceso institucional, el [expediente para licitación de trajes de bomberos](/blog/licitacion-trajes-bomberos-expediente/) explica cómo ordenar fichas y requisitos sin mezclar ofertas. La página de [LORICA](/empresa/) describe el enfoque de cotización por configuración. La información técnica no sustituye la aprobación de la corporación, pero permite que cada parte comprenda qué modelo, talla y alcance se asignan.
 
@@ -95,13 +101,13 @@ Si habrá proceso institucional, el [expediente para licitación de trajes de bo
 
 El envío a todo México se organiza con lista por persona, destino, responsable y referencia de contacto. Al recibir, abre las partidas y compara modelo, código, talla, accesorio, color y estado con la orden. Prueba una muestra por talla cuando corresponda; no guardes cajas sin revisar pensando que el nombre comercial confirma el contenido.
 
-El inventario registra qué está en servicio, en limpieza, en inspección, separado por daño o disponible como reserva. También identifica dónde se guarda cada configuración para que una salida no dependa de buscar piezas en distintos lugares. Esta disciplina permite reponer de forma escalonada y detectar si una estación tiene componentes sin pareja, tallas sin usuario o equipos que no deberían volver a asignarse.
+El inventario registra qué está en servicio, en limpieza, en inspección, separado por daño o disponible como reserva. También identifica dónde se guarda cada configuración para que una salida no dependa de buscar piezas en distintos lugares. Esta disciplina permite reponer de forma **escalonada** y detectar si una estación tiene componentes sin pareja, tallas sin usuario o equipos que no deberían volver a asignarse.
 
 ## Decisiones que conviene evitar
 
-Evita comprar una talla única para voluntarios, combinar piezas de familias distintas, guardar equipo contaminado con ropa lista, o aceptar una donación sin etiqueta y condición verificables. También evita destinar una compra a un modelo específico si el pliego o la operación no ha definido el riesgo y documentación que necesita. Una frase comercial no sustituye la ficha técnica ni la prueba del conjunto.
+Evita comprar una talla única para voluntarios, combinar piezas de familias distintas, guardar equipo contaminado con ropa lista, o aceptar una donación sin etiqueta y condición verificables. También evita destinar una compra a un modelo específico si el pliego o la operación no ha definido el **riesgo** y documentación que necesita. Una frase comercial no sustituye la ficha técnica ni la prueba del conjunto.
 
-No tomes “equipo completo” como garantía universal. La totalidad depende de la operación: un conjunto estructural tiene componentes y límites distintos de un kit brigadista o forestal; la protección respiratoria se decide cuando el ambiente lo requiere. Si la corporación no tiene autorizada una maniobra, la compra no debe presentarse como capacitación ni permiso para realizarla.
+No tomes “equipo completo” como garantía **universal**. La totalidad depende de la operación: un conjunto estructural tiene componentes y límites distintos de un kit brigadista o forestal; la protección respiratoria se decide cuando el ambiente lo requiere. Si la corporación no tiene autorizada una maniobra, la compra no debe presentarse como capacitación ni permiso para realizarla.
 
 ## Cómo lo cotizamos
 

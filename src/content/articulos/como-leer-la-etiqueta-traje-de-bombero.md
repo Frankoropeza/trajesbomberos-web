@@ -34,13 +34,19 @@ productos:
   - "/trajes/estructural/chaqueton/"
 ---
 
-La etiqueta del traje de bombero es el documento físico que acompaña a la prenda durante recepción, asignación, limpieza e inspección. No basta con que una cotización diga “certificado”: debes poder relacionar la pieza recibida con fabricante, modelo, talla, fecha, norma declarada y cuidado correspondiente.
+La **etiqueta** del traje de bombero es el documento físico que acompaña a la prenda durante recepción, asignación, limpieza e inspección. No basta con que una cotización diga “certificado”: debes poder relacionar la pieza recibida con fabricante, modelo, talla, fecha, norma declarada y cuidado correspondiente.
 
 En muchas licitaciones se sigue usando la expresión NFPA 1971. La [actualización de NFPA 1970](/blog/nfpa-1970-que-cambio/) explica que esa referencia fue absorbida por la norma unificada; por eso conviene escribir edición y alcance, no aceptar un número de norma aislado.
 
-La etiqueta se consulta al recibir una partida, durante inspección o limpieza y cuando se evalúa reparación o retiro. Tenerla accesible permite asociar una prenda con su historial sin depender de memoria. Es una verificación breve que evita aceptar una diferencia técnica cuando ya sería difícil corregirla.
+La **etiqueta** se consulta al recibir una partida, durante inspección o limpieza y cuando se evalúa reparación o retiro. Tenerla accesible permite asociar una prenda con su historial sin depender de memoria. Es una verificación breve que evita aceptar una diferencia técnica cuando ya sería difícil corregirla.
 
 Conviene fotografiar o transcribir los campos al abrir cada lote, siempre que el registro interno resguarde esa información junto con la orden. Así se pueden comparar tallas y modelos antes de que la prenda se distribuya. El registro no sustituye la etiqueta física, pero reduce el riesgo de perder su información si se desgasta con el uso y permite rastrear la pieza en una inspección posterior.
+
+> **En corto**
+> - La **etiqueta** es el documento físico que acompaña a la prenda en recepción, limpieza e inspección.
+> - Que la cotización diga «certificado» no basta: lo que se revisa es lo que declara la etiqueta.
+> - Ahí están la **norma y su edición**, la marca de certificación y la **fecha de fabricación**.
+> - Las instrucciones de cuidado de la etiqueta mandan sobre cualquier costumbre de estación.
 
 ## La etiqueta identifica el conjunto real
 
@@ -50,13 +56,13 @@ La identificación es especialmente importante al reponer una sola parte. Un [ch
 
 ## Datos que debes localizar primero
 
-Busca fabricante, nombre o modelo, talla y fecha de fabricación. El fabricante relaciona la pieza con su ficha y su instructivo; el modelo permite revisar materiales y opciones; la talla se verifica contra la asignación; la fecha inicia el control de edad del equipo. Si alguno falta o no se puede leer, anota la desviación antes de firmar la recepción.
+Busca fabricante, nombre o modelo, talla y fecha de **fabricación**. El fabricante relaciona la pieza con su ficha y su instructivo; el modelo permite revisar materiales y opciones; la talla se verifica contra la asignación; la fecha inicia el control de edad del equipo. Si alguno falta o no se puede leer, anota la desviación antes de firmar la recepción.
 
 No cambies un dato ausente por una suposición basada en el diseño. Dos modelos pueden llevar cintas, bolsillos o colores parecidos y aun así ser distintos. En los modelos [Romak Protector](/trajes/estructural/modelos/romak-protector/), [Sköld Hero Nomex](/trajes/estructural/modelos/skold-hero-nomex/) y [Romak Maverick II](/trajes/estructural/modelos/romak-maverick-ii/), pide que la configuración final quede escrita por partida, incluido lo que no sea visible en una fotografía.
 
 ## Norma, edición y marca de certificación
 
-La norma declarada debe incluir su edición cuando corresponda y la certificación debe identificar al organismo aplicable. Para conjunto estructural, la ficha publicada del chaquetón cita NFPA 1970, edición 2025, capítulos 5 a 9, y señala que absorbió NFPA 1971. También indica que la certificación corresponde al conjunto terminado y al fabricante listado, no a una tela por separado.
+La norma declarada debe incluir su edición cuando corresponda y la certificación debe identificar al organismo aplicable. Para **conjunto** estructural, la ficha publicada del chaquetón cita NFPA 1970, edición 2025, capítulos 5 a 9, y señala que absorbió NFPA 1971. También indica que la certificación corresponde al conjunto terminado y al fabricante listado, no a una tela por separado.
 
 No conviertas una referencia anterior en una declaración nueva. Si un pliego exige NFPA 1971, precisa qué edición admite y cómo se demostrará la equivalencia o transición con la documentación del proveedor. La [guía de NFPA 1970](/blog/nfpa-1970-que-cambio/) ayuda a redactar ese punto sin afirmar que cualquier prenda con material resistente al fuego equivale a un conjunto certificado.
 
@@ -72,7 +78,7 @@ No conviertas una referencia anterior en una declaración nueva. Si un pliego ex
 | Marca de certificación | Identifica la declaración del conjunto | Que corresponda al fabricante y modelo recibidos |
 | Cuidado | Orienta lavado, inspección y secado | Que se conserve y se siga sin improvisar |
 
-Esta tabla sirve como lista de recepción, no como sustituto del documento del fabricante. Si una ficha no publica un detalle de la configuración, se solicita antes de cerrar el pedido. La evidencia debe quedar asociada a cada lote, no únicamente a la presentación comercial de una marca.
+Esta tabla sirve como lista de recepción, no como sustituto del documento del fabricante. Si una ficha no publica un detalle de la configuración, se solicita antes de cerrar el pedido. La evidencia debe quedar asociada a cada lote, no únicamente a la presentación comercial de una **marca**.
 
 ## Fecha de fabricación y ciclo de servicio
 
@@ -90,13 +96,13 @@ Durante la recepción, confirma que el expediente incluya instrucciones de cuida
 
 ## La etiqueta en una licitación
 
-Una especificación útil pide el resultado verificable: modelo, materiales o composite cuando aplique, talla, referencia normativa con edición, organismo certificador, instrucciones de cuidado y etiqueta legible en cada pieza. Pide además evidencia de que la certificación es del conjunto, no una captura de la tela. Así puedes comparar ofertas sin que una descripción general esconda cambios de configuración.
+Una especificación útil pide el resultado verificable: modelo, materiales o composite cuando aplique, talla, referencia normativa con **edición**, organismo certificador, instrucciones de cuidado y etiqueta legible en cada pieza. Pide además evidencia de que la certificación es del conjunto, no una captura de la tela. Así puedes comparar ofertas sin que una descripción general esconda cambios de configuración.
 
 El [expediente para licitación de trajes](/blog/licitacion-trajes-bomberos-expediente/) ayuda a ordenar fichas, cuadros comparativos y evidencia. Para una [prenda de brigadista](/trajes/brigadista/), no traslades automáticamente el requisito de un conjunto estructural: define primero la operación, el riesgo y la referencia que realmente aplica al producto solicitado.
 
 ## Cómo revisar la entrega física
 
-Abre una muestra representativa con la orden a la mano. Revisa que cada etiqueta sea legible, que modelo y talla correspondan, que no existan variaciones no autorizadas y que la marca de certificación concuerde con el expediente. Después prueba movilidad con chaquetón y pantalonera, incluyendo interfaces con capucha, guantes, casco y ERA cuando formen parte de la dotación.
+Abre una muestra representativa con la orden a la mano. Revisa que cada etiqueta sea legible, que modelo y talla correspondan, que no existan variaciones no autorizadas y que la marca de **certificación** concuerde con el expediente. Después prueba movilidad con chaquetón y pantalonera, incluyendo interfaces con capucha, guantes, casco y ERA cuando formen parte de la dotación.
 
 No recibas una entrega únicamente porque la caja y la factura repiten el nombre del producto. La pieza es la que entrará a servicio y la etiqueta es su enlace con el registro. Documenta faltantes, discrepancias y sustituciones antes de distribuir la dotación; una vez asignada, recuperar ese control es más difícil.
 
@@ -148,4 +154,4 @@ Para una operación forestal o de rescate, la referencia puede ser NFPA 1950. La
 
 Una norma NFPA 1971 previa puede mostrar *structural* y requisitos para patógenos transmitidos por la sangre. Busca la norma NFPA declarada para el conjunto de protección y sus niveles mínimos de protección, sin inferirlos de una etiqueta incompleta.
 
-El equipo de protección se identifica por su modelo y alcance declarado.
+El equipo de protección se **identifica** por su modelo y alcance declarado.

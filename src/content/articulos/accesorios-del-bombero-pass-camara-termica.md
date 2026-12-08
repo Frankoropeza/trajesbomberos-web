@@ -18,7 +18,13 @@ imagenAlt: "Cámara térmica, dispositivo PASS, lámpara de casco, linterna, gog
 productos: ["/accesorios/", "/accesorios/dispositivo-pass/", "/accesorios/camara-termica/", "/accesorios/lampara-de-casco/", "/accesorios/streamlight-vantage/", "/accesorios/linterna-de-bombero/", "/accesorios/goggles/", "/accesorios/ess-striketeam-xto/", "/accesorios/romak-bps1005/"]
 ---
 
-Los accesorios para bombero no se añaden al final de una compra. Un PASS, una cámara térmica o una lámpara cambia cómo el usuario se mueve, qué información recibe y cómo conserva visibilidad. Define la tarea, montaje, energía y procedimiento de inspección antes de asignarlos.
+Los accesorios para bombero no se añaden al final de una compra. Un PASS, una **cámara térmica** o una lámpara cambia cómo el usuario se mueve, qué información recibe y cómo conserva visibilidad. Define la tarea, montaje, energía y procedimiento de inspección antes de asignarlos.
+
+> **En corto**
+> - Un accesorio sin **función escrita** sobra: cambia cómo se mueve el usuario y qué información recibe.
+> - El **PASS** avisa cuando el usuario deja de moverse; es lo que permite localizarlo.
+> - La cámara térmica informa, no decide: no ve a través de paredes.
+> - La iluminación y la protección ocular se eligen por **compatibilidad** con casco y máscara.
 
 ## El accesorio debe tener una función escrita
 
@@ -35,9 +41,9 @@ Nombra en la requisición qué operación cubre, con qué casco o ERA se integra
 
 Un [dispositivo PASS](/accesorios/dispositivo-pass/) alerta conforme a su configuración cuando se activa una condición de inmovilidad o alarma. Puede venir integrado a un equipo respiratorio o adquirirse como unidad independiente según la ficha. No afirmes que un PASS es integrado si el modelo cotizado no lo declara; prueba alarmas, batería, fijación y procedimiento de revisión.
 
-La ficha de categoría conserva NFPA 1970, que absorbió a la anterior NFPA 1982, como referencia, no como certificación automática de cualquier propuesta. Carcasa, sensor, alarma audible, controles, batería y fijación dependen del diseño. La orden debe separar unidad, montaje, fuente de energía, cargador cuando aplique, cantidad por usuario o por ERA y capacitación necesaria para reconocer la señal.
+La ficha de categoría conserva NFPA 1970, que absorbió a la anterior NFPA 1982, como referencia, no como certificación automática de cualquier propuesta. Carcasa, sensor, **alarma** audible, controles, batería y fijación dependen del diseño. La orden debe separar unidad, montaje, fuente de energía, cargador cuando aplique, cantidad por usuario o por ERA y capacitación necesaria para reconocer la señal.
 
-El lugar de montaje importa: arnés, radio, prenda y regulador no deben cubrir controles ni amortiguar la alarma. Antes de una guardia se revisan carcasa, botones, indicadores, salida de alarma, sujeción y energía, y se hace la prueba indicada por el fabricante. Una batería agotada, un altavoz bloqueado o un control inaccesible deben sacar la unidad de disponibilidad. No se abren sellos ni se intentan calibraciones en estación; el PASS no reemplaza supervisión, comunicación, cálculo de aire ni compañero de seguridad.
+El lugar de montaje importa: arnés, radio, prenda y regulador no deben cubrir controles ni amortiguar la alarma. Antes de una guardia se revisan carcasa, botones, indicadores, salida de alarma, sujeción y energía, y se hace la prueba indicada por el fabricante. Una **batería** agotada, un altavoz bloqueado o un control inaccesible deben sacar la unidad de disponibilidad. No se abren sellos ni se intentan calibraciones en estación; el PASS no reemplaza supervisión, comunicación, cálculo de aire ni compañero de seguridad.
 
 ## Cámara térmica para bomberos
 
@@ -45,7 +51,7 @@ La [cámara térmica](/accesorios/camara-termica/) apoya búsqueda, lectura de d
 
 Una cámara reúne sensor infrarrojo, lente, pantalla, controles, batería y carcasa; resolución, rango, frecuencia y autonomía se piden para el modelo que se oferte, nunca por costumbre. La imagen muestra contrastes térmicos de superficies observadas. Vapor, reflejos y materiales pueden cambiar su interpretación, por lo que el operador reporta la observación y la confirma dentro del procedimiento de escena, en lugar de tratar la pantalla como diagnóstico total.
 
-La partida debe distinguir cámara, baterías, cargadores, base, funda y correa. Una base instalada en vehículo no es igual a un punto de carga de estación. La aceptación incluye portar el equipo con guante, identificar controles, observar objetos conocidos y practicar cómo se transmite el hallazgo; encender la pantalla no acredita interpretación. Revisa lente infrarrojo, pantalla, puerta de batería, contactos y correa. Un lente dañado, golpe, tapa floja o comportamiento irregular separa la unidad hasta evaluación; no se usan limpiadores o abrasivos no autorizados sobre la óptica.
+La partida debe distinguir cámara, baterías, cargadores, base, funda y correa. Una base instalada en vehículo no es igual a un punto de **carga** de estación. La aceptación incluye portar el equipo con guante, identificar controles, observar objetos conocidos y practicar cómo se transmite el hallazgo; encender la pantalla no acredita interpretación. Revisa lente infrarrojo, pantalla, puerta de batería, contactos y correa. Un lente dañado, golpe, tapa floja o comportamiento irregular separa la unidad hasta evaluación; no se usan limpiadores o abrasivos no autorizados sobre la óptica.
 
 Resolución, frecuencia de imagen, modos de sensibilidad, norma y entrenamiento se comparan en la guía de [cámara térmica para bomberos: cómo funciona y cómo elegirla](/blog/camara-termica-para-bomberos-como-elegir/).
 
@@ -69,7 +75,7 @@ El código es BLL1006 y el kit #740-0283 incluye lente transparente y dos cubier
 
 La [Romak BPS1005](/accesorios/romak-bps1005/) se especifica por el equipo que transportará, su organización y limpieza posterior. Una maleta no sustituye descontaminación: evita guardar elementos contaminados con equipo limpio y conserva un registro de lo que se recibió.
 
-La BPS1005 declara poliéster de alta resistencia repelente al agua, medidas de 25 × 13 × 14 pulgadas, asas de polipropileno de 1 ½ pulgadas y dos bolsas con zipper. No tiene norma declarada. El material repelente no debe describirse como impermeabilidad total ni como barrera para contaminación. Romak indica que aloja chaquetón, pantalón, tirantes, casco, botas, guantes y monja, pero la aceptación debe cargar ese conjunto real: casco y botas ocupan esquinas y las tallas cambian el volumen disponible.
+La BPS1005 declara poliéster de alta resistencia repelente al agua, medidas de 25 × 13 × 14 pulgadas, asas de polipropileno de 1 ½ pulgadas y dos bolsas con zipper. No tiene norma declarada. El material repelente no debe describirse como impermeabilidad total ni como barrera para contaminación. Romak indica que aloja chaquetón, pantalón, tirantes, **casco**, botas, guantes y monja, pero la aceptación debe cargar ese conjunto real: casco y botas ocupan esquinas y las tallas cambian el volumen disponible.
 
 Se cierra sin forzar, se levanta por las asas y se comprueba que cabe en el compartimiento de vehículo o almacén. Bajo carga se revisan tela, base, costuras, unión de asas, tiradores, dientes y recorrido de ambos cierres. Hilos sueltos, humedad retenida, asa floja o zipper trabado retiran la maleta antes del traslado. Las bolsas organizan artículos definidos; después de una salida el contenedor se vacía, clasifica y seca conforme al procedimiento aplicable. La [guía de partes del traje de bombero](/blog/partes-del-traje-de-bombero/) ayuda a listar el conjunto que se validará.
 
@@ -81,9 +87,9 @@ La prueba se hace con la secuencia real de colocación: capucha, máscara, casco
 
 ## Baterías, carga y mantenimiento
 
-Registra equipo, batería, estado de carga, inspección y resultado funcional. Sigue la instrucción del fabricante para carga, almacenamiento y reemplazo; no mezcles baterías dañadas ni ignores corrosión, tapa floja o pérdida de autonomía. Antes de cada guardia prueba alerta, luz o pantalla según el accesorio.
+Registra equipo, batería, estado de carga, inspección y resultado funcional. Sigue la instrucción del fabricante para carga, almacenamiento y reemplazo; no mezcles baterías dañadas ni ignores corrosión, tapa floja o pérdida de autonomía. Antes de cada guardia prueba alerta, luz o pantalla según el **accesorio**.
 
-El registro incluye modelo, número de serie cuando exista, fuente de energía, fecha de inspección, resultado funcional y responsable. Baterías corroídas, dañadas o sin identificación no vuelven a la reserva, y no se mezclan celdas de formato o condición distinta. La limpieza revela lentes, contactos y fijaciones en mal estado, pero no corrige fisuras ni holguras: una pieza dudosa se separa hasta evaluación.
+El registro incluye modelo, número de serie cuando exista, fuente de energía, fecha de inspección, resultado funcional y responsable. **Baterías** corroídas, dañadas o sin identificación no vuelven a la reserva, y no se mezclan celdas de formato o condición distinta. La limpieza revela lentes, contactos y fijaciones en mal estado, pero no corrige fisuras ni holguras: una pieza dudosa se separa hasta evaluación.
 
 ## Cómo lo cotizamos
 

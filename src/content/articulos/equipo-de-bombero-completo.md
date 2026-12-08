@@ -39,7 +39,13 @@ productos:
 
 Un equipo de bombero completo se integra de acuerdo con la operación autorizada. Para ataque estructural puede incluir traje, casco, monja, guantes, botas, ERA y PASS; para brigada industrial, forestal o rescate, la combinación cambia junto con el alcance de protección, los complementos y el procedimiento de uso. El PASS, la cámara térmica y la iluminación se revisan en [accesorios del bombero](/blog/accesorios-del-bombero-pass-camara-termica/).
 
-La manera segura de comprar es separar lo que se asigna a cada persona de lo que puede compartir una unidad, y documentar cada partida. Un kit es una forma de ordenar la compra, no una licencia para omitir tallas, modelos o compatibilidad.
+La manera segura de comprar es separar lo que se asigna a cada persona de lo que puede compartir una unidad, y documentar cada partida. Un kit es una forma de ordenar la **compra**, no una licencia para omitir tallas, modelos o compatibilidad.
+
+> **En corto**
+> - El conjunto se integra según la **operación autorizada**, no según un catálogo.
+> - Las piezas del kit estructural **se prueban juntas**: el sello y el ajuste dependen de la combinación.
+> - Conviene separar lo que se asigna **a cada persona** de lo que comparte la unidad.
+> - En compra institucional, cada partida se documenta: esa es la diferencia entre expediente y promesa.
 
 ## Primero define la operación
 
@@ -63,7 +69,7 @@ Pide composición, construcción, talla, accesorios, documentación y cuidado pa
 
 El [kit forestal](/kits/kit-forestal/) agrupa piezas para incendio de vegetación. La prenda, casco, guante, bota, protección ocular e hidratación se seleccionan para esa operación, no para extrapolar ataque interior. Las jornadas y el terreno hacen especialmente importante la talla, el calzado y los elementos que la persona debe transportar.
 
-Confirma el material y alcance que declara el fabricante para cada artículo. La protección inherente o tratada de una tela no basta para decidir; la condición de la prenda, el método de cuidado y la exposición también cuentan. Registra qué se asigna por usuario para mantener inspección y reposición ordenadas.
+Confirma el material y alcance que declara el fabricante para cada artículo. La **protección** inherente o tratada de una tela no basta para decidir; la condición de la prenda, el método de cuidado y la exposición también cuentan. Registra qué se asigna por usuario para mantener inspección y reposición ordenadas.
 
 ## Rescate y extricación: protección más herramientas
 
@@ -102,7 +108,7 @@ Al recibir una partida personal, coteja la etiqueta y ficha con modelo, talla, c
 
 ## Errores frecuentes al pedir equipo completo
 
-Pedir “equipo completo” sin operación es el error inicial. Le siguen comparar conjuntos de familias distintas, no separar piezas personales de equipo compartido, omitir tallas, comprar un ERA sin revisar máscara y procedimiento, y recibir una lista global sin fichas por partida. También es un error guardar una herramienta o prenda con daño, contaminación o condición incierta como si estuviera disponible.
+Pedir “equipo completo” sin operación es el error inicial. Le siguen comparar conjuntos de familias distintas, no separar **piezas** personales de equipo compartido, omitir tallas, comprar un ERA sin revisar máscara y procedimiento, y recibir una lista global sin fichas por partida. También es un error guardar una herramienta o prenda con daño, contaminación o condición incierta como si estuviera disponible.
 
 Evítalos escribiendo una lista de componentes por operación y usuario. La consulta de [uniforme de bombero: qué incluye](/blog/uniforme-de-bombero-que-incluye/) puede servir para separar ropa de estación de equipo de protección destinado a una respuesta específica.
 
@@ -114,7 +120,7 @@ Para reponer, identifica causa: desgaste, contaminación, daño, cambio de talla
 
 ## Cómo lo cotizamos
 
-Armamos kit estructural, brigadista o forestal, o cotizamos cada componente sin mínimo de compra. Entregamos ficha técnica por partida, asesoría de tallas, expediente para licitación y envío a todo México. Nos indicas operación, número de elementos, componentes existentes y documentación necesaria; con ello distinguimos lo personal, lo compartido y lo que debe probarse.
+Armamos kit **estructural**, brigadista o forestal, o cotizamos cada componente sin mínimo de compra. Entregamos ficha técnica por partida, asesoría de tallas, expediente para licitación y envío a todo México. Nos indicas operación, número de elementos, componentes existentes y documentación necesaria; con ello distinguimos lo personal, lo compartido y lo que debe probarse.
 
 Para [cotizar trajes para bomberos](/contacto/), indica si requieres equipo de bombero completo, reposiciones o herramientas para una unidad, además de la operación, cantidades, tallas y componentes existentes. Así convertimos la necesidad operativa en partidas comparables.
 
@@ -140,10 +146,10 @@ Para [cotizar trajes para bomberos](/contacto/), indica si requieres equipo de b
 
 ## Equipo contra incendios como sistema
 
-El equipo de bombero completo reúne traje estructural, casco, guante, botas y, cuando el riesgo lo exige, SCBA o respiración autónoma. Es equipo de protección personal, no una lista intercambiable de accesorios.
+El equipo de bombero **completo** reúne traje estructural, casco, guante, botas y, cuando el riesgo lo exige, SCBA o respiración autónoma. Es equipo de protección personal, no una lista intercambiable de accesorios.
 
-Para incendios forestales, rescate vehicular o materiales peligrosos se selecciona otra configuración. NFPA 1970 sustituyó la referencia NFPA 1971 para estructural; NFPA 1950 cubre otras familias. La ficha debe declarar el alcance, barrera de humedad, protección térmica y mantenimiento aplicables.
+Para incendios forestales, rescate vehicular o materiales peligrosos se selecciona otra configuración. NFPA 1970 sustituyó la referencia NFPA 1971 para **estructural**; NFPA 1950 cubre otras familias. La ficha debe declarar el alcance, barrera de humedad, protección térmica y mantenimiento aplicables.
 
 Revisa cada conjunto antes de asignarlo. Una inspección visual identifica desgaste, contaminación o incompatibilidad con el equipo de rescate, sin afirmar una certificación que el fabricante no publicó.
 
-El desempeño térmico y la respuesta a una emergencia se verifican con entrenamiento, inspección y mantenimiento. No se debe fabricar una solución con piezas de distintas familias sin revisar su compatibilidad.
+El desempeño térmico y la respuesta a una emergencia se verifican con entrenamiento, inspección y mantenimiento. No se debe fabricar una solución con **piezas** de distintas familias sin revisar su compatibilidad.

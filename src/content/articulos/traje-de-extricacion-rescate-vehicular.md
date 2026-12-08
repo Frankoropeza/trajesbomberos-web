@@ -37,15 +37,21 @@ productos:
   - "/rescate/"
 ---
 
-Un traje de extricación se selecciona para trabajar alrededor y dentro de un vehículo colisionado, no para combate interior. En esa escena dominan vidrio, lámina, bordes, suciedad, aceite, herramientas y posible contacto con fluidos. La familia de rescate técnico usa una sola capa con protección mecánica y barrera biológica declarada, de modo que la persona conserve movilidad y no desgaste el equipo estructural en una tarea distinta.
+Un traje de **extricación** se selecciona para trabajar alrededor y dentro de un vehículo colisionado, no para combate interior. En esa escena dominan vidrio, lámina, bordes, suciedad, aceite, herramientas y posible contacto con fluidos. La familia de rescate técnico usa una sola capa con protección mecánica y barrera biológica declarada, de modo que la persona conserve movilidad y no desgaste el equipo estructural en una tarea distinta.
 
 La pregunta no es cuál prenda “aguanta más”, sino cuál responde al riesgo y maniobra autorizados. Antes de armar la dotación, revisa el alcance del [equipo de bombero completo](/blog/equipo-de-bombero-completo/) y separa rescate vehicular, incendio, forestal y brigada. Una misma persona puede requerir más de una configuración si atiende escenarios diferentes.
 
+> **En corto**
+> - El traje de extricación se selecciona para trabajar **alrededor y dentro de un vehículo**, no para combate interior.
+> - La pregunta no es cuál prenda «aguanta más», sino cuál responde a la maniobra autorizada.
+> - Chaqueta y pantalón de rescate técnico, overol o prenda de cubierta son opciones con límites distintos.
+> - El riesgo dominante es **mecánico**: vidrio, lámina y bordes.
+
 ## Riesgos que definen la extricación
 
-En una colisión hay corte y punción por vidrio laminado, lámina cortada y piezas deformadas, y abrasión por asfalto y habitáculo. También hay fluidos que demandan una barrera biológica y trabajo físico repetido, muchas veces en vía pública o bajo el sol. La prenda debe permitir arrodillarse, entrar al vehículo, alcanzar controles y trabajar con guante sin acumular el calor propio de un conjunto estructural de tres capas.
+En una colisión hay corte y punción por vidrio laminado, lámina cortada y piezas deformadas, y abrasión por asfalto y habitáculo. También hay fluidos que demandan una barrera biológica y trabajo físico repetido, muchas veces en vía pública o bajo el sol. La **prenda** debe permitir arrodillarse, entrar al vehículo, alcanzar controles y trabajar con guante sin acumular el calor propio de un conjunto estructural de tres capas.
 
-El riesgo térmico no desaparece, pero no se debe resolver aplicando automáticamente un chaquetón estructural. La ficha de rescate técnico indica protección limitada frente a flash según modelo, no capacidad para entrar a incendio. Cuando la escena cambia a fuego estructural o atmósfera no respirable, la evaluación y el conjunto cambian antes de ingresar.
+El riesgo térmico no desaparece, pero no se debe resolver aplicando automáticamente un chaquetón estructural. La ficha de **rescate** técnico indica protección limitada frente a flash según modelo, no capacidad para entrar a incendio. Cuando la escena cambia a fuego estructural o atmósfera no respirable, la evaluación y el conjunto cambian antes de ingresar.
 
 ## Estructural y extricación: comparación útil
 
@@ -60,7 +66,7 @@ El riesgo térmico no desaparece, pero no se debe resolver aplicando automática
 
 El [traje estructural](/trajes/estructural/) se retira a los diez años desde la fecha de fabricación, incluso si parece nuevo, conforme a la referencia de NFPA 1850 que publica el sitio. Sacarlo a choques lo expone a aceite, vidrio y fluidos que pueden obligar a limpieza, inspección o retiro antes de ese límite. La guía de [vida útil del traje de bombero](/blog/vida-util-traje-bombero-nfpa-1850/) explica cómo la condición y exposición influyen en el control del equipo.
 
-La comparación no elimina la necesidad de evaluar cada incidente. Sirve para evitar que la disponibilidad de una prenda estructural determine una tarea que exige movilidad, barrera biológica y control de contaminación distintos.
+La **comparación** no elimina la necesidad de evaluar cada incidente. Sirve para evitar que la disponibilidad de una prenda estructural determine una tarea que exige movilidad, barrera biológica y control de contaminación distintos.
 
 ## Chaqueta y pantalón de rescate técnico
 
@@ -82,7 +88,7 @@ El [casco de rescate técnico](/cascos/casco-rescate-tecnico/) se prueba con gog
 
 ## Descontaminación después de fluidos y suciedad
 
-Una escena de rescate puede dejar sangre, otros fluidos, combustible, lubricante, polvo de freno o vidrio. La descontaminación se decide por la exposición, no sólo por lo que se ve. Tras contacto con fluidos, la ficha de extricación requiere protocolo biológico; la prenda, guantes y zonas de rodilla se separan y revisan antes de regresar al locker. Una prenda sucia no se guarda junto a equipo listo para servicio.
+Una escena de rescate puede dejar sangre, otros **fluidos**, combustible, lubricante, polvo de freno o vidrio. La descontaminación se decide por la exposición, no sólo por lo que se ve. Tras contacto con fluidos, la ficha de extricación requiere protocolo biológico; la prenda, guantes y zonas de rodilla se separan y revisan antes de regresar al locker. Una prenda sucia no se guarda junto a equipo listo para servicio.
 
 Define un área, secuencia de retiro, responsable y registro de condición. Inspecciona costuras, cierre, codos, antebrazos, rodillas, cinta y puntos con contacto. Si hay corte, perforación, pérdida de barrera o contaminación que no se puede resolver conforme a procedimiento, retira la pieza para evaluación. El lavado por suciedad mecánica no sustituye el control biológico cuando hubo contacto con fluidos.
 
@@ -94,13 +100,13 @@ Forma el inventario por función y persona: conjunto o piezas asignadas, tallas,
 
 ## Prueba de movilidad y recepción
 
-Antes de asignar la dotación, úsala sobre el uniforme de estación. Ensaya arrodillarse, pasar de pie a posición baja, entrar y salir de un espacio simulado, girar torso, tomar herramienta, manipular radio y caminar con bota. Observa que guante y puño no se separen, que la rodilla no limite y que casco y goggles conserven visión. La prueba no es una demostración estética: detecta talla corta, cierre que no funciona con guantes o equipo que se engancha antes de una salida.
+Antes de asignar la dotación, úsala sobre el uniforme de estación. Ensaya arrodillarse, pasar de pie a posición baja, entrar y salir de un espacio simulado, girar torso, tomar herramienta, manipular radio y caminar con bota. Observa que guante y puño no se separen, que la rodilla no limite y que **casco** y goggles conserven visión. La prueba no es una demostración estética: detecta talla corta, cierre que no funciona con guantes o equipo que se engancha antes de una salida.
 
 En recepción coteja modelo, talla, tela, nivel o estatus documental declarado, accesorios y estado físico contra la orden. Registra quién recibe cada pieza y cuál es el protocolo para devolverla después de salida. Esa trazabilidad permite que el próximo reemplazo mantenga la configuración que ya fue ensayada y no reabra la selección completa por una sola prenda.
 
 ## Cómo lo cotizamos
 
-Nos compartes tipo de rescate, vehículos o escenarios previstos, número de usuarios, tallas, frecuencia de salidas y equipo existente. Entregamos ficha técnica por partida para chaqueta, pantalón, overol, guantes, casco y herramienta, con el estatus que publica cada modelo. Puedes pedir solo la pieza que falta, sin mínimo; revisamos tallas contigo y enviamos a todo el país.
+Nos compartes tipo de rescate, vehículos o escenarios previstos, número de usuarios, tallas, frecuencia de salidas y equipo existente. Entregamos ficha técnica por partida para chaqueta, **pantalón**, overol, guantes, casco y herramienta, con el estatus que publica cada modelo. Puedes pedir solo la pieza que falta, sin mínimo; revisamos tallas contigo y enviamos a todo el país.
 
 Para [cotizar trajes de extricación](/contacto/), indica si buscas dotación inicial, relevo de turno o reposición tras desgaste. Si la ficha no publica peso, código, nivel o compatibilidad que necesitas, lo señalamos para confirmarlo antes de integrar la propuesta.
 
@@ -127,6 +133,6 @@ Para [cotizar trajes de extricación](/contacto/), indica si buscas dotación in
 
 ## Especificación del traje de extricación
 
-La especificación debe identificar el traje, uso técnico, talla y conjunto para rescate vehicular. Pide ficha, fabricante, certificación o estatus declarado, además de mantenimiento, inspección y cuidado de la prenda.
+La especificación debe identificar el traje, uso **técnico**, talla y conjunto para rescate vehicular. Pide ficha, fabricante, certificación o estatus declarado, además de mantenimiento, inspección y cuidado de la prenda.
 
 Un traje de extricación no se vuelve estructural por incluir casco, guante o botas. Si el expediente cita NFPA 1971, confirma su relación con el modelo, sin usarla como sustituto de requisitos para incendio o barrera de humedad.

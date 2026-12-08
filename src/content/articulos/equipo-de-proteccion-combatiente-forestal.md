@@ -42,11 +42,17 @@ El equipo de protección para combatiente forestal se selecciona para caminar, t
 
 Antes de elegir una pieza, define si la operación es línea de fuego, guardarraya, liquidación, apoyo exterior o incendio dentro de una estructura. El [traje forestal](/trajes/forestal/) corresponde al primer grupo; no autoriza ataque interior. La diferencia se explica también en [traje estructural o brigadista](/blog/traje-estructural-o-brigadista/), donde el riesgo y la familia de protección cambian la configuración completa.
 
+> **En corto**
+> - El conjunto forestal usa **una capa**: el problema es caminar y trabajar horas, no el ataque interior.
+> - Antes de elegir pieza se define la operación: línea de fuego, guardarraya, liquidación o apoyo exterior.
+> - El **casco forestal** y la protección ocular se eligen por ventilación y carga, no por estética.
+> - Guantes y botas forestales resuelven herramienta y terreno, no fuego estructural.
+
 ## Por qué el conjunto forestal usa una capa
 
-La ropa forestal publicada se plantea como monocapa, sin la barrera de humedad ni la barrera térmica de un conjunto estructural. Esa ausencia es intencional: en una jornada de vegetación, la persona necesita disipar calor mientras avanza, opera una herramienta y permanece expuesta a sol, ceniza y humo exterior. Agregar capas sin que el riesgo lo requiera puede aumentar fatiga y estrés térmico.
+La ropa forestal publicada se plantea como monocapa, sin la barrera de humedad ni la barrera térmica de un **conjunto** estructural. Esa ausencia es intencional: en una jornada de vegetación, la persona necesita disipar calor mientras avanza, opera una herramienta y permanece expuesta a sol, ceniza y humo exterior. Agregar capas sin que el riesgo lo requiera puede aumentar fatiga y estrés térmico.
 
-La protección debe conservarse en la fibra y configuración declaradas por cada modelo, no suponerse por color o por una etiqueta de “forestal”. NFPA 1950 es la referencia vigente que integra la anterior NFPA 1977 para equipo forestal; es voluntaria en México salvo que un pliego la incorpore. Cada modelo mantiene la norma, edición y estatus que publica su ficha, por lo que hay que pedirlos en la partida exacta.
+La protección debe conservarse en la fibra y configuración declaradas por cada modelo, no suponerse por color o por una etiqueta de “**forestal**”. NFPA 1950 es la referencia vigente que integra la anterior NFPA 1977 para equipo forestal; es voluntaria en México salvo que un pliego la incorpore. Cada modelo mantiene la norma, edición y estatus que publica su ficha, por lo que hay que pedirlos en la partida exacta.
 
 ## Componentes de una dotación forestal
 
@@ -75,7 +81,7 @@ El [Bullard Wildland FH911H](/cascos/bullard-fh911h/) declara carcasa de termopl
 
 El [ESS Striketeam XTO](/accesorios/ess-striketeam-xto/) integra acolchado facial de celda cerrada, correa envolvente con velcro, Speed-Clip para cascos forestales y de rescate, ventilación y filtración perimetral. Además trae lente intercambiable de policarbonato de 2.4 a 2.6 mm. El kit BLL1006, #740-0283, declara lente transparente y dos cubiertas desprendibles. Sus referencias NFPA 1500-2007, ANSI Z87.1-2010, CE EN 166 B y OSHA tienen estatus declarado para ese modelo; no se convierten en datos del casco o del resto del conjunto.
 
-Prueba FH911H y Striketeam juntos: mira arriba, abajo y lateralmente, agáchate y camina. El clip no debe desplazar el marco, la correa debe conservar tensión y la visión debe permitir seguir el terreno y a la cuadrilla. Goggles no sustituyen máscara de ERA ni autorizan entrar a una atmósfera que requiere protección respiratoria independiente.
+Prueba FH911H y Striketeam juntos: mira arriba, abajo y lateralmente, agáchate y camina. El clip no debe desplazar el marco, la correa debe conservar tensión y la visión debe permitir seguir el terreno y a la cuadrilla. Goggles no sustituyen máscara de ERA ni autorizan entrar a una atmósfera que requiere **protección** respiratoria independiente.
 
 ## Guantes y botas forestales
 
@@ -85,7 +91,7 @@ La [bota Romak Fire Fire Ranger](/botas/romak-fire-ranger-bota/) se describe com
 
 ### La bota se valida caminando
 
-Una bota forestal acompaña pendiente, piedra, ceniza y desplazamiento continuo. Pruébala con el calcetín de trabajo, pantalón y la carga que la persona llevará. El talón debe permanecer en posición, los dedos no deben alcanzar la puntera al descender y agujetas o cierre deben mantener ajuste sin puntos de presión. Una talla copiada de otra marca no demuestra que la horma, plantilla o caña funcionen.
+Una bota forestal acompaña pendiente, piedra, ceniza y desplazamiento continuo. Pruébala con el calcetín de trabajo, pantalón y la carga que la **persona** llevará. El talón debe permanecer en posición, los dedos no deben alcanzar la puntera al descender y agujetas o cierre deben mantener ajuste sin puntos de presión. Una talla copiada de otra marca no demuestra que la horma, plantilla o caña funcionen.
 
 Al regreso de campo, retira tierra y ceniza conforme a la indicación del fabricante y deja secar sin calor directo. Revisa suela, costuras, agujetas, cierre, lengüeta y unión con la prenda. Una bota con daño de planta o pérdida de tracción se aparta para evaluación; que el corte todavía luzca entero no restaura la función de apoyo.
 
@@ -93,7 +99,7 @@ Para la selección detallada del calzado, consulta [cómo elegir bota forestal p
 
 ## Lo que no sustituye al equipo estructural
 
-Ni ropa forestal monocapa, casco forestal, goggle o bota para terreno equivalen a un conjunto estructural para incendio en edificio. El estructural integra otras capas, casco, capucha, guantes, bota y la evaluación de ERA para su escenario. Usar el equipo forestal en ataque interior deja brechas de protección; usar el estructural de forma automática en una jornada forestal puede añadir carga térmica y fatiga sin resolver mejor la operación exterior.
+Ni ropa forestal monocapa, casco forestal, goggle o bota para terreno equivalen a un **conjunto** estructural para incendio en edificio. El estructural integra otras capas, casco, capucha, guantes, bota y la evaluación de ERA para su escenario. Usar el equipo forestal en ataque interior deja brechas de protección; usar el estructural de forma automática en una jornada forestal puede añadir carga térmica y fatiga sin resolver mejor la operación exterior.
 
 El [equipo de bombero completo](/blog/equipo-de-bombero-completo/) sirve para ordenar qué componentes corresponden a cada escenario. Antes de temporada, define las tareas autorizadas, rutas, herramientas, agua disponible, puntos de relevo y condiciones del terreno. A partir de ahí cotiza piezas y no sólo un nombre de kit. La misma persona puede requerir otra familia si su función cambia de manera real.
 
@@ -101,7 +107,7 @@ El [equipo de bombero completo](/blog/equipo-de-bombero-completo/) sirve para or
 
 Ceniza, polvo y vegetación pueden ocultar cortes, desgaste o pérdida de ajuste. Inspecciona antes y después de salida costuras, cierres, puños, rodillas, casco, clips, lente, correa, guantes, agujetas y suela. Cada artículo se limpia y seca conforme a su fabricante; no uses blanqueadores, solventes, calor directo o reparaciones improvisadas que no estén indicadas para el material.
 
-Registra entrega por nombre, modelo, talla, accesorios y condición. Para brigadas de temporada, también define una lista de piezas de reserva por talla, método de recepción y quién autoriza retorno a servicio. Esa información permite reponer una sola pieza sin perder el material o formato del conjunto validado y facilita separar equipo que regresó contaminado o dañado.
+Registra **entrega** por nombre, modelo, talla, accesorios y condición. Para brigadas de temporada, también define una lista de piezas de reserva por talla, método de recepción y quién autoriza retorno a servicio. Esa información permite reponer una sola pieza sin perder el material o formato del conjunto validado y facilita separar equipo que regresó contaminado o dañado.
 
 ## Traje forestal NFPA 1977: qué pide la referencia y cómo leer la ficha
 

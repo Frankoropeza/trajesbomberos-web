@@ -37,6 +37,12 @@ Una licitación de equipo de protección contra incendios se decide dos veces. L
 
 En nuestra experiencia, la mayoría de las propuestas que se caen no se caen por caras. Se caen por un papel.
 
+> **En corto**
+> - Una licitación se decide dos veces: al redactar el **anexo técnico** y en la mesa de apertura.
+> - La mayoría de las propuestas que se caen **no se caen por caras**: se caen por un papel.
+> - Hay tres motivos de descalificación que se repiten, y todos son documentales.
+> - La **junta de aclaraciones** es donde se corrige un anexo mal redactado.
+
 ## El expediente mínimo
 
 Esta es la carpeta que debería viajar con cualquier propuesta seria de trajes para bomberos. Si eres el comprador, es también la lista de lo que deberías estar pidiendo.
@@ -54,27 +60,27 @@ Esta es la carpeta que debería viajar con cualquier propuesta seria de trajes p
 
 ## Los tres motivos de descalificación más comunes
 
-**1. Certificado a nombre de quien no fabrica.** El clásico: se presenta un certificado del **material** (la tela exterior o la barrera) como si acreditara el traje. No lo acredita. La certificación del conjunto estructural es del **fabricante del conjunto terminado**, listado ante el organismo certificador. Si el nombre del certificado y el del fabricante ofertado no coinciden, es descalificación directa en casi cualquier comité que sepa lo que está leyendo.
+1. **Certificado a nombre de quien no fabrica.** El clásico: se presenta un certificado del **material** (la tela exterior o la barrera) como si acreditara el traje. No lo acredita. La certificación del conjunto estructural es del **fabricante del conjunto terminado**, listado ante el organismo certificador. Si el nombre del certificado y el del fabricante ofertado no coinciden, es descalificación directa en casi cualquier comité que sepa lo que está leyendo.
 
-**2. Falta de carta de distribuidor.** Es el documento que impide que cualquiera oferte una marca que no representa. Cuesta cero pesos y se pide con anticipación; se olvida con una frecuencia sorprendente.
+2. **Falta de carta de distribuidor.** Es el documento que impide que cualquiera oferte una marca que no representa. Cuesta cero pesos y se pide con anticipación; se olvida con una frecuencia sorprendente.
 
-**3. Ficha técnica que no corresponde con el modelo ofertado.** Se anexa el PDF de la línea premium del fabricante y se cotiza la línea básica. En la revisión, los números no cuadran. Además de descalificación, deja un antecedente que el comprador no olvida.
+3. **Ficha técnica que no corresponde con el modelo ofertado.** Se anexa el PDF de la línea premium del fabricante y se cotiza la línea básica. En la revisión, los números no cuadran. Además de descalificación, deja un antecedente que el comprador no olvida.
 
 ## Cómo redactar el anexo técnico si tú compras
 
 Cinco reglas que hacen la diferencia entre un pliego que protege y uno que solo genera trabajo:
 
-**Especifica por desempeño, no por marca.** Salvo justificación documentada, un pliego que nombra una marca reduce la competencia y es impugnable. En vez de nombrar, describe: composite de tres capas con capa exterior, barrera de humedad y barrera térmica declaradas por nombre comercial. Suma valores mínimos de TPP y THL (35 y 205 como referencia) medidos sobre el composite completo.
+1. **Especifica por desempeño, no por marca.** Salvo justificación documentada, un pliego que nombra una marca reduce la competencia y es impugnable. En vez de nombrar, describe: composite de tres capas con capa exterior, barrera de humedad y barrera térmica declaradas por nombre comercial. Suma valores mínimos de TPP y THL (35 y 205 como referencia) medidos sobre el composite completo.
 
-**Cita la norma vigente y su edición.** Hoy la referencia para conjunto estructural es la **NFPA 1970**, que consolidó a la NFPA 1971. Escribe "edición vigente" para no tener que modificar el pliego cada revisión, y define explícitamente si aceptas equipo certificado bajo la edición anterior. Si no lo defines, lo vas a discutir en la junta de aclaraciones.
+2. **Cita la norma vigente y su edición.** Hoy la referencia para conjunto estructural es la **NFPA 1970**, que consolidó a la NFPA 1971. Escribe "edición vigente" para no tener que modificar el pliego cada revisión, y define explícitamente si aceptas equipo certificado bajo la edición anterior. Si no lo defines, lo vas a discutir en la junta de aclaraciones.
 
-**Separa las partidas por pieza.** Chaquetón, pantalonera, [casco](/cascos/), monja, [botas](/botas/), guantes. Un precio global impide comparar propuestas y complica la reposición futura.
+3. **Separa las partidas por pieza.** Chaquetón, pantalonera, [casco](/cascos/), monja, [botas](/botas/), guantes. Un precio global impide comparar propuestas y complica la reposición futura.
 
-**Pide fecha de fabricación como criterio de aceptación.** El reloj de la vida útil corre desde ahí. Sin esta cláusula puedes recibir, legalmente, equipo con dos años ya consumidos.
+4. **Pide fecha de fabricación como criterio de aceptación.** El reloj de la vida útil corre desde ahí. Sin esta cláusula puedes recibir, legalmente, equipo con dos años ya consumidos.
 
 Para anexar al expediente el calendario de reemplazo de cada pieza, puedes generarlo con nuestra [herramienta gratuita para calcular el retiro del EPP](/calculadora-vida-util-equipo-de-bombero/) y exportarlo en CSV.
 
-**Incluye el levantamiento de tallas en el calendario.** No en el contrato, en el **calendario**. Es la actividad que más retrasa entregas y la que nadie presupuesta en tiempo.
+5. **Incluye el levantamiento de tallas en el calendario.** No en el contrato, en el **calendario**. Es la actividad que más retrasa entregas y la que nadie presupuesta en tiempo.
 
 ## La junta de aclaraciones: dónde se gana
 

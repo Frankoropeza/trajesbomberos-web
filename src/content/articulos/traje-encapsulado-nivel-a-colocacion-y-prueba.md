@@ -38,6 +38,12 @@ Hay una fuga en una planta química y nadie sabe todavía qué sustancia es. Tu 
 
 La colocación del traje encapsulado, su prueba y su retiro son tan importantes como el material. En esta guía te explicamos qué revisar antes de usar un [traje encapsulado nivel A](/trajes/hazmat/traje-encapsulado-nivel-a/), cómo se viste con ayuda, qué limita el tiempo de trabajo y cómo quitárselo sin llevarse la contaminación. Si todavía no defines qué nivel necesitas, empieza por los [niveles de protección Hazmat A, B, C y D](/blog/niveles-de-proteccion-hazmat/).
 
+> **En corto**
+> - La **colocación**, la prueba y el retiro pesan tanto como el material del traje.
+> - La **prueba de presión** es el control previo a cada servicio.
+> - El nivel A protege contra vapores: la barrera la forman varias piezas, no solo el traje.
+> - Entrar sin identificar la sustancia obliga a la configuración más protectora disponible.
+
 ## Qué es exactamente un traje encapsulado nivel A
 
 Es una prenda de una sola pieza, también llamada traje hermético a vapor. Tiene visor integrado, guantes y botas unidos o acoplados, cierre hermético y válvulas de exhalación. El [equipo de respiración autónoma](/equipo-de-respiracion-autonoma/) va dentro del traje; por eso su silueta muestra un volumen en la espalda.

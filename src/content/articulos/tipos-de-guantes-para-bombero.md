@@ -20,6 +20,12 @@ productos: ["/guantes/", "/guantes/guante-estructural/", "/guantes/guante-rescat
 
 Los guantes de bombero protegen la mano sólo cuando su construcción corresponde a la tarea y permite controlar herramientas, radio y cierres. No elijas un par por grosor o color: compara material, barreras, puño, talla y la norma que su ficha realmente declara.
 
+> **En corto**
+> - El guante protege solo cuando su construcción **corresponde a la tarea**.
+> - Debe permitir controlar herramienta, **radio y cierres**: si no, se lo quitan.
+> - Estructural, extricación y forestal son guantes distintos con límites distintos.
+> - El **desgaste** se revisa; un guante vencido es una falsa protección.
+
 ## Cuatro tipos y sus límites
 
 | Tipo | Construcción a revisar | Uso | Límite |
@@ -29,7 +35,7 @@ Los guantes de bombero protegen la mano sólo cuando su construcción correspond
 | Forestal | movilidad, palma y puño | exterior y línea de fuego | no equivale a guante de ataque interior |
 | Brigada | material y talla del modelo | tarea delimitada por análisis de riesgo | no se certifica por apariencia |
 
-El tipo es el punto de partida, no una autorización automática. El estructural se revisa por capas, barreras, costuras, puño y la declaración del modelo para combate en edificaciones. El de rescate y extricación prioriza control de herramienta, agarre y la exposición específica de la maniobra; no debe recibir por semejanza la protección declarada de un guante estructural. El forestal acompaña línea de fuego y marcha exterior, donde movilidad, palma y puño se prueban con herramienta de campo. El de brigada se limita a la respuesta que establece el análisis de riesgo y el procedimiento del centro de trabajo.
+El tipo es el punto de partida, no una autorización automática. El **estructural** se revisa por capas, barreras, costuras, puño y la declaración del modelo para combate en edificaciones. El de rescate y extricación prioriza control de herramienta, agarre y la exposición específica de la maniobra; no debe recibir por semejanza la protección declarada de un guante estructural. El forestal acompaña línea de fuego y marcha exterior, donde movilidad, palma y puño se prueban con herramienta de campo. El de brigada se limita a la respuesta que establece el análisis de riesgo y el procedimiento del centro de trabajo.
 
 | Tipo | Protección que se confirma | Interfaz crítica | Compra responsable |
 | --- | --- | --- | --- |
@@ -40,21 +46,21 @@ El tipo es el punto de partida, no una autorización automática. El estructural
 
 ## Guante estructural: capas y control de herramienta
 
-El guante estructural se selecciona para la operación declarada por el modelo, con atención a exterior, forro, barreras, costuras y puño. Esa construcción debe mantener cobertura al sujetar boquilla, radio o herramienta, pero el grosor no sustituye una prueba de destreza. FPGS y Fire Pro II publican configuraciones distintas: compara por modelo la continuidad de sus capas, el ajuste de la muñeca y la documentación solicitada. La referencia declarada no se transfiere de un par a otro ni convierte un guante de otro tipo en estructural.
+El guante estructural se selecciona para la operación declarada por el modelo, con atención a exterior, forro, barreras, costuras y puño. Esa construcción debe mantener cobertura al sujetar boquilla, radio o herramienta, pero el grosor no sustituye una prueba de destreza. FPGS y Fire Pro II publican configuraciones distintas: compara por modelo la continuidad de sus **capas**, el ajuste de la muñeca y la documentación solicitada. La referencia declarada no se transfiere de un par a otro ni convierte un guante de otro tipo en estructural.
 
 ## Guante de rescate y extricación: precisión antes que apariencia
 
-El guante de rescate se elige para la maniobra autorizada y se prueba con la herramienta, conectores y controles que se usarán. La compra debe definir palma, dedos, agarre, talla y protección específica declarada, sin usar el nombre “rescate” como una promesa general contra cualquier exposición. Tras contacto con vidrio, combustibles, fluidos o polvo, separa el par hasta seguir el proceso de limpieza o evaluación que corresponda. La destreza se conserva cuando el guante ajusta y el usuario puede identificar, sujetar y liberar los elementos de su tarea.
+El guante de rescate se elige para la maniobra autorizada y se prueba con la **herramienta**, conectores y controles que se usarán. La compra debe definir palma, dedos, agarre, talla y protección específica declarada, sin usar el nombre “rescate” como una promesa general contra cualquier exposición. Tras contacto con vidrio, combustibles, fluidos o polvo, separa el par hasta seguir el proceso de limpieza o evaluación que corresponda. La destreza se conserva cuando el guante ajusta y el usuario puede identificar, sujetar y liberar los elementos de su tarea.
 
 Los niveles de corte ANSI/ISEA 105 y EN 388, y la prueba de destreza con herramienta hidráulica, se detallan en [guantes de extricación: resistencia al corte y destreza](/blog/guantes-de-extricacion-resistencia-al-corte/).
 
 ## Guante forestal: movilidad de línea y revisión de desgaste
 
-Para trabajo exterior, el guante forestal acompaña marcha, herramienta de línea, ceniza, tierra y calor propio de la operación; no sustituye un guante estructural para ataque interior. Prueba palma, puño y talla con la herramienta predominante y revisa al final de jornada costuras de dedos, humedad interior y desgaste donde se concentra el agarre. Mantén pares forestales identificados y separados de los estructurales para no cambiar de familia por disponibilidad. La limpieza y el secado autorizados permiten revisar condición antes de la siguiente salida.
+Para trabajo exterior, el guante **forestal** acompaña marcha, herramienta de línea, ceniza, tierra y calor propio de la operación; no sustituye un guante estructural para ataque interior. Prueba palma, puño y talla con la herramienta predominante y revisa al final de jornada costuras de dedos, humedad interior y desgaste donde se concentra el agarre. Mantén pares forestales identificados y separados de los estructurales para no cambiar de familia por disponibilidad. La limpieza y el secado autorizados permiten revisar condición antes de la siguiente salida.
 
 ## Guante de brigada: límite escrito de actuación
 
-Un guante de brigada se compra para las actividades que el centro de trabajo permite, por ejemplo respuesta inicial, manejo de extintor, aislamiento o apoyo a evacuación. El par no crea capacidad de ataque interior. Antes de recibirlo, prueba pasador, palanca, manguera, radio y manga, y registra modelo, talla y usuario. Si la ficha no declara norma, la orden debe conservar ese estatus sin añadir expresiones como “equivalente” o “certificado”. Si cambia la exposición, se reevalúa el conjunto de EPP, no sólo el guante.
+Un guante de **brigada** se compra para las actividades que el centro de trabajo permite, por ejemplo respuesta inicial, manejo de extintor, aislamiento o apoyo a evacuación. El par no crea capacidad de ataque interior. Antes de recibirlo, prueba pasador, palanca, manguera, radio y manga, y registra modelo, talla y usuario. Si la ficha no declara norma, la orden debe conservar ese estatus sin añadir expresiones como “equivalente” o “certificado”. Si cambia la exposición, se reevalúa el conjunto de EPP, no sólo el guante.
 
 ## Firemax VI para brigada
 
@@ -76,7 +82,7 @@ El código publicado es GIS1017. La capa exterior de cuero tratado y costuras re
 
 ## Talla y destreza
 
-Prueba cada mano con el guante puesto: cierra el puño, sujeta una herramienta, opera radio y manipula herrajes. Holgura, costuras incómodas o presión sobre dedos reducen control. Solicita desglose de tallas por usuario, aunque el proveedor publique talla estándar.
+Prueba cada mano con el guante puesto: cierra el puño, sujeta una herramienta, opera radio y manipula herrajes. Holgura, costuras incómodas o presión sobre dedos reducen **control**. Solicita desglose de tallas por usuario, aunque el proveedor publique talla estándar.
 
 La talla se confirma con ambas manos y con el equipo que realmente se manipula. Revisa que las puntas de los dedos alcancen el interior sin doblarse, que la costura no cruce una zona de presión y que el pulgar pueda pinzar sin tensar el dorso. Después toma radio, boquilla, herrajes y una herramienta representativa, abre y cierra un conector y vuelve a colocarte el guante. Si hay presión persistente, arrugas que quitan agarre o dificultad para retirar el par, documenta el hallazgo antes de ordenar; un número de talla no sustituye esta prueba funcional.
 

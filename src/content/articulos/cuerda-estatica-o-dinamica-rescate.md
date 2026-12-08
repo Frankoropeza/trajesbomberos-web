@@ -38,6 +38,12 @@ Piensa en una camilla con un paciente suspendida a 15 metros del suelo. Tu equip
 
 La duda «¿cuerda estática o dinámica?» aparece en casi todas las compras de equipo de rescate vertical, y la respuesta depende de una sola idea: cuánto se debe estirar la cuerda en tu maniobra. En esta guía te explicamos la diferencia, cuándo se usa cada una y qué datos debe llevar tu pedido de [cuerda de rescate](/rescate/cuerda-de-rescate/) para que no te llegue un rollo equivocado.
 
+> **En corto**
+> - Se parecen a la vista y su **construcción** es distinta: una se estira y la otra casi no.
+> - En una maniobra con camilla, el estiramiento es exactamente lo que no se quiere.
+> - Las normas distinguen **uso técnico** y **uso general**; no son intercambiables.
+> - Diámetro, longitud y terminaciones se eligen con la maniobra ya definida.
+
 ## Misma apariencia, construcción distinta
 
 Las dos suelen fabricarse con la construcción kernmantle. Tienen un alma o núcleo interior, que soporta la mayor parte de la carga, y una funda trenzada que protege ese núcleo de la abrasión, el polvo y la luz.

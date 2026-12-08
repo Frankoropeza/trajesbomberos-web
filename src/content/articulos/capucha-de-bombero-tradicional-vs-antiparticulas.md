@@ -18,7 +18,13 @@ imagenAlt: "Capucha tradicional de punto y capucha con barrera de partículas en
 productos: ["/capuchas/", "/capuchas/majestic-pac-ii/", "/capuchas/romak-cap1005/", "/capuchas/skold-fpen/", "/trajes/estructural/monja/", "/trajes/brigadista/monja/", "/equipo-de-respiracion-autonoma/mascaras-y-reguladores-era/"]
 ---
 
-Una capucha de bombero no debe cerrar el campo visual ni comprometer el sello de la máscara. La monja tradicional de Nomex aporta cobertura térmica según su construcción; una barrera antipartículas añade un criterio de control de contaminantes que debe verificarse por modelo, no asumirse por el nombre.
+Una capucha de bombero no debe cerrar el campo visual ni comprometer el **sello de la máscara**. La monja tradicional de Nomex aporta cobertura térmica según su construcción; una barrera antipartículas añade un criterio de control de contaminantes que debe verificarse por modelo, no asumirse por el nombre.
+
+> **En corto**
+> - La capucha no debe cerrar el campo visual ni comprometer el **sello de la máscara**.
+> - La tradicional de Nomex aporta cobertura térmica según su construcción.
+> - La **antipartículas** añade una barrera adicional en la zona de más contacto con la piel.
+> - Capucha, máscara y casco se eligen como **interfaz**, no por separado.
 
 ## Capucha, máscara y casco como interfaz
 
@@ -28,9 +34,9 @@ La interfaz se evalúa con la persona usuaria y el modelo de máscara que se asi
 
 ## Tradicional y antipartículas
 
-La tradicional se describe por material, capas, apertura y babero. Una barrera antipartículas requiere además identificar qué zona cubre, cómo se lava y qué declara su ficha. No la presentes como sustituto de respiración ni como garantía para toda exposición.
+La tradicional se describe por material, capas, apertura y babero. Una barrera **antipartículas** requiere además identificar qué zona cubre, cómo se lava y qué declara su ficha. No la presentes como sustituto de respiración ni como garantía para toda exposición.
 
-La construcción tradicional usa tejido aramídico elástico para cubrir cabeza, cuello y el traslape hacia hombros. Una o dos capas cambian cobertura, sensación y forma de acomodarse; el dato relevante es dónde están las capas, no sólo decir que la capucha es “Nomex”. La abertura facial y el elástico deben recuperar posición alrededor de la máscara sin invadir el sello ni enrollarse bajo el casco.
+La construcción tradicional usa tejido aramídico elástico para cubrir cabeza, cuello y el traslape hacia hombros. Una o dos capas cambian cobertura, sensación y forma de acomodarse; el dato relevante es dónde están las capas, no sólo decir que la capucha es “**Nomex**”. La abertura facial y el elástico deben recuperar posición alrededor de la máscara sin invadir el sello ni enrollarse bajo el casco.
 
 Una capucha con barrera de partículas agrega una capa filtrante en la zona de cuello y mandíbula, según la configuración publicada. No reemplaza máscara ni ERA: su propósito es reducir el paso de partículas hacia la piel en esa interfaz. Para el producto publicado como [capucha antipartículas](/trajes/estructural/monja/), la barrera se concentra en cuello y mandíbula y la ficha pide confirmar compatibilidad con el modelo de máscara. No se debe afirmar que cualquier monja de doble capa lleva esa barrera ni extender a un modelo comercial una norma que no declara.
 
@@ -43,17 +49,17 @@ Una capucha con barrera de partículas agrega una capa filtrante en la zona de c
 
 La [Majestic PAC II](/capuchas/majestic-pac-ii/) declara Nomex blanco 100 %, doble capa en cabeza y pechera, cabeza de 13 pulgadas, babero de ocho y apertura de 120–145 mm. Declara NFPA 1971 edición 2018 y listado UL. Sus aberturas están diseñadas para máscara ERA, pero se prueban físicamente.
 
-Su código es CAP1001. La construcción es tejida de cara completa, con aberturas para ojos y nariz diseñadas para coordinarse con máscara de ERA. Tiene elástico encapsulado de media pulgada que estira al menos 31 pulgadas, equivalentes a 800 mm; esos datos ayudan a revisar recuperación y geometría, no sustituyen la prueba con la pieza facial real. La suma declarada de cabeza y babero es 21 pulgadas, por lo que al levantar brazos, girar la cabeza y agacharse se verifica que la pechera permanezca bajo el cuello del chaquetón.
+Su código es CAP1001. La construcción es tejida de cara completa, con aberturas para ojos y nariz diseñadas para coordinarse con máscara de ERA. Tiene elástico encapsulado de media pulgada que estira al menos 31 pulgadas, equivalentes a 800 mm; esos datos ayudan a revisar recuperación y geometría, no sustituyen la prueba con la pieza facial real. La suma declarada de cabeza y babero es 21 pulgadas, por lo que al levantar brazos, girar la cabeza y agacharse se verifica que la pechera permanezca bajo el **cuello** del chaquetón.
 
-PAC II está incluida en el kit estructural Profesional, pero un kit no reemplaza la revisión por usuario. En recepción se cotejan CAP1001, Nomex blanco, capas, abertura y la declaración NFPA 1971 edición 2018 con listado UL. Si la corporación usa otro ERA o casco, se prueba otra vez: una abertura diseñada para máscara no garantiza que toda máscara conserve el sello con cualquier secuencia de colocación.
+PAC II está incluida en el kit estructural Profesional, pero un kit no reemplaza la revisión por usuario. En recepción se cotejan CAP1001, Nomex blanco, capas, abertura y la declaración NFPA 1971 edición 2018 con listado UL. Si la corporación usa otro ERA o casco, se prueba otra vez: una abertura diseñada para **máscara** no garantiza que toda máscara conserve el sello con cualquier secuencia de colocación.
 
 ## CAP1005
 
 La [Romak CAP1005](/capuchas/romak-cap1005/) es over-face de 100 % Nomex, con círculo facial descubierto y colores natural o negro. Se indica para zonas de alta temperatura y no tiene norma declarada. Confirma apertura, color y solape con el conjunto antes de ordenar.
 
-El código CAP1005 permite recibirla como modelo identificable. Al ser over-face, deja el círculo facial descubierto para coordinarse con ERA; la prueba se realiza con máscara, casco, arnés y cuello del traje, no con medidas aisladas. La ficha no publica capas, altura, apertura numérica, talla ni un método de lavado propio: no se completan esos campos con los valores de PAC II o FPEN. En la orden se dejan escritos color natural o negro, cantidad y necesidad de que fabricante confirme la información que falta.
+El código CAP1005 permite recibirla como modelo identificable. Al ser over-face, deja el círculo facial descubierto para coordinarse con ERA; la prueba se realiza con máscara, **casco**, arnés y cuello del traje, no con medidas aisladas. La ficha no publica capas, altura, apertura numérica, talla ni un método de lavado propio: no se completan esos campos con los valores de PAC II o FPEN. En la orden se dejan escritos color natural o negro, cantidad y necesidad de que fabricante confirme la información que falta.
 
-El uso indicado para zonas de alta temperatura no autoriza a separarla del resto del conjunto ni a atribuirle certificación. Al recibir, inspecciona tejido, costuras, círculo facial y color contra la partida. Si se necesita reposición mientras otra capucha se lava, compra el mismo modelo o vuelve a validar la interfaz antes de mezclar construcciones que pueden cambiar cobertura y ajuste.
+El uso indicado para zonas de alta temperatura no autoriza a separarla del resto del conjunto ni a atribuirle certificación. Al recibir, inspecciona tejido, costuras, círculo facial y color contra la partida. Si se necesita reposición mientras otra capucha se lava, compra el mismo modelo o vuelve a validar la interfaz antes de mezclar construcciones que pueden cambiar cobertura y **ajuste**.
 
 ## FPEN
 
@@ -75,7 +81,7 @@ Por qué la capucha es la pieza más expuesta y cómo funciona un programa de do
 
 ## Cuándo se retira
 
-Retira por agujeros, costuras abiertas, pérdida de elasticidad, contaminación persistente o condición que afecte la interfaz. Inspecciona abertura, tela, babero y costuras antes de reasignar.
+Retira por agujeros, costuras abiertas, pérdida de elasticidad, contaminación persistente o condición que afecte la **interfaz**. Inspecciona abertura, tela, babero y costuras antes de reasignar.
 
 Revisa antes y después de uso el tejido contra luz, uniones, elástico, abertura facial y borde del babero. Un agujero pequeño, fibra carbonizada, costura abierta, pérdida de recuperación, estiramiento permanente, olor o contaminación que no se resuelve son motivos para separarla. El lavado permite inspeccionar, no vuelve a servicio una capucha que ya no conserva cobertura. Para la capucha antipartículas publicada, la ficha señala retiro máximo de diez años desde fabricación y una reposición más frecuente por elasticidad y sello. Ese criterio es de esa configuración; no es una fecha atribuida a PAC II, CAP1005 o FPEN.
 

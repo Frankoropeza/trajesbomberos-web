@@ -33,7 +33,13 @@ imagen: "/images/escenas/hero-brigadista.avif"
 imagenAlt: "Dos brigadistas industriales con casco rojo operan una línea de manguera en una planta"
 ---
 
-**El equipo indispensable de una brigada contra incendio depende del nivel de actuación de cada integrante.** Quien evacúa necesita identificación y protección básica. Quien controla un conato necesita traje de brigadista, casco con protección ocular, capucha, guantes y botas. Quien hace intervención necesita conjunto estructural y equipo de respiración autónoma. La NOM-002-STPS-2010 obliga a asignarlo por funciones y riesgos (numeral 5.9).
+El equipo indispensable de una brigada contra incendio depende del **nivel de actuación** de cada integrante. Quien evacúa necesita identificación y protección básica. Quien controla un conato necesita traje de brigadista, casco con protección ocular, capucha, guantes y botas. Quien hace intervención necesita conjunto estructural y equipo de respiración autónoma. La NOM-002-STPS-2010 obliga a asignarlo por funciones y riesgos (numeral 5.9).
+
+> **En corto**
+> - El equipo indispensable depende del **nivel de actuación** de cada integrante, no del presupuesto.
+> - Quien evacúa necesita identificación y protección básica; quien controla un conato, más.
+> - El **nivel 3** —ataque interior— es el que exige conjunto estructural y aire respirable.
+> - La lista se usa para armar la requisición por nivel, sin mezclar funciones.
 
 ## Cómo usar esta lista
 
@@ -51,7 +57,7 @@ Integrantes que guían a las personas, concentran en el punto de reunión, comun
 - [ ] Chaleco, brazalete o prenda que identifique el rol de brigadista
 - [ ] Calzado de seguridad del puesto de trabajo
 - [ ] Lámpara o linterna para la ruta de evacuación
-- [ ] Silbato o medio de comunicación asignado (radio, si el plan lo prevé)
+- [ ] Silbato o medio de **comunicación** asignado (radio, si el plan lo prevé)
 - [ ] Protección ocular si la ruta cruza áreas con partículas o salpicadura
 
 ## Nivel 2 · Control de conato

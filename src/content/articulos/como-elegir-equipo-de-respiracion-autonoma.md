@@ -28,6 +28,12 @@ Para elegir un [equipo de respiración autónoma](/equipo-de-respiracion-autonom
 
 Esta guía está escrita para quien arma la requisición en un cuerpo de bomberos municipal o en la brigada de una planta. Si primero quieres entender cómo funciona el equipo por dentro, lee [SCBA: qué es y cómo funciona](/blog/scba-que-es-y-como-funciona/) y vuelve aquí.
 
+> **En corto**
+> - La primera pregunta es a **qué atmósfera** entra la gente, no la marca ni los minutos del cilindro.
+> - El aire que necesitas de verdad no es el nominal del cilindro.
+> - La **máscara** se ajusta por persona: es donde se pierde el sello.
+> - Mezclar marcas en el mismo conjunto complica repuestos y compatibilidad.
+
 ## ¿A qué atmósfera va a entrar tu gente?
 
 El ERA existe para un caso: cuando el aire de afuera no se puede respirar o no sabes si se puede. Humo de incendio, falta de oxígeno en un tanque, una fuga de amoniaco o de gas. A eso se le llama atmósfera IDLH, inmediatamente peligrosa para la vida o la salud. Ahí no sirve una mascarilla con filtro, porque el filtro limpia el aire que hay y no da aire nuevo. Los respiradores purificadores se rigen por la NOM-116-STPS-2009; el ERA es otra cosa y tiene otras normas.
@@ -146,3 +152,9 @@ Si quieres que revisemos tu requisición antes de publicarla, mándanos por What
 **¿Puedo compartir la máscara entre guardias?** Es mejor asignar una por persona. Así se verifica el sello de cada usuario y se lleva el registro de limpieza y condición de cada máscara.
 
 **¿Qué pasa si la máscara no sella?** El usuario no entra. Se corrige talla, ajuste o condición antes de poner el equipo en servicio.
+
+## Fuentes
+
+- [NFPA 1850 — Standard on Selection, Care, and Maintenance of Protective Ensembles](https://www.nfpa.org/codes-and-standards/nfpa-1850-standard-development/1850) — National Fire Protection Association.
+- [NFPA 1970 — Standard on Protective Ensembles for Structural and Proximity Firefighting…](https://www.nfpa.org/codes-and-standards/nfpa-1970-standard-development/1970) — National Fire Protection Association.
+- [NOM-017-STPS-2024, equipo de protección personal](https://dof.gob.mx/nota_detalle_popup.php?codigo=5753280) — Diario Oficial de la Federación, 28 de marzo de 2025.

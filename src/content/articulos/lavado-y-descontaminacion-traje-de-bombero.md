@@ -35,13 +35,19 @@ productos:
   - "/trajes/estructural/modelos/romak-protector/"
 ---
 
-Cómo lavar el traje de bombero empieza antes de llegar a la lavandería. Humo, hollín y residuos de combustión se trasladan desde la escena a la cabina, el casillero y la piel si no se controla la prenda desde el retiro. La descontaminación del traje de bombero busca cortar esa transferencia; el lavado avanzado, recuperar una pieza que puede seguir en servicio bajo el procedimiento aplicable.
+Cómo lavar el traje de bombero empieza antes de llegar a la lavandería. Humo, hollín y residuos de combustión se trasladan desde la **escena** a la cabina, el casillero y la piel si no se controla la prenda desde el retiro. La descontaminación del traje de bombero busca cortar esa transferencia; el lavado avanzado, recuperar una pieza que puede seguir en servicio bajo el procedimiento aplicable.
 
 El [traje estructural](/trajes/estructural/) es un conjunto de capas y uniones, no una chamarra que se trata como ropa de trabajo común. Por eso debes distinguir la limpieza inmediata, la segregación, el proceso autorizado por el fabricante y la inspección posterior. Ningún paso sustituye al otro.
 
 Antes de iniciar, define quién recibe la prenda, dónde se deposita, qué registro abre y cuál es la alternativa de relevo para la persona usuaria. Sin esa coordinación, una pieza que necesita evaluación puede regresar a un vehículo por falta de dotación disponible. La limpieza controlada protege al personal y también mantiene disponible únicamente el equipo cuya condición se conoce.
 
-La preparación incluye disponer de contenedores o zonas identificadas para equipo pendiente, limpio y fuera de servicio. El flujo debe evitar que una pieza ya procesada vuelva a cruzarse con guantes, botas o textiles que todavía provienen de la escena. Si el servicio no tiene capacidad propia para un paso, conserva la segregación y documenta la transferencia al proveedor o área autorizada.
+La preparación incluye disponer de contenedores o zonas identificadas para equipo pendiente, limpio y fuera de servicio. El flujo debe evitar que una pieza ya procesada vuelva a cruzarse con guantes, botas o textiles que todavía provienen de la escena. Si el servicio no tiene capacidad propia para un paso, **conserva** la segregación y documenta la transferencia al proveedor o área autorizada.
+
+> **En corto**
+> - La contaminación **no se decide por el aspecto**: un traje sucio y uno contaminado no son lo mismo.
+> - La descontaminación empieza **en la escena**, antes de subir a la unidad.
+> - Las piezas se separan y conservan su **identificación**: el expediente es por prenda.
+> - El **secado** también es etapa de control; improvisar ahí daña la barrera de humedad.
 
 ## La contaminación no se decide por el aspecto
 
@@ -79,13 +85,13 @@ Evita la secadora caliente y cualquier fuente de calor que no esté contemplada 
 
 ## El secado también es una etapa de control
 
-Una vez terminado el proceso autorizado, seca el conjunto sin asumir que una superficie seca significa que todas las capas lo están. Abre cierres, revisa puños, bolsillos, rodillas, forros y zonas de traslape. Guardar una pieza húmeda favorece mal olor y deterioro; usarla sin secado completo puede afectar comodidad, peso y control durante una emergencia.
+Una vez terminado el proceso autorizado, seca el conjunto sin asumir que una superficie seca significa que todas las capas lo están. Abre cierres, revisa puños, bolsillos, rodillas, forros y zonas de traslape. Guardar una pieza húmeda favorece mal olor y deterioro; usarla sin **secado** completo puede afectar comodidad, peso y control durante una emergencia.
 
-No cuelgues ni comprimas el equipo en un lugar que lo exponga a contaminantes, calor directo o humedad persistente. La ubicación debe permitir que cada pieza conserve su forma y su identificación. Si el procedimiento o ficha no declara un método concreto de secado, se consulta al fabricante y no se inventa una temperatura o duración. Esa precisión es parte de proteger una barrera que debe funcionar cuando se use.
+No cuelgues ni comprimas el equipo en un lugar que lo exponga a contaminantes, calor directo o humedad persistente. La ubicación debe permitir que cada pieza conserve su forma y su **identificación**. Si el procedimiento o ficha no declara un método concreto de secado, se consulta al fabricante y no se inventa una temperatura o duración. Esa precisión es parte de proteger una barrera que debe funcionar cuando se use.
 
 ## Inspección después de limpiar
 
-El lavado termina con inspección, no con el cierre de la lavadora. Busca cortes, abrasión, costuras abiertas, desgaste, decoloración anormal, material rígido, herrajes que no cierran, cinta reflejante desprendida y daño en puños, cuello o cierres. Revisa además que las capas permanezcan integradas y que la prenda corresponda a su etiqueta y talla identificada.
+El **lavado** termina con inspección, no con el cierre de la lavadora. Busca cortes, abrasión, costuras abiertas, desgaste, decoloración anormal, material rígido, herrajes que no cierran, cinta reflejante desprendida y daño en puños, cuello o cierres. Revisa además que las capas permanezcan integradas y que la prenda corresponda a su etiqueta y talla identificada.
 
 Una inspección no autoriza reparaciones improvisadas. Si detectas daño o no puedes determinar la condición de una interfaz, retira la pieza de la asignación y canalízala al proceso autorizado. El modelo [Romak Protector](/trajes/estructural/modelos/romak-protector/) sirve para pedir una ficha por partida, pero una ficha comercial no sustituye la revisión de la pieza concreta que estuvo expuesta.
 
@@ -101,11 +107,11 @@ El registro no es burocracia. Permite detectar repeticiones de daño, confirmar 
 
 La capucha cubre una zona crítica entre máscara, casco y cuello; por eso debe revisarse por ajuste, elasticidad, costuras y limpieza sin deformarla. Colócala sólo en la secuencia autorizada junto con máscara y casco para comprobar que no empuje el sello facial. Los guantes se inspeccionan por corte, rigidez, costura y condición de la interfaz con el puño; no se reutilizan si su estado no permite confirmación.
 
-Botas, casco, máscara y ERA siguen sus propios métodos de cuidado. No les apliques el procedimiento de las prendas textiles por analogía. Cuando el servicio integra piezas de varias familias, la orden debe conservar qué instructivo corresponde a cada una y quién responde por su limpieza, prueba e inventario.
+Botas, casco, máscara y ERA siguen sus propios métodos de cuidado. No les apliques el procedimiento de las prendas textiles por analogía. Cuando el servicio integra **piezas** de varias familias, la orden debe conservar qué instructivo corresponde a cada una y quién responde por su limpieza, prueba e inventario.
 
 ## Cuándo retirar el traje del servicio
 
-Retira la pieza si presenta daño, pérdida de identificación, contaminación que requiere evaluación o cualquier condición que no permita confirmar su integridad. El retiro puede ser temporal, para inspección avanzada, limpieza especializada o reparación autorizada; también puede ser definitivo cuando el fabricante, el procedimiento o el historial lo determinen. No la regreses a guardia por urgencia operativa sin resolver esa condición.
+Retira la pieza si presenta daño, pérdida de identificación, **contaminación** que requiere evaluación o cualquier condición que no permita confirmar su integridad. El retiro puede ser temporal, para inspección avanzada, limpieza especializada o reparación autorizada; también puede ser definitivo cuando el fabricante, el procedimiento o el historial lo determinen. No la regreses a guardia por urgencia operativa sin resolver esa condición.
 
 La referencia publicada para el conjunto estructural es una vida máxima de diez años desde la fecha de fabricación, conforme al material de [vida útil NFPA 1850](/blog/vida-util-traje-bombero-nfpa-1850/). Ese límite no convierte diez años en una garantía de uso: exposición, daño, reparación y estado real pueden exigir salida antes. Planea piezas de relevo para que el mantenimiento no compita con la capacidad de respuesta.
 
@@ -132,5 +138,5 @@ Para [cotizar mantenimiento y equipo estructural](/contacto/), incluye si buscas
 ## Fuentes
 
 - [Guía de vida útil del traje conforme a NFPA 1850](/blog/vida-util-traje-bombero-nfpa-1850/): limpieza, inspección y retiro.
-- `src/lib/piezas.ts`: ficha publicada de chaquetón estructural, capas, lavado avanzado y restricciones de cuidado.
+- `src/lib/piezas.ts`: ficha publicada de chaquetón estructural, capas, lavado **avanzado** y restricciones de cuidado.
 - [Capucha tradicional y antipartículas](/blog/capucha-de-bombero-tradicional-vs-antiparticulas/): interfaz de protección de cuello y cabeza.

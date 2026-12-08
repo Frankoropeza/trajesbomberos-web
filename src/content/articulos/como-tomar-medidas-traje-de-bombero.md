@@ -37,9 +37,15 @@ productos:
   - "/kits/"
 ---
 
-Cómo tomar medidas para un traje de bombero no consiste en pedir la talla que usas en una chamarra. El conjunto debe cubrir al levantar los brazos, agacharte, caminar con bota y usar los complementos de la tarea. Por eso se mide con ropa de trabajo ligera, cinta flexible y una postura natural, no sobre ropa de calle ni con estimaciones por estatura.
+Cómo tomar medidas para un traje de bombero no consiste en pedir la talla que usas en una chamarra. El conjunto debe cubrir al levantar los **brazos**, agacharte, caminar con bota y usar los complementos de la tarea. Por eso se mide con ropa de trabajo ligera, cinta flexible y una postura natural, no sobre ropa de calle ni con estimaciones por estatura.
 
 Las medidas sirven para elegir una talla de stock o pedir una configuración a medida; la aceptación final ocurre con movimiento y con las piezas reales. En la guía sobre [partes del traje de bombero](/blog/partes-del-traje-de-bombero/) puedes revisar por qué cuello, puños, cintura y botas funcionan como interfaces, no como prendas aisladas.
+
+> **En corto**
+> - Tomar medidas no es pedir la talla de una chamarra: el conjunto debe cubrir **en movimiento**.
+> - Se miden torso, brazos y piernas, y también **mano, pie y cobertura de cuello**.
+> - Hay talla de stock y configuración a medida; la familia del traje cambia el patrón.
+> - La aceptación final ocurre con una **prueba de movilidad** usando las piezas reales.
 
 ## Antes de empezar el tallaje
 
@@ -49,7 +55,7 @@ Anota nombre, fecha de toma, función operativa y familia que se evaluará. No m
 
 ## Medidas del torso, brazos y piernas
 
-La cinta debe quedar nivelada y en contacto con la ropa, sin apretar ni dejar una holgura añadida por intuición. Repite cualquier lectura que cambie de forma visible entre una toma y otra. Para el conjunto de prendas principales, registra lo siguiente:
+La cinta debe quedar nivelada y en contacto con la ropa, sin apretar ni dejar una holgura añadida por intuición. Repite cualquier lectura que cambie de forma visible entre una toma y otra. Para el **conjunto** de prendas principales, registra lo siguiente:
 
 | Medida | Cómo se toma | Para qué pieza sirve |
 | --- | --- | --- |
@@ -75,7 +81,7 @@ La medida de cuello confirma que cuello de prenda, [casco](/cascos/), capucha y 
 
 ## Talla de stock, talla a medida y familia
 
-Una talla de stock es útil cuando las medidas del usuario coinciden con la tabla del modelo y la prueba de movilidad conserva cobertura. Una configuración a medida se evalúa cuando pecho, manga, cintura, entrepierna o largo de chaquetón no coinciden con una combinación disponible. No asumas que “a medida” es mejor por sí misma: debe documentar las medidas y la prenda que se entregará para que una reposición no pierda el ajuste validado.
+Una talla de stock es útil cuando las medidas del usuario coinciden con la tabla del modelo y la prueba de movilidad conserva **cobertura**. Una configuración a medida se evalúa cuando pecho, manga, cintura, entrepierna o largo de chaquetón no coinciden con una combinación disponible. No asumas que “a medida” es mejor por sí misma: debe documentar las medidas y la prenda que se entregará para que una reposición no pierda el ajuste validado.
 
 La familia también cambia el objetivo del tallaje. El conjunto estructural debe coordinar chaquetón, pantalonera, tirantes, capucha, casco, guantes y bota; revisa además la carga descrita en [cuánto pesa un traje de bombero](/blog/cuanto-pesa-un-traje-de-bombero/). El [conjunto brigadista](/trajes/brigadista/conjunto/) se selecciona según el análisis de riesgo y no se convierte en un estructural por ajustar más ceñido. En [trajes forestales](/trajes/forestal/), movilidad, caminata, terreno y ventilación determinan si corresponde camisola, pantalón u overol; tampoco sustituye la protección de ataque interior.
 
@@ -89,19 +95,19 @@ Pide caminar, subir y bajar un escalón, arrodillarse, levantar ambos brazos, gi
 
 ## Errores que evitan una reposición correcta
 
-Medir encima de ropa de calle agrega volumen que no estará en servicio; medir con uniforme demasiado delgado puede hacer lo contrario. Estimar por promedio de estatura ignora pecho, brazos y entrepierna. Copiar la talla de una bota de otra marca omite la horma. También es un error medir una prenda superior sin su pantalón, o registrar una talla sin indicar modelo y familia.
+Medir encima de ropa de calle agrega volumen que no estará en servicio; medir con uniforme demasiado delgado puede hacer lo contrario. Estimar por promedio de estatura ignora pecho, brazos y entrepierna. Copiar la talla de una bota de otra marca omite la horma. También es un error medir una prenda superior sin su pantalón, o registrar una talla sin indicar modelo y **familia**.
 
-El registro por elemento resuelve estas fallas. Conserva medidas, talla aceptada, largos, modelo, accesorios, fecha de prueba y observaciones de movilidad. Si una persona cambia de función, gana o pierde volumen corporal de forma relevante, o se sustituye casco, bota o prenda, vuelve a probar el sistema. Así una reposición reproduce la configuración útil y no sólo un dato suelto de inventario.
+El registro por elemento resuelve estas fallas. Conserva medidas, talla aceptada, largos, modelo, accesorios, fecha de prueba y observaciones de **movilidad**. Si una persona cambia de función, gana o pierde volumen corporal de forma relevante, o se sustituye casco, bota o prenda, vuelve a probar el sistema. Así una reposición reproduce la configuración útil y no sólo un dato suelto de inventario.
 
 ## Servicio de tallas para dotaciones
 
-Para una dotación de varios turnos, agrupa la toma en un formato con tallas por persona, pero no conviertas la sesión en una talla única. Se puede tomar una muestra física para validar cortes, registrar ajustes y detectar quién requiere otra combinación. Para asesoría remota, solicitamos las medidas con el método anterior, fotografías de la etiqueta de la prenda vigente cuando exista y la descripción de operación. La aceptación final conserva una prueba de movilidad antes de asignar el conjunto.
+Para una dotación de varios turnos, agrupa la toma en un formato con **tallas** por persona, pero no conviertas la sesión en una talla única. Se puede tomar una muestra física para validar cortes, registrar ajustes y detectar quién requiere otra combinación. Para asesoría remota, solicitamos las medidas con el método anterior, fotografías de la etiqueta de la prenda vigente cuando exista y la descripción de operación. La aceptación final conserva una prueba de movilidad antes de asignar el conjunto.
 
-La reposición se solicita con el registro anterior y se verifica contra la pieza que continúa en servicio. Si se dañó sólo guante, bota, chaquetón o pantalonera, podemos cotizarlo por separado sin mínimo, cuidando talla e interfaz. Esto evita cambiar todo un conjunto por una sola pieza y mantiene trazabilidad cuando la corporación distribuye equipo entre distintos usuarios.
+La **reposición** se solicita con el registro anterior y se verifica contra la pieza que continúa en servicio. Si se dañó sólo guante, bota, chaquetón o pantalonera, podemos cotizarlo por separado sin mínimo, cuidando talla e interfaz. Esto evita cambiar todo un conjunto por una sola pieza y mantiene trazabilidad cuando la corporación distribuye equipo entre distintos usuarios.
 
 ## Cómo lo cotizamos
 
-Nos compartes la operación, número de personas, familia de protección y las medidas por usuario. Entregamos una cotización con ficha técnica por partida, opciones de talla de stock o a medida cuando correspondan y el desglose de prenda superior, inferior, tirantes, casco, capucha, guantes y botas. También apoyamos con asesoría de tallas, compra por pieza sin mínimo, expediente para licitación y envío a todo México.
+Nos compartes la operación, número de personas, familia de protección y las medidas por usuario. Entregamos una cotización con ficha técnica por partida, opciones de talla de **stock** o a medida cuando correspondan y el desglose de prenda superior, inferior, tirantes, casco, capucha, guantes y botas. También apoyamos con asesoría de tallas, compra por pieza sin mínimo, expediente para licitación y envío a todo México.
 
 Para [cotizar trajes para bomberos](/contacto/), envía el formato de tallas, la configuración existente y cualquier condición que deba probarse, como ERA, radio, casco o herramienta. Si un modelo no publica una equivalencia de talla o medida, lo indicamos para confirmarlo en la cotización antes de asignarlo.
 

@@ -18,9 +18,15 @@ imagenAlt: "Mangueras contra incendio enrolladas junto a acoples, adaptadores, p
 productos: ["/mangueras-y-accesorios/", "/mangueras-y-accesorios/manguera-de-ataque/", "/mangueras-y-accesorios/conexiones-y-adaptadores/", "/mangueras-y-accesorios/piton-boquilla/", "/mangueras-y-accesorios/llave-para-hidrante/", "/trajes/estructural/", "/guantes/guante-estructural/"]
 ---
 
-Una manguera de bombero no se selecciona por nombre comercial ni por un diámetro aislado. La línea se compone de manguera contra incendio, chaqueta, forro, acoples, roscas, juntas, pitón y las transiciones necesarias hacia bomba o hidrante.
+Una **manguera** de bombero no se selecciona por nombre comercial ni por un diámetro aislado. La línea se compone de manguera contra incendio, chaqueta, forro, acoples, roscas, juntas, pitón y las transiciones necesarias hacia bomba o hidrante.
 
 La compatibilidad se confirma antes de la emergencia con revisión física controlada y procedimiento de la corporación. El [equipo de bombero completo](/blog/equipo-de-bombero-completo/) integra el EPP, pero no sustituye la especificación de una línea.
+
+> **En corto**
+> - La manguera no se elige por nombre comercial ni por un **diámetro aislado**.
+> - La línea es un sistema: manguera, chaqueta, forro, **conexiones** y pitón.
+> - La **compatibilidad** se confirma antes de la emergencia, con revisión física.
+> - Los adaptadores resuelven una incompatibilidad; no la vuelven buena práctica.
 
 ## La manguera como sistema
 
@@ -28,7 +34,7 @@ La [manguera de ataque](/mangueras-y-accesorios/manguera-de-ataque/) conduce agu
 
 La línea debe caber en el soporte, llegar a la operación autorizada y acoplar con el sistema existente. Antes de comprar, identifica tramo de ataque, extensión, reserva o reemplazo, además de la ubicación por unidad.
 
-El tipo de línea se define por su uso dentro de la operación: ataque, extensión, reserva, abastecimiento o una transición claramente identificada. Un tramo de 1 ½ pulgadas y uno de 2 ½ pulgadas no se tratan como versiones intercambiables porque cada uno debe coincidir con los componentes reales de su configuración. La doble chaqueta, cuando la configuración la incluye, es un dato de construcción y no una autorización para omitir inspección, secado o prueba.
+El tipo de línea se define por su uso dentro de la operación: ataque, extensión, reserva, abastecimiento o una transición claramente identificada. Un tramo de 1 ½ pulgadas y uno de 2 ½ pulgadas no se tratan como versiones intercambiables porque cada uno debe coincidir con los **componentes** reales de su configuración. La doble chaqueta, cuando la configuración la incluye, es un dato de construcción y no una autorización para omitir inspección, secado o prueba.
 
 ## Tabla de componentes
 
@@ -41,7 +47,7 @@ El tipo de línea se define por su uso dentro de la operación: ataque, extensi�
 
 ## Manguera de ataque y construcción
 
-La manguera combina chaqueta exterior, forro interno y acoples. Su selección revisa roce, almacenamiento, longitud operativa y método de acomodo. La doble chaqueta no sustituye la revisión del tramo ni prueba compatibilidad con la línea existente. La especificación separa cada dato para evitar una manguera que se almacena bien, pero no acopla o no cubre el uso previsto.
+La **manguera** combina chaqueta exterior, forro interno y acoples. Su selección revisa roce, almacenamiento, longitud operativa y método de acomodo. La doble chaqueta no sustituye la revisión del tramo ni prueba compatibilidad con la línea existente. La especificación separa cada dato para evitar una manguera que se almacena bien, pero no acopla o no cubre el uso previsto.
 
 Después de agua, lodo o contaminantes, drena y seca antes de enrollar o doblar. No guardes una línea húmeda ni bajo carga de otros equipos. Cortes, abrasión profunda, fuga, acople dañado o chaqueta y forro alterados requieren separación y evaluación, no cinta como reparación operativa.
 
@@ -53,7 +59,7 @@ Las [conexiones y adaptadores](/mangueras-y-accesorios/conexiones-y-adaptadores/
 
 La prueba controlada comprueba ambos extremos con los componentes reales. Si una rosca se cruza, no avanza o el asiento es irregular, detén la prueba: forzarla puede dañar ambas piezas. Protege roscas y juntas al guardar para que la siguiente revisión encuentre el componente identificable y limpio.
 
-Las reducciones, siamesas y adaptadores sólo se comparan después de describir qué recibe y qué entrega cada extremo. El género también se anota en la orden; nombrar una rosca sin esa información deja abierta una incompatibilidad. Mantén las piezas organizadas por tamaño y tipo de rosca, con juntas revisables, para que el personal pueda localizar la transición correcta sin depender de memoria o apariencia.
+Las reducciones, siamesas y **adaptadores** sólo se comparan después de describir qué recibe y qué entrega cada extremo. El género también se anota en la orden; nombrar una rosca sin esa información deja abierta una incompatibilidad. Mantén las piezas organizadas por tamaño y tipo de rosca, con juntas revisables, para que el personal pueda localizar la transición correcta sin depender de memoria o apariencia.
 
 ## Pitón o boquilla
 
@@ -71,7 +77,7 @@ La [llave para hidrante](/mangueras-y-accesorios/llave-para-hidrante/) se especi
 
 No alargues una palanca con tubos ni golpees una válvula para vencer resistencia. Revisa puntos de apoyo, bordes, mango, corrosión y deformación; una llave que ya no asienta se separa. El inventario por unidad permite detectar qué vehículo no tiene el componente que corresponde a sus líneas.
 
-La llave para hidrante y las llaves spanner se guardan accesibles y sujetas, junto con la configuración de conexiones que realmente atenderán. En la recepción, compara la geometría de la llave con hidrantes, tapas, tuercas o acoples definidos por la corporación mediante una revisión controlada. La medida nominal no demuestra que el apoyo sea correcto, y una herramienta deformada puede impedir el ajuste aunque siga cabiendo en el soporte.
+La llave para **hidrante** y las llaves spanner se guardan accesibles y sujetas, junto con la configuración de conexiones que realmente atenderán. En la recepción, compara la geometría de la llave con hidrantes, tapas, tuercas o acoples definidos por la corporación mediante una revisión controlada. La medida nominal no demuestra que el apoyo sea correcto, y una herramienta deformada puede impedir el ajuste aunque siga cabiendo en el soporte.
 
 ## Selección por uso y EPP
 
@@ -87,7 +93,7 @@ La prueba sigue condiciones e indicaciones del fabricante y de la corporación, 
 
 Después del uso, drena, lava según material, seca y acomoda evitando pliegues severos y golpes a acoples. El cuidado conserva capacidad de revisión; no repara una fuga ni devuelve la forma a una conexión golpeada.
 
-El lavado elimina tierra, lodo y contaminantes que pueden ocultar una abrasión, etiqueta o junta alterada. El secado debe completarse antes de enrollar y almacenar; una manguera húmeda impide revisar el forro y puede deteriorarse en resguardo. Tras cada prueba o servicio, registra el tramo, condición encontrada, limpieza realizada y decisión de mantenerlo disponible o separarlo para evaluación.
+El **lavado** elimina tierra, lodo y contaminantes que pueden ocultar una abrasión, etiqueta o junta alterada. El secado debe completarse antes de enrollar y almacenar; una manguera húmeda impide revisar el forro y puede deteriorarse en resguardo. Tras cada prueba o servicio, registra el tramo, condición encontrada, limpieza realizada y decisión de mantenerlo disponible o separarlo para evaluación.
 
 ## Inventario y recepción
 
@@ -121,11 +127,11 @@ Para [cotizar manguera contra incendio](/contacto/), comparte medidas de ambos e
 
 ## Fuentes
 
-- `src/lib/catalogo/data/mangueras-y-accesorios.ts`: especificación, componentes, inspección, secado, roscas y género.
+- `src/lib/catalogo/data/mangueras-y-accesorios.ts`: especificación, componentes, inspección, **secado**, roscas y género.
 - Fichas de [manguera](/mangueras-y-accesorios/manguera-de-ataque/), [pitón](/mangueras-y-accesorios/piton-boquilla/) y [llave](/mangueras-y-accesorios/llave-para-hidrante/): interfaces y cuidado.
 
 ## Selección de conexiones y presión
 
 Una manguera contra incendio se especifica por diámetro, longitud, tubo interior, presiones y conexiones. Confirma psi, rosca IPT o NST y material de acople, como bronce, antes de unir una línea a hidrante, pitón o gabinete.
 
-Las mangueras de incendio para carrete, ataque o uso industrial no comparten siempre el mismo acople. Elige longitud y tipo según suministro, aplicación y personal que la operará; la compatibilidad se comprueba antes de una emergencia.
+Las mangueras de incendio para carrete, **ataque** o uso industrial no comparten siempre el mismo acople. Elige longitud y tipo según suministro, aplicación y personal que la operará; la compatibilidad se comprueba antes de una emergencia.

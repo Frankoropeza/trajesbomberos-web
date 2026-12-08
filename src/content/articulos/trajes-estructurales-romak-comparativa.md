@@ -37,9 +37,15 @@ productos:
   - "/cascos/bullard-ltx/"
 ---
 
-Elegir entre trajes estructurales Romak empieza por definir la operación y termina con una configuración escrita. Las cinco líneas del catálogo comparten la familia estructural, pero no el mismo exterior, barreras, detalles ni estatus publicado. Comparar sólo por fotografía o nombre deja abierta la decisión importante: qué composite recibirá cada persona.
+Elegir entre trajes estructurales Romak empieza por definir la operación y termina con una configuración escrita. Las cinco líneas del catálogo comparten la familia estructural, pero no el mismo exterior, barreras, detalles ni estatus publicado. Comparar sólo por fotografía o **nombre** deja abierta la decisión importante: qué composite recibirá cada persona.
 
-Romak Fire publica Protector, Profesional, Defender, Vantage y Maverick II. Esta guía compara la información disponible sin trasladar una declaración de un modelo a otro ni inventar cifras de masa o códigos que dependen de configuración.
+La marca **Romak Fire** publica Protector, Profesional, Defender, Vantage y Maverick II. Esta guía compara la información disponible sin trasladar una declaración de un modelo a otro ni inventar cifras de masa o códigos que dependen de configuración.
+
+> **En corto**
+> - Elegir empieza por definir la **operación** y termina con una **configuración escrita**.
+> - Las líneas del catálogo comparten estructura y cambian en exterior y barrera.
+> - Un **kit** es referencia, no atajo: la configuración sigue siendo decisión del comprador.
+> - La comparación usa la información publicada, sin trasladar una decisión que es del cliente.
 
 ## Qué comparar antes del nombre de la línea
 
@@ -59,9 +65,9 @@ También distingue certificación, equivalencia y declaración. La [marca Romak 
 
 ## Romak Fire Protector: opciones de exterior y barrera
 
-Protector se publica con PBI Gemini XTL o Brigade 7.5 oz como exterior, térmica Defender y Stedair 3000 o 4000 como humedad. La ficha identifica PBI Gemini XTL con 40 % PBI y 60 % Kevlar; Brigade 7.5 oz declara 93 % Nomex, 5 % Kevlar y 2 % de fibra antiestática. La configuración también contempla DRD de Kevlar, cuello de cuatro capas, tirantes H y Ara-Shield en zonas de desgaste.
+La línea **Protector** se publica con PBI Gemini XTL o Brigade 7.5 oz como exterior, térmica Defender y Stedair 3000 o 4000 como humedad. La ficha identifica PBI Gemini XTL con 40 % PBI y 60 % Kevlar; Brigade 7.5 oz declara 93 % Nomex, 5 % Kevlar y 2 % de fibra antiestática. La configuración también contempla DRD de Kevlar, cuello de cuatro capas, tirantes H y Ara-Shield en zonas de desgaste.
 
-Conviene cuando tu partida necesita mantener trazabilidad de alternativas: escribe cuál exterior, cuál Stedair, talla, color y accesorios se evaluaron. La ficha publica UL MH14790 para NFPA 1971:2018; esa certificación se relaciona con la configuración aplicable. La ficha declara 2.5 kg para el chaquetón y 1.88 kg para el pantalón; el peso de la configuración final con tirantes y accesorios se confirma al cotizar.
+Conviene cuando tu partida necesita mantener trazabilidad de alternativas: escribe cuál **exterior**, cuál Stedair, talla, color y accesorios se evaluaron. La ficha publica UL MH14790 para NFPA 1971:2018; esa certificación se relaciona con la configuración aplicable. La ficha declara 2.5 kg para el chaquetón y 1.88 kg para el pantalón; el peso de la configuración final con tirantes y accesorios se confirma al cotizar.
 
 ## Romak Fire Profesional: kit como referencia, no como atajo
 
@@ -71,9 +77,9 @@ Ese [kit estructural](/kits/kit-estructural/) sirve para coordinar componentes, 
 
 ## Romak Fire Defender: elegir entre Stedair 3000 y 4000
 
-Defender publica exterior Advance 7.0 oz, compuesto por 60 % Kevlar y 40 % Nomex, barrera térmica Defender y opción Stedair 3000 o Stedair 4000. Además identifica DRD, cuello de cuatro capas, tapa boca, tirantes H, refuerzo de entrepierna y Ara-Shield. El código BOM1045 aparece en la ficha; el número de certificación UL se confirma por configuración.
+Defender publica exterior Advance 7.0 oz, compuesto por 60 % Kevlar y 40 % Nomex, **barrera** térmica Defender y opción Stedair 3000 o Stedair 4000. Además identifica DRD, cuello de cuatro capas, tapa boca, tirantes H, refuerzo de entrepierna y Ara-Shield. El código BOM1045 aparece en la ficha; el número de certificación UL se confirma por configuración.
 
-Conviene cuando el proceso de compra puede documentar con precisión qué opción Stedair se entrega. No pongas “Defender o equivalente” sin definir las capas: cambiar una de ellas cambia el composite que compararás. Su peso no se publica; la prueba de talla y la cotización deben resolver la configuración final.
+Conviene cuando el proceso de compra puede documentar con precisión qué opción Stedair se entrega. No pongas “**Defender** o equivalente” sin definir las capas: cambiar una de ellas cambia el composite que compararás. Su peso no se publica; la prueba de talla y la cotización deben resolver la configuración final.
 
 ## Romak Fire Vantage: ergonomía que se prueba
 
@@ -101,7 +107,7 @@ Incluye la prueba de interfaces. La [comparativa Sköld Hero Nomex y PBI MAX](/b
 
 ## Control de configuración y recepción Romak
 
-Una institución que compra varias configuraciones necesita saber qué exterior, barreras y accesorios pertenecen a cada usuario para inspeccionar y reponer sin mezclarlos. No hay una línea Romak “mejor” fuera de la operación y de los requisitos documentales definidos; la opción útil es la que deja menos decisiones pendientes antes de la entrega.
+Una institución que compra varias configuraciones necesita saber qué exterior, barreras y accesorios pertenecen a cada usuario para inspeccionar y reponer sin mezclarlos. No hay una **línea** Romak “mejor” fuera de la operación y de los requisitos documentales definidos; la opción útil es la que deja menos decisiones pendientes antes de la entrega.
 
 Para una compra escalonada, pide que la partida conserve nombres de capas y detalles de construcción, incluso si los usuarios se entregan en fechas distintas. Así se detecta una sustitución antes de que una prenda entre a servicio. Trata cada variante publicada como una configuración independiente, no como una equivalencia automática dentro de la marca.
 

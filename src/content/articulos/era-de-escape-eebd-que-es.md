@@ -36,6 +36,12 @@ Una válvula falla en el cuarto de máquinas y en segundos el aire se vuelve irr
 
 Qué es un EEBD, en concreto: un equipo de protección respiratoria cuyas siglas en inglés significan *Emergency Escape Breathing Device*. Tiene un solo propósito: que una persona evacúe por sus propios medios un espacio con atmósfera peligrosa. Se activa en segundos, cubre la cabeza o la cara y da aire durante unos minutos, lo suficiente para recorrer la ruta de salida. En esta guía te explicamos qué es un [ERA de escape](/equipo-de-respiracion-autonoma/era-de-escape/), qué tipos existen, en qué se diferencia de un equipo de combate y cómo decidir cuántas unidades comprar y dónde ponerlas.
 
+> **En corto**
+> - Un **EEBD** tiene un solo propósito: salir de una atmósfera que se volvió irrespirable.
+> - No es un ERA de combate y **no son intercambiables**: ni autonomía ni uso son los mismos.
+> - La duración es corta por diseño: está calculada para el **recorrido de escape**, no para trabajar.
+> - Cuántos se necesitan depende de los puntos de trabajo y sus rutas de salida.
+
 ## Para qué sirve, y para qué no
 
 Un equipo de escape protege a la persona mientras sale. Todo en su diseño apunta a la colocación rápida y a la sencillez: una capucha o máscara, un pequeño cilindro o generador de aire y un activador.

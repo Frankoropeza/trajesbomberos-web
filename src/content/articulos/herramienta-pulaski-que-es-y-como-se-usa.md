@@ -40,6 +40,12 @@ Son las cuatro de la tarde, el viento cambió y tu cuadrilla tiene que cerrar un
 
 Qué es una Pulaski, en pocas palabras: una herramienta manual con un filo de hacha de un lado y un azadón del otro, montados en la misma cabeza de acero. Con el filo cortas raíces y arbustos; con el azadón raspas la hojarasca hasta llegar a tierra mineral, que no arde. En esta guía te contamos su historia, cómo usarla bien, cómo mantenerla y cuándo te conviene otra herramienta. Si ya sabes lo que necesitas, la ficha está en [Pulaski para bombero forestal](/herramientas/pulaski/).
 
+> **En corto**
+> - La **Pulaski** combina filo de hacha y azadón en la misma cabeza de acero.
+> - Nació de una tragedia en la línea: su diseño responde a trabajo de control, no a demolición.
+> - Pulaski, **McLeod** y hacha no compiten: cada una resuelve una parte del tramo.
+> - El **filo** se mantiene toda la temporada o la herramienta deja de rendir al tercer día.
+
 ## Una herramienta que nació de una tragedia
 
 La Pulaski lleva el nombre de Ed Pulaski, guardabosques asistente del Servicio Forestal de Estados Unidos. Durante el gran incendio de 1910 en Idaho y Montana, condujo a 45 combatientes a refugiarse en una mina y salvó a la mayoría. Un año después, en 1911, desarrolló una herramienta para cavar y cortar sin cargar dos instrumentos.

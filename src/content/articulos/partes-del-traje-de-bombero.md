@@ -42,6 +42,12 @@ Las partes del traje de bombero estructural son el chaquetón, la pantalonera, l
 
 Para quien compra equipo estructural, la pregunta no es solo qué incluye el conjunto. Es qué función cubre cada pieza, qué configuración publica el fabricante y qué pasa en las zonas donde una pieza toca a otra. De eso trata esta guía.
 
+> **En corto**
+> - El conjunto es chaquetón, pantalonera, tirantes y monja; cada prenda se arma con **tres capas**: exterior, barrera de humedad y barrera térmica.
+> - La pregunta útil no es qué incluye, sino **qué función cubre cada pieza** y qué configuración publica el fabricante.
+> - El **DRD** es el asa de arrastre para rescate del propio bombero, y no todos los chaquetones lo traen.
+> - La protección se pierde en las **zonas donde una pieza toca a otra**: puños, cuello, cintura y botas.
+
 ## ¿De qué capas está hecho el traje estructural?
 
 Un conjunto estructural se construye normalmente con capa exterior, barrera de humedad y barrera térmica. La exterior enfrenta abrasión, calor y exposición según el diseño declarado; la barrera de humedad participa en la protección frente a líquidos y vapor; la térmica aporta aislamiento. El desempeño pertenece al composite completo y a su configuración, no al nombre de una fibra suelta. Estas piezas no son el uniforme de estación: la diferencia se explica en [uniforme de bombero: qué incluye](/blog/uniforme-de-bombero-que-incluye/).
@@ -50,7 +56,7 @@ Por eso, al pedir un [chaquetón estructural](/trajes/estructural/chaqueton/) o 
 
 ## ¿Qué revisar en el chaquetón?
 
-El chaquetón tiene que conservar cobertura cuando la persona alcanza, carga una herramienta o trabaja sobre la cabeza. Revisa cuello, tapa boca, puños, cierre, solapa, bolsas, porta radio y cinta reflejante como componentes funcionales. En fichas de modelos Romak aparecen, según configuración, cuello de cuatro capas, DRD, bolsillos cargo, pozo de agua y refuerzos Ara-Shield; no deben extrapolarse a un modelo que no los declare.
+El chaquetón tiene que conservar cobertura cuando la persona alcanza, carga una herramienta o trabaja sobre la cabeza. Revisa cuello, tapa boca, puños, cierre, solapa, bolsas, porta radio y cinta reflejante como componentes funcionales. En fichas de modelos Romak aparecen, según configuración, cuello de cuatro **capas**, DRD, bolsillos cargo, pozo de agua y refuerzos Ara-Shield; no deben extrapolarse a un modelo que no los declare.
 
 El largo se valida en movimiento. Un chaquetón que parece adecuado de pie puede subir al levantar los brazos y comprometer el solape con la pantalonera. Coloca radio y lámpara reales en sus ubicaciones antes de aceptar una talla: una bolsa inaccesible con guante o bloqueada por el arnés del ERA no aporta a la operación. Para tomar esas medidas sin errores sigue la guía de [cómo tomar medidas para un traje de bombero](/blog/como-tomar-medidas-traje-de-bombero/).
 

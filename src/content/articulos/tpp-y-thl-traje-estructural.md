@@ -32,11 +32,17 @@ imagenAlt: "Muestra de composite de tres capas en un equipo de prueba de protecc
 
 Si de todo el vocabulario técnico del [traje estructural](/trajes/estructural/) tuvieras que quedarte con dos siglas, serían estas. No porque suenen bien en una requisición, sino porque son los dos únicos números que te permiten poner dos ofertas lado a lado y saber cuál protege más.
 
-Y porque hay una trampa: **el traje con el TPP más alto casi nunca es el mejor traje**.
+Y porque hay una trampa: el traje con el **TPP más alto** casi nunca es el mejor traje.
+
+> **En corto**
+> - **TPP** y **THL** son los dos únicos números que permiten poner dos ofertas lado a lado.
+> - Van en direcciones opuestas: subir el aislamiento sube el TPP y baja el THL.
+> - El traje con el TPP más alto casi nunca es el mejor traje: el estrés térmico también lesiona.
+> - Ambos se miden sobre el **composite completo**, con las tres capas en su orden real, no sobre la tela.
 
 ## Qué mide el TPP
 
-**TPP** es *Thermal Protective Performance*: rendimiento de protección térmica.
+La sigla **TPP** corresponde a *Thermal Protective Performance*: rendimiento de protección térmica.
 
 Se mide exponiendo una muestra del **composite completo** (las tres capas juntas, en el orden en que van en el traje) a una fuente combinada de calor por flama y por radiación. Detrás, un sensor simula la piel. El número que sale representa cuánta energía resiste el conjunto antes de que ocurra una quemadura de segundo grado.
 
@@ -46,7 +52,7 @@ La referencia mínima que se maneja para conjunto estructural es **TPP 35**.
 
 ## Qué mide el THL
 
-**THL** es *Total Heat Loss*: pérdida total de calor.
+La sigla **THL** corresponde a *Total Heat Loss*: pérdida total de calor.
 
 Mide lo contrario. Cuánto calor logra **salir** del traje hacia afuera. Un bombero trabajando genera una cantidad enorme de calor metabólico; si el traje no lo deja escapar, se acumula. Y el estrés térmico no necesita fuego para tumbar a alguien: basta con veinte minutos de trabajo pesado dentro de un traje que no respira.
 
@@ -78,11 +84,11 @@ Depende de qué hace tu gente la mayor parte del tiempo:
 
 ## Los tres errores que vemos en las requisiciones
 
-**1. Pedir TPP y no pedir THL.** El proveedor va a cotizar optimizando el número que pediste. Es lo lógico.
+1. **Pedir TPP y no pedir THL.** El proveedor va a cotizar optimizando el número que pediste. Es lo lógico.
 
-**2. Pedir los números de la tela y no del conjunto.** El TPP y el THL se miden sobre el **composite completo**, con las tres capas en su orden real. El dato de una capa suelta no es comparable ni sirve para nada.
+2. **Pedir los números de la tela y no del conjunto.** El TPP y el THL se miden sobre el **composite completo**, con las tres capas en su orden real. El dato de una capa suelta no es comparable ni sirve para nada.
 
-**3. Pedir valores altísimos "por si acaso".** Exigir un TPP muy por encima de la referencia sin justificarlo en el análisis de riesgo encarece la partida y reduce el número de licitantes que pueden cumplir. De paso, te entrega trajes más pesados y menos transpirables. Más no siempre es mejor: es distinto. Para ver de dónde sale cada valor, revisa los [materiales del traje de bombero](/blog/materiales-del-traje-de-bombero/) capa por capa y [cuánto pesa un traje de bombero](/blog/cuanto-pesa-un-traje-de-bombero/) con cada configuración.
+3. **Pedir valores altísimos "por si acaso".** Exigir un TPP muy por encima de la referencia sin justificarlo en el análisis de riesgo encarece la partida y reduce el número de licitantes que pueden cumplir. De paso, te entrega trajes más pesados y menos transpirables. Más no siempre es mejor: es distinto. Para ver de dónde sale cada valor, revisa los [materiales del traje de bombero](/blog/materiales-del-traje-de-bombero/) capa por capa y [cuánto pesa un traje de bombero](/blog/cuanto-pesa-un-traje-de-bombero/) con cada configuración.
 
 ## Cómo pedirlo por escrito
 
@@ -124,3 +130,7 @@ Son necesarios, no suficientes. Pídelos siempre, pero no compres solo con ellos
 **¿TPP y THL se miden en la tela o en el conjunto?** En el composite completo, con las tres capas en el orden real del traje. El dato de una capa suelta no sirve para comparar ofertas.
 
 **¿Qué hago si el proveedor no declara TPP ni THL?** Pide que lo solicite al fabricante con reporte de laboratorio de la configuración exacta ofertada. Si la respuesta evade el dato, tienes información suficiente sobre esa oferta.
+
+## Fuentes
+
+- [NFPA 1970 — Standard on Protective Ensembles for Structural and Proximity Firefighting…](https://www.nfpa.org/codes-and-standards/nfpa-1970-standard-development/1970) — National Fire Protection Association.

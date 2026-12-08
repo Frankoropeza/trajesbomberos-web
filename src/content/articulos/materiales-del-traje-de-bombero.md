@@ -35,19 +35,25 @@ productos:
   - "/trajes/forestal/"
 ---
 
-La respuesta a de qué está hecho un traje de bombero depende de la familia y de la configuración. En un traje estructural, no basta decir Nomex, PBI o Kevlar: la prenda trabaja como composite de tres capas, con cinta reflejante, costuras, cierres y refuerzos que también deben describirse en una ficha.
+La respuesta a de qué está hecho un traje de bombero depende de la familia y de la configuración. En un traje estructural, no basta decir Nomex, PBI o Kevlar: la prenda trabaja como **composite** de tres capas, con cinta reflejante, costuras, cierres y refuerzos que también deben describirse en una ficha.
 
 Si compras equipo, pide el nombre de cada capa y la declaración correspondiente al conjunto. Así puedes comparar propuestas reales, revisar compatibilidad con la operación y conservar una referencia útil cuando toque reponer una pieza.
 
+> **En corto**
+> - No basta decir Nomex, PBI o Kevlar: la prenda trabaja como **composite de tres capas**.
+> - Cada capa tiene un trabajo distinto; mezclarlas en la conversación es lo que vuelve incomparables dos ofertas.
+> - Pide el nombre de cada capa y la **declaración del conjunto**, no de la tela suelta.
+> - El material también **envejece en servicio**: la inspección mira costuras, cinta reflejante y barrera de humedad.
+
 ## El composite: tres capas que trabajan juntas
 
-La capa exterior es la que se ve, pero no es todo el traje. Bajo ella se ubican una barrera de humedad y una barrera térmica. La primera participa en la gestión de líquidos y vapor según la construcción declarada; la segunda contribuye al aislamiento frente al calor. El desempeño de protección térmica corresponde a la combinación completa, no a la capa exterior aislada.
+La **capa exterior** es la que se ve, pero no es todo el traje. Bajo ella se ubican una **barrera de humedad** y una **barrera térmica**. La primera participa en la gestión de líquidos y vapor según la construcción declarada; la segunda contribuye al aislamiento frente al calor. El desempeño de protección térmica corresponde a la combinación completa, no a la capa exterior aislada.
 
 Por eso los valores y la lectura de [TPP y THL del traje estructural](/blog/tpp-y-thl-traje-estructural/) sólo sirven si corresponden al mismo composite que se cotiza. Una oferta que cambia una barrera, una térmica o el exterior ya no describe el mismo conjunto, aunque conserve el nombre comercial.
 
 ## Capa exterior: fibra, tejido y configuración
 
-Las fichas publicadas muestran exteriores distintos. Romak Fire Protector puede configurarse con PBI Gemini XTL o Brigade 7.5 oz; el segundo declara 93 % Nomex, 5 % Kevlar y 2 % de fibra antiestática. Romak Fire Defender publica Advance 7.0 oz, con 60 % Kevlar y 40 % Nomex. Son datos de esos modelos y opciones; no son una fórmula universal para todos los trajes.
+Las fichas publicadas muestran **exteriores distintos**. Romak Fire Protector puede configurarse con PBI Gemini XTL o Brigade 7.5 oz; el segundo declara 93 % Nomex, 5 % Kevlar y 2 % de fibra antiestática. Romak Fire Defender publica Advance 7.0 oz, con 60 % Kevlar y 40 % Nomex. Son datos de esos modelos y opciones; no son una fórmula universal para todos los trajes.
 
 El [Sköld Hero Nomex IIIA](/trajes/estructural/modelos/skold-hero-nomex/) publica cinco alternativas de exterior: Advance, Kombat Flex, PBI MAX 7.0, Pioneer o Defender 750. El nombre Hero Nomex no basta para saber cuál se entrega. Debes escribir la alternativa elegida junto con talla y accesorios. Para entender la mezcla 93/5/2 sin repetir una guía dedicada, revisa [Nomex IIIA: qué es](/blog/nomex-iiia-que-es/).
 
@@ -59,7 +65,7 @@ No atribuyas una capacidad química o de vapor a una barrera si la ficha del mod
 
 ### Barrera térmica: aislamiento dentro del conjunto
 
-La barrera térmica aparece como Defender, Thermal Liner o Dubai TB205 en distintos modelos publicados. Romak Vantage usa Thermal Liner junto con Stedair 3000 y exterior OMNI Vantage 7.8 oz ripstop. Maverick II declara Dubai TB205, con 205 g/m², 70 % aramida y 30 % viscosa FR. Estos nombres permiten cotejar el composite que se cotiza, no clasificar automáticamente un modelo como apto para toda exposición.
+La barrera térmica aparece como Defender, Thermal Liner o Dubai TB205 en distintos modelos publicados. Romak Vantage usa Thermal Liner junto con Stedair 3000 y **exterior** OMNI Vantage 7.8 oz ripstop. Maverick II declara Dubai TB205, con 205 g/m², 70 % aramida y 30 % viscosa FR. Estos nombres permiten cotejar el composite que se cotiza, no clasificar automáticamente un modelo como apto para toda exposición.
 
 Más aislamiento y menor masa no son objetivos que se resuelvan sólo con el nombre de la térmica. La guía de [cuánto pesa un traje de bombero](/blog/cuanto-pesa-un-traje-de-bombero/) explica por qué la carga final incluye todas las capas, complementos y ERA, no sólo un material textil.
 
@@ -75,7 +81,7 @@ Más aislamiento y menor masa no son objetivos que se resuelvan sólo con el nom
 
 ## Cinta reflejante, refuerzos y componentes visibles
 
-Los materiales del traje también incluyen cinta, refuerzos, puños, herrajes y cierres. Romak Profesional publica cinta 3M limón-plata-limón de tres pulgadas y refuerzos Ara-Shield. Romak Protector publica Ara-Shield acolchado en hombros, codos, rodillas y talón. Sköld Hero PBI MAX declara refuerzos Stedshield en mangas, hombros, codos y rodillas. Cada elemento debe revisarse contra el modelo, no trasladarse de una línea a otra.
+Los materiales del traje también incluyen cinta, refuerzos, puños, herrajes y cierres. Romak Profesional publica cinta 3M limón-plata-limón de **tres** pulgadas y refuerzos Ara-Shield. Romak Protector publica Ara-Shield acolchado en hombros, codos, rodillas y talón. Sköld Hero PBI MAX declara refuerzos Stedshield en mangas, hombros, codos y rodillas. Cada elemento debe revisarse contra el modelo, no trasladarse de una línea a otra.
 
 Estos detalles ayudan a pedir una prenda usable: un refuerzo se inspecciona en la zona de flexión; un puño debe solapar con guante; un cierre y una solapa deben permanecer funcionales con guante. La lista de [partes del traje de bombero](/blog/partes-del-traje-de-bombero/) te ayuda a conectar el material con la interfaz que debe proteger.
 
@@ -87,7 +93,7 @@ En la práctica, pide tipo de prenda, construcción, composición declarada, tal
 
 ## Materiales, peso y movilidad
 
-Los gramajes publicados son útiles para comparar capas del mismo modelo o propuestas con el mismo alcance, pero no para sumar una cifra de “peso de traje” sin información completa. Maverick II declara 210 g/m² en Panther, 125 g/m² en Moisture Barrier 125 y 205 g/m² en Dubai TB205; estos datos no incluyen talla, corte, cierres, cinta, refuerzos ni complementos.
+Los gramajes publicados son útiles para comparar **capas** del mismo modelo o propuestas con el mismo alcance, pero no para sumar una cifra de “peso de traje” sin información completa. Maverick II declara 210 g/m² en Panther, 125 g/m² en Moisture Barrier 125 y 205 g/m² en Dubai TB205; estos datos no incluyen talla, corte, cierres, cinta, refuerzos ni complementos.
 
 Antes de elegir por sensación de ligereza, prueba chaquetón, pantalonera, capucha, guantes, [botas](/botas/) y ERA juntos. El material correcto debe permitir que las interfaces de cuello, muñeca, cintura y bota se mantengan cubiertas. Si la ficha no declara el peso de una configuración, se confirma al cotizar.
 
