@@ -15,7 +15,7 @@ const DATA_BASE: { tipos: Tipo[]; modelos: Modelo[] } = {
       "marca": "Romak Fire",
       "fabricante": "Romak Fire",
       "nombre": "Protector",
-      "codigoNota": "Código según configuración; confírmalo al cotizar",
+      "codigo": "BOM1041",
       "capaExterior": "Según configuración: PBI/Kevlar o Nomex/Kevlar",
       "barreras": "Defender; Stedair 3000 o 4000",
       "colores": "Natural gold, negro, amarillo u oro, según configuración",
@@ -79,6 +79,11 @@ const DATA_BASE: { tipos: Tipo[]; modelos: Modelo[] } = {
         "origen": "proveedor",
         "credito": "Romak Fire"
       },
+      "imagenesExtra": [{
+        "src": "/images/catalogo/trajes/romak-protector-estacion.avif",
+        "alt": "Recreación del conjunto Protector en una estación de bomberos",
+        "width": 800, "height": 1000, "origen": "ia"
+      }],
       "title": "Traje de bombero estructural Romak Fire Protector UL",
       "description": "Traje de bombero estructural Romak Fire Protector: exterior PBI/Kevlar o Nomex/Kevlar, DRD, certificado UL MH14790, tallas y cotización con ficha técnica.",
       "relacionados": [
@@ -101,7 +106,7 @@ const DATA_BASE: { tipos: Tipo[]; modelos: Modelo[] } = {
       ],
       "duos": {
         "ficha": [
-          "La tabla reúne capas, colores, tallas, pesos y certificación del Protector tal como los publica Romak Fire. El código se confirma según la configuración.",
+          "La tabla reúne capas, colores, tallas, pesos y certificación del Protector tal como los publica Romak Fire. BOM1041 identifica el modelo base. La cotización especifica exterior, barreras, color y tallas.",
           "La certificación UL MH14790 cubre la configuración fabricada. Si cambias capas o accesorios sin documentarlo, dejas de estar amparado."
         ],
         "caracteristicas": [
@@ -1171,6 +1176,11 @@ const DATA_BASE: { tipos: Tipo[]; modelos: Modelo[] } = {
           "a": "Pruébalo con botas, guantes, casco y radio. Agáchate y sube un escalón para confirmar que el torso, puños y piernas conservan movilidad sin tensar el cierre."
         }
       ],
+      "imagenesExtra": [{
+        "src": "/images/catalogo/trajes/romak-fire-ranger-explorer-forestal.avif",
+        "alt": "Vista de tres cuartos del overol forestal amarillo con bolsillo lateral y bandas en puños y tobillos",
+        "width": 800, "height": 1000, "origen": "ia"
+      }],
       "imagen": {
         "src": "/images/catalogo/trajes/romak-fire-ranger-explorer.avif",
         "alt": "Overol forestal Romak Fire Ranger Explorer",

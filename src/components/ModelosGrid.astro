@@ -34,3 +34,26 @@ if (limit) modelos = modelos.slice(0, limit);
     {modelos.map((m) => <TileCard {...tileDeModelo(m)} />)}
   </TileGrid>
 )}
+
+{modelos.length > 1 && <details class="comparativa">
+  <summary>Comparar especificaciones de los modelos</summary>
+  <div class="desplazable" tabindex="0" role="region" aria-label="Comparativa de modelos">
+    <table>
+      <caption>Datos disponibles por configuración</caption>
+      <thead><tr><th>Modelo</th><th>Material o exterior</th><th>Tallas</th><th>Norma registrada</th></tr></thead>
+      <tbody>{modelos.map((m) => <tr>
+        <th scope="row"><a href={tileDeModelo(m).href}>{m.marca} {m.nombre}</a></th>
+        <td>{m.material ?? m.capaExterior ?? 'Consultar ficha'}</td>
+        <td>{m.tallas ?? 'Consultar ficha'}</td><td>{m.norma ?? 'Sin dato publicado'}</td>
+      </tr>)}</tbody>
+    </table>
+  </div>
+</details>}
+<style>
+  .comparativa {margin-block:1.5rem;border-block:var(--border)}
+  summary {cursor:pointer;font-weight:700;padding:1rem 0}
+  .desplazable {overflow-x:auto}
+  table {border-collapse:collapse;width:100%;min-width:36rem;text-align:left}
+  caption {text-align:left;padding:.75rem 0;font-weight:700}
+  th,td {vertical-align:top;padding:.7rem;border-bottom:var(--border)}
+</style>

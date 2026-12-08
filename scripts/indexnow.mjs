@@ -5,7 +5,7 @@
 // ChatGPT y Copilot, que hoy son las IA que más nos citan (Ahrefs, 05-oct-2026).
 //
 // Qué se envía (regla de IndexNow: sólo URL que cambiaron):
-//   · src/content/blog/<slug>.md          → /blog/<slug>/
+//   · src/content/articulos/<slug>.md          → /blog/<slug>/
 //   · src/pages/<ruta>.astro (estática)   → /<ruta>/
 //   · URL nuevas: las del sitemap publicado que no estaban en el anterior (se pasa
 //     PREV_SITEMAP con las del sitemap previo, si existe).

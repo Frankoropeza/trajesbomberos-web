@@ -1,0 +1,57 @@
+---
+// ============================================================================
+// ArticuloSidebar.astro — barra de enlazado del ARTÍCULO (DIS-22, DIS-24).
+// ----------------------------------------------------------------------------
+// Es el nombre que el canon de la flota usa para esta pieza: es lo que buscan
+// sync-core y el auditor del blog para reconocer la barra homologada.
+//
+// Compone BlogSidebar en su variante de artículo —que ya resuelve el índice de
+// secciones, la categoría y las relacionadas— y le añade arriba la tarjeta de
+// RESUMEN que pedía DIS-22: lectura, autor y preguntas resueltas, con dos
+// salidas INTERNAS. Sin WhatsApp (CNV-05); sin dato, el widget no se pinta
+// (CON-01).
+// ============================================================================
+import BlogSidebar from './BlogSidebar.astro';
+import type { ComponentProps } from 'astro/types';
+
+type Props = ComponentProps<typeof BlogSidebar> & {
+  minutos?: number;
+  autor?: string;
+  preguntas?: number;
+};
+
+const { minutos, autor, preguntas = 0, ...resto } = Astro.props;
+const hayResumen = Boolean(minutos || autor || preguntas);
+---
+
+<div class="asb">
+  {hayResumen && (
+    <section class="asb__resumen" aria-labelledby="asb-resumen">
+      <h2 class="asb__t" id="asb-resumen">Resumen del artículo</h2>
+      <dl class="asb__meta">
+        {minutos ? <div><dt>Lectura</dt><dd>{minutos} min</dd></div> : null}
+        {autor ? <div><dt>Responde</dt><dd>{autor}</dd></div> : null}
+        {preguntas ? <div><dt>Preguntas</dt><dd>{preguntas} resueltas</dd></div> : null}
+      </dl>
+      <div class="asb__acciones">
+        <a class="asb__btn asb__btn--primario" href="/contacto/">Contacto y cotización</a>
+        <a class="asb__btn" href="/trajes/">Catálogo de trajes para bomberos</a>
+      </div>
+    </section>
+  )}
+
+  <BlogSidebar {...resto} />
+</div>
+
+<style>
+  .asb { display: grid; gap: 1.25rem; align-content: start; }
+  .asb__resumen { padding: 1.25rem; border: 1px solid var(--color-border, #e3e3e3); border-radius: 12px; background: var(--color-surface, #fff); }
+  .asb__t { margin: 0 0 .75rem; font-size: 1.05rem; }
+  .asb__meta { margin: 0 0 1rem; display: grid; gap: .5rem; }
+  .asb__meta div { display: flex; justify-content: space-between; gap: .75rem; border-bottom: 1px solid var(--color-border, #e3e3e3); padding-bottom: .5rem; }
+  .asb__meta dt { color: var(--color-muted, #5a5a5a); font-size: .875rem; }
+  .asb__meta dd { margin: 0; font-weight: 600; font-size: .875rem; }
+  .asb__acciones { display: grid; gap: .5rem; }
+  .asb__btn { display: block; padding: .625rem .875rem; border: 1px solid var(--color-primary, #c8102e); border-radius: 8px; color: var(--color-primary, #c8102e); text-align: center; text-decoration: none; font-weight: 600; font-size: .875rem; }
+  .asb__btn--primario { background: var(--color-primary, #c8102e); color: #fff; }
+</style>

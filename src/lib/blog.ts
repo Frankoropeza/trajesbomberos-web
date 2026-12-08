@@ -7,12 +7,21 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { BLOG_CATEGORIES, blogCategoria } from '@config/site';
 
-export type Post = CollectionEntry<'blog'>;
+export type Post = CollectionEntry<'articulos'>;
 
 /** Todos los artículos publicados, del más reciente al más viejo. */
+// COD-08: el trabajo por URL se hace una vez. getPosts() lo llaman el molde del
+// artículo, el ranking de relacionadas y la barra, así que sin memoizar la
+// colección se recorría y ordenaba en cada uno de los renders.
+let _posts: Promise<Post[]> | null = null;
+
 export async function getPosts(): Promise<Post[]> {
-  const posts = await getCollection('blog', ({ data }) => !data.draft);
-  return posts.sort((a, b) => b.data.fecha.valueOf() - a.data.fecha.valueOf());
+  if (!_posts) {
+    _posts = getCollection('articulos', ({ data }) => !data.draft).then((posts) =>
+      posts.sort((a, b) => b.data.fecha.valueOf() - a.data.fecha.valueOf()),
+    );
+  }
+  return _posts;
 }
 
 /** Artículos de una categoría, ya ordenados. */
@@ -203,4 +212,14 @@ export function faqsDePost(body = ''): { q: string; a: string }[] {
     q: tipografia(sinMarkdown(q)),
     a: tipografia(sinMarkdown(a)),
   }));
+}
+
+/**
+ * El cuerpo del artículo SIN su sección «## Preguntas frecuentes».
+ * Las preguntas se publican una sola vez, en el módulo con formulario
+ * (CNV-07); dejarlas también en el cuerpo las duplicaba en la página y en el
+ * FAQPage. La fuente sigue siendo el Markdown: no hay que mover nada a mano.
+ */
+export function sinSeccionFaq(body = ''): string {
+  return body.replace(/^## Preguntas frecuentes[^\n]*\n[\s\S]*?(?=^## |(?![\s\S]))/m, '');
 }

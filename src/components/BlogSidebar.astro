@@ -5,8 +5,7 @@ import { responsive, SIZES } from '@lib/img';
 //    cotización, norma, equipo y familias. Fluye con la página.
 //  · articulo → cotización, más guías, equipo, norma e índice al final.
 //    Solo el índice sticky en escritorio; se oculta en pantallas bajas.
-import { CONTACT, MARCA, PRODUCT_CATEGORIES, WA_MESSAGES } from '@config/site';
-import { waUrl } from '@lib/wa';
+import { CONTACT, MARCA, PRODUCT_CATEGORIES } from '@config/site';
 import { categoriasConConteo, categoriaNombre, getPosts, postUrl, type Post } from '@lib/blog';
 import {
   anclaCorta,
@@ -29,7 +28,6 @@ interface Props {
   post?: Post;
   relatedPosts?: Post[];
   visiblePostIds?: string[];
-  waMessage?: string;
   tocTitle?: string;
 }
 const {
@@ -40,7 +38,6 @@ const {
   post,
   relatedPosts = [],
   visiblePostIds = [],
-  waMessage = WA_MESSAGES.cotizar,
   tocTitle = 'En este artículo',
 } = Astro.props;
 const esArticulo = variant === 'articulo' || variant === 'legal';
@@ -174,8 +171,14 @@ const toc = esArticulo ? headings.filter((heading) => heading.depth === 2) : [];
         <li>Entrega en los 32 estados</li>
       </ul>
     )}
-    <a class="sb-wa" href={waUrl(waMessage)} target="_blank" rel="noopener nofollow">
-      Cotizar trajes por WhatsApp
+    {/* CNV-05: en el ARTÍCULO y en los índices la barra no abre WhatsApp —son
+        módulos de contenido—; la salida es interna, a /contacto, donde está el
+        formulario. El WhatsApp obligatorio vive en el chrome (CNV-06). */}
+    {/* CNV-05: ninguna variante de la barra abre WhatsApp —artículo, índice y
+        categoría son módulos de contenido—. La salida es interna, a /contacto,
+        donde está el formulario; el WhatsApp obligatorio vive en el chrome. */}
+    <a class="sb-wa" href="/contacto/">
+      <span>Contacto y cotización</span>
     </a>
     <a class="sb-tel" href={`tel:${CONTACT.telefonoHref}`}>
       {CONTACT.telefono}
@@ -522,10 +525,8 @@ const toc = esArticulo ? headings.filter((heading) => heading.depth === 2) : [];
       flex-direction: column;
       align-self: stretch;
     }
-    .sidebar--article .sb-toc {
-      position: sticky;
-      top: calc(var(--sticky-offset) + 1.5rem);
-    }
+    /* DIS-22: en el ARTÍCULO nada de la barra se fija. Fijada, se terminaba a
+       la sexta parte del texto y dejaba un hueco hasta el final. */
   }
   @media (max-width: 1023px) {
     .sidebar {

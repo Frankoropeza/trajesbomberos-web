@@ -9,7 +9,7 @@ import { waUrl } from '@lib/wa';
 import { responsive } from '@lib/img';
 
 const path = Astro.url.pathname;
-const posts = await getCollection('blog');
+const posts = await getCollection('articulos');
 const titulosPost = new Map(posts.map((post) => [`/blog/${post.id.replace(/\.(md|mdx)$/, '')}/`, post.data.title]));
 const linkConTitulo = (link: MenuLink) => {
   const titulo = link.href ? titulosPost.get(link.href) : undefined;

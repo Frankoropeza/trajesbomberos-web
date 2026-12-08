@@ -35,8 +35,8 @@ const productos = defineCollection({
 // (lead + descRight) para que el artículo entre con el MISMO
 // hero canónico que la home, /trajes/ y las fichas L3.
 // ============================================================
-const blog = defineCollection({
-  loader: glob({ pattern: '**/[^_]*.{md,mdx}', base: './src/content/blog' }),
+const articulos = defineCollection({
+  loader: glob({ pattern: '**/[^_]*.{md,mdx}', base: './src/content/articulos' }),
   schema: z.object({
     // --- editorial ---
     title: z.string(),                       // H1 único de la página
@@ -207,4 +207,4 @@ const categorias = defineCollection({
   }).strict(),
 });
 
-export const collections = { productos, blog, legal, categorias };
+export const collections = { productos, articulos, legal, categorias };
