@@ -7,11 +7,11 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { BLOG_CATEGORIES, blogCategoria } from '@config/site';
 
-export type Post = CollectionEntry<'blog'>;
+export type Post = CollectionEntry<'articulos'>;
 
 /** Todos los artículos publicados, del más reciente al más viejo. */
 export async function getPosts(): Promise<Post[]> {
-  const posts = await getCollection('blog', ({ data }) => !data.draft);
+  const posts = await getCollection('articulos', ({ data }) => !data.draft);
   return posts.sort((a, b) => b.data.fecha.valueOf() - a.data.fecha.valueOf());
 }
 

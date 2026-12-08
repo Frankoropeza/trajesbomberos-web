@@ -5,7 +5,7 @@ import { BLOG_CATEGORIES, PRODUCT_CATEGORIES } from '@config/site';
 import { MODELOS, SECCIONES, TIPOS } from '@lib/catalogo/data';
 import { PIEZAS } from '@lib/piezas';
 
-const posts = Object.keys(import.meta.glob('/src/content/blog/*.md')).map((file) => {
+const posts = Object.keys(import.meta.glob('/src/content/articulos/*.md')).map((file) => {
   const slug = file.split('/').pop()?.replace(/\.md$/, '') ?? '';
   return `/blog/${slug}/`;
 });
