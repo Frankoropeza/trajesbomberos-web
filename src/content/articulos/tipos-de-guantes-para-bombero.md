@@ -100,7 +100,7 @@ En extricación, una palma muy voluminosa puede impedir distinguir un control pe
 
 ## Guantes químicos para hazmat y la comparativa completa
 
-Hay una quinta familia que no se parece a las otras cuatro: el **guante químico** para materiales peligrosos. No se elige por calor ni por corte, sino por la sustancia: permeación, degradación y penetración frente a un agente concreto, con su concentración, temperatura y tiempo de contacto. Un guante estructural de cuero con barrera no es un guante químico, y un guante químico no protege de la flama. Si tu corporación atiende fugas o derrames, la selección empieza en la [ficha de guantes químicos](/trajes/hazmat/guantes-quimicos/) y en la tabla de compatibilidad del fabricante.
+Hay una quinta familia que no se parece a las otras cuatro: el **guante químico** para materiales peligrosos. No se elige por calor ni por corte, sino por la sustancia: permeación, degradación y penetración frente a un agente concreto, con su concentración, temperatura y tiempo de contacto. Un guante estructural de cuero con barrera no es un guante químico, y un guante químico no protege de la flama. Si tu corporación atiende fugas o derrames, la selección empieza en la ficha de [guantes químicos](/trajes/hazmat/guantes-quimicos/) y en la tabla de compatibilidad del fabricante.
 
 | Guante | Para qué operación | Qué lo define | Referencia normativa | Qué no hace |
 | --- | --- | --- | --- | --- |

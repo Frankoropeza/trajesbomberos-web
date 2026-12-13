@@ -21,11 +21,11 @@ const { pagina, totalPaginas, total, base } = Astro.props;
           href={paginaUrl(base, pagina - 1)}
           aria-label="Artículos sobre trajes para bomberos, página anterior"
         >
-          ← Anterior
+          ← Página {pagina - 1}
         </a>
       ) : (
         <span class="is-disabled" aria-disabled="true">
-          ← Anterior
+          ← Página anterior
         </span>
       )}
       <ol>
@@ -46,11 +46,11 @@ const { pagina, totalPaginas, total, base } = Astro.props;
           href={paginaUrl(base, pagina + 1)}
           aria-label="Artículos sobre trajes para bomberos, página siguiente"
         >
-          Siguiente →
+          Página {pagina + 1} →
         </a>
       ) : (
         <span class="is-disabled" aria-disabled="true">
-          Siguiente →
+          Página siguiente →
         </span>
       )}
     </div>

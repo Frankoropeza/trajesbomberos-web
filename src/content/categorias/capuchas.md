@@ -131,7 +131,7 @@ modulos:
       - { src: "/images/escenas/spot-capuchas.avif", alt: "Monja, máscara de equipo de respiración autónoma y casco sobre una banca de la estación" }
       - { src: "/images/catalogo/capuchas/romak-cap1005.avif", alt: "Capucha Romak Fire CAP1005 de Nomex con círculo facial descubierto" }
       - { src: "/images/catalogo/capuchas/hero-capuchas.avif", alt: "Capuchas y monjas de protección para bombero" }
-    cta: { label: "Ficha de la Romak Fire CAP1005", href: "/capuchas/romak-cap1005/" }
+    cta: { label: "Romak Fire CAP1005", href: "/capuchas/romak-cap1005/" }
     wa: { label: "Cotizar monjas de una capa", mensaje: "Hola, quiero cotizar monjas de una capa para bombero." }
     leyendas: ["Monja, máscara y casco", "Romak Fire CAP1005", "Monjas por construcción"]
     puntos:
@@ -147,7 +147,7 @@ modulos:
       - { src: "/images/escenas/bomberos-ataque-incendio-manguera.avif", alt: "Bomberos con monja, casco estructural y equipo de respiración autónoma atacando un incendio" }
       - { src: "/images/catalogo/capuchas/skold-fpen.avif", alt: "Escafandra Sköld FPEN de Nomex con doble capa en cabeza" }
       - { src: "/images/catalogo/capuchas/majestic-pac-ii.avif", alt: "Monja Majestic PAC II de Nomex blanco con doble capa" }
-    cta: { label: "Ficha de la Majestic PAC II", href: "/capuchas/majestic-pac-ii/" }
+    cta: { label: "Majestic PAC II", href: "/capuchas/majestic-pac-ii/" }
     wa: { label: "Cotizar monjas de doble capa", mensaje: "Hola, quiero cotizar monjas de doble capa para bombero." }
     leyendas: ["Monja en el ataque", "Sköld FPEN", "Majestic PAC II"]
     puntos:

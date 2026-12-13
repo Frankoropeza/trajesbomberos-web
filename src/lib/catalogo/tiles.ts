@@ -65,7 +65,7 @@ export function tileDeModelo(m: Modelo): TileProps {
     estado: estadoModelo(m),
     nota: ilustrativa ? 'Imagen ilustrativa' : undefined,
     subs: [
-      { label: 'Ficha técnica del modelo', href: `${url}#ficha` },
+      { label: `Medidas y normas de ${nombre}`, href: `${url}#ficha` },
       { label: 'Preguntas frecuentes', href: `${url}#faq` },
       m.familia && familia ? { label: familia.nombreWa, href: `/trajes/${familia.slug}/` } : { label: seccion?.nombre ?? 'Catálogo', href: `/${m.seccion}/` },
       marcaHub ? { label: `Modelos ${m.marca}`, href: `/marcas/${marcaHub.slug}/` } : { label: 'Marcas que cotizamos', href: '/marcas/' },
@@ -161,7 +161,7 @@ export function tilesPiezas(f: FamiliaDetalle, excluirNombre?: string): TileProp
       desc: pr.desc,
       href: ficha ? `/trajes/${f.slug}/${ficha.slug}/` : wa,
       external: !ficha,
-      cta: ficha ? `Ficha de ${minuscula(pr.nombre)}` : `Cotizar ${minuscula(pr.nombre)}`,
+      cta: ficha ? `Medidas de ${minuscula(pr.nombre)}` : `Cotizar ${minuscula(pr.nombre)}`,
       img: pr.img,
       alt: pr.alt,
       fit: 'contain',
