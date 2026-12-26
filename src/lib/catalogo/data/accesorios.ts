@@ -12,7 +12,7 @@ export const data: { seccion?: Seccion; tipos: Tipo[]; modelos: Modelo[] } = {
       "src": "/images/catalogo/accesorios/hero-accesorios.avif",
       "alt": "Accesorios para bombero de iluminación, protección ocular y transporte"
     },
-    "leyendaImagenIlustrativa": "Imagen ilustrativa. Marca, modelo y configuración exactos se confirman por escrito en la cotización."
+    "leyendaImagenIlustrativa": "Marca, modelo y configuración exactos se confirman por escrito en la cotización."
   },
   "tipos": [
     {

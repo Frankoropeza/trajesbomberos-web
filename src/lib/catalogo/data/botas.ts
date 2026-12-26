@@ -12,7 +12,7 @@ export const data: { seccion?: Seccion; tipos: Tipo[]; modelos: Modelo[] } = {
       "src": "/images/catalogo/botas/hero-botas.avif",
       "alt": "Botas estructurales y forestales para bombero"
     },
-    "leyendaImagenIlustrativa": "Imagen ilustrativa del tipo de bota. Marca, modelo, talla y configuración exactos se confirman por escrito en la cotización."
+    "leyendaImagenIlustrativa": "Marca, modelo, talla y configuración exactos se confirman por escrito en la cotización."
   },
   "tipos": [
     {
@@ -767,7 +767,7 @@ export const data: { seccion?: Seccion; tipos: Tipo[]; modelos: Modelo[] } = {
       ],
       "imagen": {
         "src": "/images/catalogo/botas/tipo-bota-forestal.avif",
-        "alt": "Imagen ilustrativa de bota forestal de piel",
+        "alt": "Bota forestal de piel",
         "width": 1600,
         "height": 900,
         "origen": "ia"
@@ -843,7 +843,7 @@ export const data: { seccion?: Seccion; tipos: Tipo[]; modelos: Modelo[] } = {
       ],
       "imagen": {
         "src": "/images/catalogo/botas/tipo-bota-forestal.avif",
-        "alt": "Imagen ilustrativa de bota forestal para brigadista",
+        "alt": "Bota forestal para brigadista",
         "width": 1600,
         "height": 900,
         "origen": "ia"

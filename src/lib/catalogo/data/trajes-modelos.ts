@@ -838,7 +838,7 @@ const DATA_BASE: { tipos: Tipo[]; modelos: Modelo[] } = {
       ],
       "imagen": {
         "src": "/images/catalogo/trajes/romak-profesional.avif",
-        "alt": "Imagen ilustrativa de traje brigadista Romak Fire",
+        "alt": "Traje brigadista Romak Fire",
         "width": 1600,
         "height": 900,
         "origen": "ia"
@@ -1289,7 +1289,7 @@ const DATA_BASE: { tipos: Tipo[]; modelos: Modelo[] } = {
       ],
       "imagen": {
         "src": "/images/catalogo/trajes/romak-fire-ranger-explorer.avif",
-        "alt": "Imagen ilustrativa de traje forestal Romak Fire",
+        "alt": "Traje forestal Romak Fire",
         "width": 1600,
         "height": 900,
         "origen": "ia"

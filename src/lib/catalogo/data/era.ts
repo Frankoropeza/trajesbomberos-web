@@ -12,7 +12,7 @@ export const data: { seccion?: Seccion; tipos: Tipo[]; modelos: Modelo[] } = {
       "src": "/images/catalogo/era/hero-era.avif",
       "alt": "Equipo de respiración autónoma para bombero"
     },
-    "leyendaImagenIlustrativa": "Imagen ilustrativa del tipo de ERA. Marca, modelo, autonomía y configuración exactos se confirman por escrito en la cotización."
+    "leyendaImagenIlustrativa": "Marca, modelo, autonomía y configuración exactos se confirman por escrito en la cotización."
   },
   "tipos": [
     {

@@ -12,7 +12,7 @@ export const data: { seccion?: Seccion; tipos: Tipo[]; modelos: Modelo[] } = {
       "src": "/images/catalogo/herramientas/hero-herramientas.avif",
       "alt": "Herramientas para entrada forzada y combate forestal"
     },
-    "leyendaImagenIlustrativa": "Imagen ilustrativa. La configuración exacta se confirma por escrito en la cotización."
+    "leyendaImagenIlustrativa": "La configuración exacta se confirma por escrito en la cotización."
   },
   "tipos": [
     {
@@ -1021,7 +1021,7 @@ export const data: { seccion?: Seccion; tipos: Tipo[]; modelos: Modelo[] } = {
       ],
       "imagen": {
         "src": "/images/catalogo/herramientas/tipo-barra-halligan.avif",
-        "alt": "Imagen ilustrativa de barra Halligan para entrada forzada",
+        "alt": "Barra Halligan para entrada forzada",
         "width": 1600,
         "height": 900,
         "origen": "ia"

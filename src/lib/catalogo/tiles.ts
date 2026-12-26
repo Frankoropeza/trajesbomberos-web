@@ -63,7 +63,6 @@ export function tileDeModelo(m: Modelo): TileProps {
     alt: img?.alt ?? nombre,
     fit: ilustrativa ? 'cover' : 'contain',
     estado: estadoModelo(m),
-    nota: ilustrativa ? 'Imagen ilustrativa' : undefined,
     subs: [
       { label: `Medidas y normas de ${nombre}`, href: `${url}#ficha` },
       { label: 'Preguntas frecuentes', href: `${url}#faq` },

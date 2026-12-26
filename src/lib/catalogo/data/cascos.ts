@@ -12,7 +12,7 @@ export const data: { seccion?: Seccion; tipos: Tipo[]; modelos: Modelo[] } = {
       "src": "/images/catalogo/cascos/hero-cascos.avif",
       "alt": "Cascos para bombero de distintos usos operativos"
     },
-    "leyendaImagenIlustrativa": "Imagen ilustrativa del tipo de casco. Marca, modelo y configuración exactos se confirman por escrito en la cotización."
+    "leyendaImagenIlustrativa": "Marca, modelo y configuración exactos se confirman por escrito en la cotización."
   },
   "tipos": [
     {
@@ -811,7 +811,7 @@ export const data: { seccion?: Seccion; tipos: Tipo[]; modelos: Modelo[] } = {
       ],
       "imagen": {
         "src": "/images/catalogo/cascos/tipo-casco-estructural-tradicional.avif",
-        "alt": "Imagen ilustrativa de casco estructural tradicional",
+        "alt": "Casco estructural tradicional",
         "width": 1600,
         "height": 900,
         "origen": "ia"

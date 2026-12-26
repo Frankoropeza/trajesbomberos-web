@@ -12,7 +12,7 @@ export const data: { seccion?: Seccion; tipos: Tipo[] } = {
       "src": "/images/catalogo/rescate/hero-rescate.avif",
       "alt": "Equipo de rescate para bomberos"
     },
-    "leyendaImagenIlustrativa": "Imagen ilustrativa. Marca, modelo y configuración exactos se confirman por escrito en la cotización."
+    "leyendaImagenIlustrativa": "Marca, modelo y configuración exactos se confirman por escrito en la cotización."
   },
   "tipos": [
     {

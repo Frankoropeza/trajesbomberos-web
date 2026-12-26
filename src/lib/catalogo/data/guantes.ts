@@ -12,7 +12,7 @@ export const data: { seccion?: Seccion; tipos: Tipo[]; modelos: Modelo[] } = {
       "src": "/images/catalogo/guantes/hero-guantes.avif",
       "alt": "Guantes para bombero de uso estructural, forestal y de rescate"
     },
-    "leyendaImagenIlustrativa": "Imagen ilustrativa del tipo de guante. Marca, modelo y configuración exactos se confirman por escrito en la cotización."
+    "leyendaImagenIlustrativa": "Marca, modelo y configuración exactos se confirman por escrito en la cotización."
   },
   "tipos": [
     {

@@ -29,7 +29,7 @@ export const data: { modelos: Modelo[] } = {
     ],
     imagen: {
       src: '/images/productos/traje-extricacion-rescate-vehicular.avif',
-      alt: 'Imagen ilustrativa de la familia de ropa de rescate',
+      alt: 'Familia de ropa de rescate',
       width: 1000, height: 1250, origen: 'ia',
     },
     fuenteFabricante: 'https://www.skoldsafety.com/overol-de-rescate',
