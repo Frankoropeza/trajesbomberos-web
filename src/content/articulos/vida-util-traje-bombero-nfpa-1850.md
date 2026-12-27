@@ -121,7 +121,7 @@ Para el calendario de la estación sirve tener las cifras juntas. La NFPA 1851 e
 | Lavado en lavadora de carga superior | No permitido; se usa extractora de carga frontal | NFPA 1851 (2020) |
 | Almacenamiento | Lejos de luz ultravioleta: sol directo o indirecto y lámparas fluorescentes | NFPA 1851 (2020), capítulo 9 |
 
-La lectura práctica: si hoy tu estación lava una vez al año, ya está por debajo de la referencia. Y si el traje de [aproximación](/trajes/aproximacion/) tiene más de cinco años, revisa la capa aluminizada antes que cualquier otra pieza.
+Para el almacenamiento, compara puerta, ventilación y ubicación en [gabinetes para traje de bombero](/gabinetes-para-traje-de-bombero/). La lectura práctica: si hoy tu estación lava una vez al año, ya está por debajo de la referencia. Y si el traje de [aproximación](/trajes/aproximacion/) tiene más de cinco años, revisa la capa aluminizada antes que cualquier otra pieza.
 
 ## Cómo lo resuelve LORICA
 

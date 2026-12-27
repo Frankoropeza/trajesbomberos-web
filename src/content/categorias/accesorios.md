@@ -213,6 +213,7 @@ Primero, para qué lo necesitas:
 - **Buscar en el humo:** [cámara térmica](/accesorios/camara-termica/).
 - **Alarma personal:** [dispositivo PASS](/accesorios/dispositivo-pass/).
 - **Llevar el equipo completo:** [maleta porta-equipo](/accesorios/maleta-porta-equipo/).
+- **Guardar el equipo en la estación:** [gabinetes para traje de bombero](/gabinetes-para-traje-de-bombero/).
 
 ### 2. Prueba la interfaz física
 

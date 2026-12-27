@@ -87,7 +87,7 @@ Evita la secadora caliente y cualquier fuente de calor que no esté contemplada 
 
 Una vez terminado el proceso autorizado, seca el conjunto sin asumir que una superficie seca significa que todas las capas lo están. Abre cierres, revisa puños, bolsillos, rodillas, forros y zonas de traslape. Guardar una pieza húmeda favorece mal olor y deterioro; usarla sin **secado** completo puede afectar comodidad, peso y control durante una emergencia.
 
-No cuelgues ni comprimas el equipo en un lugar que lo exponga a contaminantes, calor directo o humedad persistente. La ubicación debe permitir que cada pieza conserve su forma y su **identificación**. Si el procedimiento o ficha no declara un método concreto de secado, se consulta al fabricante y no se inventa una temperatura o duración. Esa precisión es parte de proteger una barrera que debe funcionar cuando se use.
+No cuelgues ni comprimas el equipo en un lugar que lo exponga a contaminantes, calor directo o humedad persistente. La ubicación debe permitir que cada pieza conserve su forma y su **identificación**; esos criterios están en [gabinetes para traje de bombero](/gabinetes-para-traje-de-bombero/). Si el procedimiento o ficha no declara un método concreto de secado, se consulta al fabricante y no se inventa una temperatura o duración. Esa precisión es parte de proteger una barrera que debe funcionar cuando se use.
 
 ## Inspección después de limpiar
 

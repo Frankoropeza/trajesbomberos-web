@@ -1,0 +1,194 @@
+---
+// /gabinetes-para-traje-de-bombero/: única página del sitio sobre gabinetes. Solo porta-traje;
+// los gabinetes para manguera o extintor no forman parte de este catálogo.
+// Sin medidas, precios ni modelos publicados: el proveedor los confirma por escrito al cotizar.
+import PageLayout from '@layouts/PageLayout.astro';
+import SectionHeading from '@components/SectionHeading.astro';
+import RiskGuide from '@components/RiskGuide.astro';
+import FAQWithContact from '@components/FAQWithContact.astro';
+import QuoteCTA from '@components/home/QuoteCTA.astro';
+import { responsive, SIZES } from '@lib/img';
+import { waUrl } from '@lib/wa';
+
+const path = '/gabinetes-para-traje-de-bombero/';
+const title = 'Gabinetes para traje de bombero: medidas y resguardo';
+const description = 'Gabinetes para traje de bombero: qué piezas deben caber, cómo medir el espacio, qué puerta y ventilación pedir y cómo resguardar el equipo limpio y seco.';
+const keywords = ['gabinete para traje de bombero', 'gabinete para equipo de bombero', 'gabinetes para trajes de bomberos'] as const;
+const mensaje = 'Hola, quiero cotizar gabinetes para traje de bombero. Número de elementos: ___. Piezas por persona: ___. Espacio disponible: ___. Estado de entrega: ___.';
+
+const tipos = [
+  {
+    titulo: 'Gabinete individual cerrado',
+    src: '/images/catalogo/accesorios/gabinete-para-traje-de-bombero-abierto.avif',
+    alt: 'Gabinete metálico abierto con traje de bombero colgado, casco en la repisa y botas abajo',
+    texto: 'Un módulo por persona, con repisa para el casco, barra para colgar y espacio bajo para las botas. Conviene cuando cada elemento responde por su equipo.',
+    dato: 'Revisa ventilación, cierre y espacio para la placa con el nombre.',
+  },
+  {
+    titulo: 'Gabinete con visor',
+    src: '/images/catalogo/accesorios/gabinete-para-traje-de-bombero-con-visor.avif',
+    alt: 'Gabinete con puerta transparente y un traje de bombero colgado en el interior',
+    texto: 'La puerta transparente permite comprobar de un vistazo si el equipo está completo. Es útil en empresas donde la brigada comparte el punto de resguardo.',
+    dato: 'Colócalo lejos de ventanas y pregunta por la protección del visor contra la luz ultravioleta.',
+  },
+  {
+    titulo: 'Hilera abierta en estación',
+    src: '/images/escenas/estacion-bomberos-trajes-percha.avif',
+    alt: 'Trajes, cascos y botas de bombero colgados en hilera dentro de una estación',
+    texto: 'Módulos sin puerta, uno junto al otro. El equipo queda a la mano y con aire alrededor, pero también más expuesto a la luz, al polvo y a los gases de los vehículos.',
+    dato: 'Pide que el lugar esté separado de los escapes y de los dormitorios.',
+  },
+];
+
+const piezas = [
+  [{ texto: 'Chaquetón y pantalonera', href: '/trajes/estructural/' }, 'Colgados, sin doblar ni comprimir', 'Largo total en el gancho y ancho de hombros'],
+  [{ texto: 'Casco', href: '/cascos/' }, 'Repisa superior', 'Largo del ala y alto con visor o goggles'],
+  [{ texto: 'Botas', href: '/botas/' }, 'Parte baja', 'Alto de la bota y base que se pueda limpiar'],
+  [{ texto: 'Guantes', href: '/guantes/' }, 'Gancho o repisa', 'Que queden abiertos y no dentro de la bota húmeda'],
+  [{ texto: 'Monja o capucha', href: '/capuchas/' }, 'Gancho o bolsa limpia', 'Que no toque piezas contaminadas'],
+  [{ texto: 'ERA', href: '/equipo-de-respiracion-autonoma/' }, 'Soporte propio, si se guarda ahí', 'Peso con cilindro, sujeción y acceso para revisarlo'],
+];
+
+const datos = [
+  ['Personas', 'Cuántos elementos usarán el gabinete por turno', 'Número de módulos'],
+  ['Conjunto', 'Piezas y talla mayor de cada persona', 'Medida interior'],
+  ['Lugar', 'Ancho de muro, altura y paso libre al frente', 'Acomodo y apertura de puertas'],
+  ['Ambiente', 'Humedad, sol, polvo, ambiente salino o escapes', 'Material, ventilación y ubicación'],
+  ['Control', 'Quién abre, quién revisa y cómo se identifica', 'Cierre y placa de cada módulo'],
+  ['Entrega', 'Estado, piso, maniobra y armado', 'Alcance de la propuesta'],
+];
+
+const faqs = [
+  { q: '¿Qué medida debe tener un gabinete para traje de bombero?', a: 'La que permita colgar el conjunto de la talla mayor sin doblarlo, con el casco arriba y las botas abajo. No hay una medida única: mide el equipo ya colgado, deja espacio para meter la mano con guante y confirma la medida interior por escrito.' },
+  { q: '¿El traje puede guardarse húmedo en el gabinete?', a: 'No conviene. Primero va la descontaminación o la limpieza que corresponda y después el secado completo de todas las capas. Un gabinete ventilado ayuda a conservar seco un traje seco; no sustituye el área de secado.' },
+  { q: '¿Por qué el gabinete debe estar lejos del sol?', a: 'La luz ultravioleta degrada las fibras del traje. NFPA 1851, edición 2020, pide en su capítulo 9 evitar la luz solar directa o indirecta y la fluorescente durante el almacenamiento. Si eliges puerta con visor, la ubicación importa todavía más.' },
+  { q: '¿Se puede guardar el ERA en el mismo gabinete?', a: 'Sí, cuando el gabinete tiene un soporte para su peso y el equipo se puede revisar sin desmontar el resto. Indica el modelo del ERA y el tamaño del cilindro desde la solicitud. Si no cabe con holgura, es mejor un soporte independiente.' },
+  { q: '¿Gabinete o maleta para el equipo de bombero?', a: 'El gabinete resguarda el equipo en un lugar fijo; la maleta sirve para trasladarlo. Una brigada con punto de reunión suele necesitar gabinete. Un elemento que lleva su equipo entre sedes necesita maleta. Algunas corporaciones usan los dos.' },
+  { q: '¿Qué debe decir la cotización del gabinete?', a: 'Medidas interiores y exteriores, material y calibre, acabado, tipo de puerta, ventilación, repisas y barra incluidas, forma de anclaje, armado y entrega. Pide también una imagen o un plano del modelo exacto antes de autorizar la compra.' },
+];
+---
+<PageLayout
+  pageType="generic"
+  {path}
+  {title}
+  {description}
+  {keywords}
+  crumbLabel="Gabinetes para traje de bombero"
+  parent={[{ name: 'Rescate y herramientas', href: '/rescate-y-herramientas/' }, { name: 'Accesorios', href: '/accesorios/' }]}
+  eyebrow="Resguardo del equipo"
+  h1="Gabinetes para traje de bombero"
+  h1Accent="limpio, seco y a la mano"
+  lead="El gabinete se mide con el equipo completo de cada persona, no solo con el traje. Dinos cuántos son y qué espacio tienes."
+  descRight={[
+    'Un gabinete para traje de bombero mantiene juntos chaquetón, pantalonera, casco, botas, guantes y monja. Cada pieza tiene un lugar fijo, y quien hace la revisión nota de inmediato qué falta o qué necesita servicio.',
+    'También protege la inversión. El traje se guarda después de limpiarlo y secarlo, lejos del sol y de los gases de los vehículos. La propuesta confirma por escrito medidas, material, puerta y accesorios antes de comprar.',
+  ]}
+  meta={['Solo equipo de bombero', 'Por persona o por hilera', 'Medidas confirmadas por escrito']}
+  menuItems={[
+    { label: 'Tipos', href: '#tipos' },
+    { label: 'Qué debe caber', href: '#piezas' },
+    { label: 'Cómo medir', href: '#medidas' },
+    { label: 'Resguardo', href: '#resguardo' },
+    { label: 'Preguntas', href: '#faq' },
+  ]}
+  menuCta={{ label: 'Cotizar gabinetes', mensaje }}
+  {faqs}
+  ogImage="/images/og/gabinetes-para-traje-de-bombero.jpg"
+  footerCta={{ title: 'Equipo completo para tu estación o brigada', secondary: { label: 'Kits de equipo de bombero', href: '/kits/' } }}
+>
+  <div slot="hero-actions" class="gab-ctas">
+    <a class="btn btn--wa" href={waUrl(mensaje)} target="_blank" rel="noopener nofollow">Cotizar gabinetes por WhatsApp</a>
+    <a class="btn btn--light" href="#medidas">Datos para cotizar</a>
+  </div>
+
+  <section class="section" id="tipos">
+    <div class="container">
+      <SectionHeading eyebrow="Tipos de gabinete" title="Gabinete para equipo de bombero: tres formas de guardarlo" duo={[
+        'La elección depende de quién usa el equipo y de dónde se guarda. Una estación con turnos completos trabaja distinto que una empresa con seis brigadistas y un solo punto de reunión.',
+        'Las imágenes muestran cómo se acomodan las piezas. El modelo, el color y las medidas se definen en la propuesta.',
+      ]} />
+      <div class="gab-tipos">
+        {tipos.map((t) => (
+          <article class="gab-card">
+            <img src={t.src} {...responsive(t.src, SIZES.third)} alt={t.alt} width="1200" height="800" loading="lazy" decoding="async" />
+            <div class="gab-card__body">
+              <h3>{t.titulo}</h3>
+              <p>{t.texto}</p>
+              <p><strong>{t.dato}</strong></p>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="piezas">
+    <div class="container">
+      <SectionHeading eyebrow="Contenido" title="Qué debe caber en el gabinete de cada bombero" duo={[
+        'Haz la lista con las piezas que de verdad se guardan juntas. Si una de ellas se queda fuera, termina en el piso, en la unidad o en el casillero personal.',
+        'Mide el equipo real, con accesorios montados. Un casco con goggles o una bota alta de hule cambian la altura útil del módulo.',
+      ]} />
+      <RiskGuide columns={['Pieza', 'Dónde se acomoda', 'Qué medir']} rows={piezas} caption="Piezas del equipo de bombero y su lugar en el gabinete" ariaLabel="Piezas del equipo de bombero y su lugar en el gabinete" sinCta />
+    </div>
+  </section>
+
+  <section class="section" id="medidas">
+    <div class="container">
+      <SectionHeading eyebrow="Levantamiento" title="Cómo medir para cotizar gabinetes para trajes de bomberos" duo={[
+        'Con estos seis datos la propuesta llega con el número correcto de módulos y sin sorpresas al abrir las puertas. Agrega una foto del lugar.',
+        'Solicita una cotización de acuerdo con las medidas, el material, el montaje y los accesorios que necesitas.',
+      ]} />
+      <RiskGuide columns={['Dato', 'Qué anotar', 'Qué define']} rows={datos} caption="Datos para cotizar gabinetes para traje de bombero" ariaLabel="Datos para cotizar gabinetes para traje de bombero" ctaLabel="Cotizar gabinetes por WhatsApp" waMensaje={mensaje} />
+    </div>
+  </section>
+
+  <section class="section section--alt" id="resguardo">
+    <div class="container">
+      <SectionHeading eyebrow="Uso diario" title="Resguardo del traje: antes y después de cerrar la puerta" duo={[
+        'El gabinete es la última etapa del cuidado, no la primera. Un traje contaminado contamina el módulo y las piezas que comparten el espacio.',
+        'NFPA 1851, edición 2020, es una referencia técnica para seleccionar, cuidar y mantener el conjunto. Tu corporación decide cómo la aplica junto con las indicaciones del fabricante.',
+      ]} />
+      <div class="gab-pasos">
+        <div><h3>1. Limpia y descontamina</h3><p>Aplica el procedimiento de tu corporación. La guía de <a href="/blog/lavado-y-descontaminacion-traje-de-bombero/">lavado y descontaminación del traje de bombero</a> explica el orden.</p></div>
+        <div><h3>2. Seca todas las capas</h3><p>Abre cierres y revisa puños, forros y rodillas. La superficie puede sentirse seca mientras el interior sigue húmedo.</p></div>
+        <div><h3>3. Cuelga sin comprimir</h3><p>Deja aire entre las piezas y evita sol directo, lámparas fluorescentes, calor y gases de escape.</p></div>
+        <div><h3>4. Registra lo que falta</h3><p>Anota fecha, daño y pieza fuera de servicio. Los plazos de retiro están en <a href="/blog/vida-util-traje-bombero-nfpa-1850/">vida útil del traje de bombero</a>.</p></div>
+      </div>
+      <p class="gab-nota">Para mover el equipo entre sedes, compara la <a href="/accesorios/maleta-porta-equipo/">maleta porta-equipo para bombero</a>. Para completar los conjuntos antes de asignar módulos, revisa los <a href="/kits/">kits de equipo de bombero</a>.</p>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="container">
+      <SectionHeading eyebrow="Preguntas frecuentes" title="Preguntas sobre gabinetes para equipo de bombero" duo={[
+        'Son las dudas que conviene resolver antes de comprar: medida, humedad, luz, respiración autónoma y contenido de la cotización.',
+        'Si tu caso es distinto, describe el espacio en el formulario. Se abre WhatsApp con el mensaje listo para que lo revises antes de enviarlo.',
+      ]} />
+      <FAQWithContact items={faqs} asunto="gabinetes para traje de bombero" boton="Enviar consulta de gabinetes por WhatsApp" />
+    </div>
+  </section>
+
+  <QuoteCTA titulo="Cotiza gabinetes para traje de bombero" boton="Cotizar gabinetes por WhatsApp" {mensaje} datos={[
+    'Número de elementos y piezas por persona',
+    'Alto, ancho y fondo disponibles',
+    'Foto del lugar y condiciones de humedad o sol',
+    'Estado de entrega y si requiere armado',
+  ]} />
+</PageLayout>
+
+<style>
+  .gab-ctas { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.6rem; }
+  .gab-tipos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.4rem; }
+  .gab-card { background: var(--color-white); border: var(--border); border-top: 3px solid var(--color-primary); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
+  .gab-card img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
+  .gab-card__body { padding: 1.3rem; }
+  .gab-card h3, .gab-pasos h3 { margin: 0 0 .5rem; font-size: 1.2rem; }
+  .gab-card p, .gab-pasos p { margin: 0 0 .7rem; color: var(--color-gray); line-height: 1.65; }
+  .gab-card strong { color: var(--color-dark); font-weight: 600; }
+  .gab-pasos { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.4rem; }
+  .gab-pasos > div { border-top: 3px solid var(--color-primary); padding-top: 1rem; }
+  .gab-pasos a, .gab-nota a { color: var(--color-primary); font-weight: 700; text-underline-offset: 2px; }
+  .gab-nota { margin: 1.6rem 0 0; max-width: 80ch; color: var(--color-gray); line-height: 1.7; }
+  @media (max-width: 1023px) { .gab-pasos { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 767px) { .gab-tipos, .gab-pasos { grid-template-columns: 1fr; } }
+</style>
