@@ -13,6 +13,7 @@ meta:
   - "Kit forestal"
 resumen: "Equipo de protección para combatiente forestal: ropa, casco, goggles, guantes, botas y modelos publicados para armar una dotación de línea de fuego."
 ancla: "Equipo para combatiente forestal"
+relatedServices: [{"href": "/trajes/forestal/", "label": "Traje de bombero forestal de una sola capa"}]
 categoria: "comparativas"
 familia: "forestal"
 fecha: 2026-09-29

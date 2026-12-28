@@ -3,13 +3,15 @@
 // Terminología: español de México verificado en el mercado real
 // (chaquetón, pantalonera, monja, escafandra, tirantes, ERA,
 // brigadista, DRD, combo). Ver estudio de mercado jul-2026.
-// TODO(Frank): confirmar marcas con carta de distribuidor para
+// Se requiere carta de distribuidor confirmada para
 // poder nombrarlas como tales (hoy solo referencia técnica).
 // ============================================================
 
 import { data as MARCAS_DATA } from '@lib/catalogo/data/marcas';
 
 export const SITE = {
+  modoDemo: false,
+  topbarClaim: 'Trajes para bomberos',
   name: 'LORICA',
   legalName: 'LORICA Trajes para Bomberos',
   url: 'https://trajesbomberos.com',
@@ -459,7 +461,7 @@ const rescate = [
   ] },
 ] satisfies MenuColumn[];
 
-export const MENU: MenuItem[] = [
+export const NAV: MenuItem[] = [
   {
     label: 'Trajes para bomberos', href: '/trajes/', match: ['/trajes/'],
     columns: [
@@ -492,8 +494,6 @@ export const MENU: MenuItem[] = [
   },
 ];
 
-// SectionMenu conserva este formato compacto por compatibilidad.
-export const NAV = MENU.map(({ label, href }) => ({ label, href }));
 
 // Complementos del conjunto. NO son línea de negocio: se cotizan
 // junto al traje para cerrar el equipamiento del elemento.
@@ -559,26 +559,26 @@ export const FOOTER = {
   catalogo: [
     {
       title: 'Trajes para bomberos',
-      links: [...MENU[0].columns[0].links, { label: 'Trajes para bomberos por familia', href: '/trajes/' }],
+      links: [...NAV[0].columns[0].links, { label: 'Trajes para bomberos por familia', href: '/trajes/' }],
     },
     {
       title: 'Piezas del traje',
-      links: MENU[0].columns[1].links,
+      links: NAV[0].columns[1].links,
     },
     {
       title: 'Equipo de protección',
-      links: [{ label: 'Equipo de protección para bomberos', href: '/equipo-de-proteccion/' }, ...MENU[1].columns.map(({ title, href }) => ({ label: title, href: href! })), { label: 'Kits de equipo completo para bombero', href: '/kits/' }],
+      links: [{ label: 'Equipo de protección para bomberos', href: '/equipo-de-proteccion/' }, ...NAV[1].columns.map(({ title, href }) => ({ label: title, href: href! })), { label: 'Kits de equipo completo para bombero', href: '/kits/' }],
     },
     {
       title: 'Rescate y herramientas',
-      links: [{ label: 'Herramientas y equipo de rescate para bomberos', href: '/rescate-y-herramientas/' }, ...MENU[2].columns.filter(({ title }) => title !== 'Kits para bomberos').map(({ title, href }) => ({ label: title, href: href! })), { label: 'Modelos de trajes de bomberos', href: '/trajes/#modelos' }],
+      links: [{ label: 'Herramientas y equipo de rescate para bomberos', href: '/rescate-y-herramientas/' }, ...NAV[2].columns.filter(({ title }) => title !== 'Kits para bomberos').map(({ title, href }) => ({ label: title, href: href! })), { label: 'Modelos de trajes de bomberos', href: '/trajes/#modelos' }],
     },
     {
       title: 'Marcas y modelos',
       links: [
-        ...MENU[3].columns[0].links,
+        ...NAV[3].columns[0].links,
         { label: 'Marcas de equipo para bomberos', href: '/marcas/' },
-        ...MENU[3].columns[1].links.slice(1),
+        ...NAV[3].columns[1].links.slice(1),
       ],
     },
     {
@@ -589,12 +589,12 @@ export const FOOTER = {
   soporte: [
     {
       title: 'Guías más consultadas',
-      links: MENU[4].columns[1].links.filter(({ href }) => href !== '/blog/tpp-y-thl-traje-estructural/'),
+      links: NAV[4].columns[1].links.filter(({ href }) => href !== '/blog/tpp-y-thl-traje-estructural/'),
     },
     {
       title: 'Compra y licitación',
       links: [
-        ...MENU[4].columns[2].links.filter(({ href }) => ['/blog/licitacion-trajes-bomberos-expediente/', '/blog/nom-002-stps-2010-equipo-para-brigadas/'].includes(href ?? '')),
+        ...NAV[4].columns[2].links.filter(({ href }) => ['/blog/licitacion-trajes-bomberos-expediente/', '/blog/nom-002-stps-2010-equipo-para-brigadas/'].includes(href ?? '')),
         { label: 'TPP y THL del traje estructural', href: '/blog/tpp-y-thl-traje-estructural/' },
         { label: 'Preguntas frecuentes sobre trajes de bombero', href: '/#faq' },
         { label: 'Solicitar cotización de trajes', href: '/#cotizar' },
@@ -616,3 +616,10 @@ export const FOOTER = {
     { label: 'Términos y condiciones', href: '/terminos-y-condiciones/' },
   ] satisfies FooterLink[],
 } as const;
+
+export const CONTENIDO_PORTADA = {
+  title: 'Cómo comparar trajes para bomberos',
+} as const;
+
+// Perfiles públicos confirmados por LORICA.
+export const SOCIAL: { nombre: string; url: string }[] = [];

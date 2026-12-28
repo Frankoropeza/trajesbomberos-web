@@ -13,6 +13,7 @@ meta:
   - "Documentación verificable"
 resumen: "Comparativa de trajes estructurales Romak Fire: composite, estatus declarado, configuración y criterios para seleccionar Protector, Profesional, Defender, Vantage o Maverick II."
 ancla: "Trajes estructurales Romak"
+relatedServices: [{"href": "/trajes/estructural/modelos/romak-protector/", "label": "Traje de bombero estructural Romak Fire Protector"}]
 categoria: "comparativas"
 familia: "estructural"
 fecha: 2026-09-29

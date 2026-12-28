@@ -9,6 +9,7 @@ descRight:
   - "Máscara, regulador, arnés, cilindro, alarmas y mantenimiento forman un sistema. Si compras solo una parte, la interfaz con lo demás queda sin resolver."
 meta: ["ERA de combate", "ERA industrial", "Cilindro", "Mantenimiento"]
 resumen: "Cómo elegir equipo de respiración autónoma: combate o industrial, cilindros, máscaras, duración nominal, mantenimiento y criterios para una cotización comparable."
+relatedServices: [{"href": "/equipo-de-respiracion-autonoma/", "label": "Equipo de respiración autónoma para bomberos y brigadas"}]
 categoria: "especificacion"
 productos:
   - "/equipo-de-respiracion-autonoma/"

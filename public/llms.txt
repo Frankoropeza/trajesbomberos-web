@@ -66,3 +66,5 @@
 ## Optional
 
 - [Mapa del sitio](https://trajesbomberos.com/sitemap-index.xml)
+
+- [Calculadora de vida útil del equipo de bombero](https://trajesbomberos.com/calculadora-vida-util-equipo-de-bombero/): bitácora por pieza con exportación CSV.

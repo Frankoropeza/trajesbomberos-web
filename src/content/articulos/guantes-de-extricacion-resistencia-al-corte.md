@@ -13,6 +13,7 @@ meta:
   - "NFPA 1950"
 resumen: "Guantes de extricación: cómo leer los niveles de corte ANSI/ISEA 105 y EN 388, en qué se diferencian del estructural y cómo elegirlos y probarlos."
 ancla: "Guantes de extricación"
+relatedServices: [{"href": "/guantes/guante-rescate-extricacion/", "label": "Guante de rescate y extricación para bombero"}]
 categoria: "herramientas-rescate"
 familia: "extricacion"
 fecha: 2026-10-05

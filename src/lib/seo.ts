@@ -1,3 +1,4 @@
+import { stripTags } from './faq-texto';
 import { SITE, CONTACT, KEYWORDS, DIRECCION, MARCA } from '@config/site';
 import { ENTIDADES } from '@lib/directorio';
 
@@ -254,7 +255,7 @@ export function faqSchema(faqs: { q: string; a: string }[]): object {
     mainEntity: faqs.map((f) => ({
       '@type': 'Question',
       name: f.q,
-      acceptedAnswer: { '@type': 'Answer', text: f.a },
+      acceptedAnswer: { '@type': 'Answer', text: stripTags(f.a) },
     })),
   };
 }
@@ -413,6 +414,10 @@ export function itemPageSchema(i: { name: string; description: string; image?: s
   };
 }
 
+export function serializeJsonLd(value: unknown): string {
+  return JSON.stringify(value).replace(/</g, '\\u003c');
+}
+
 export interface SchemaInput {
   pageType: PageType;
   faqs?: { q: string; a: string }[];
@@ -439,8 +444,7 @@ export interface SchemaInput {
 // Grafo enlazado por @id: CollectionPage.mainEntity → ItemList;
 // ItemPage.mainEntity → Product (cuando la ficha declara producto).
 export function buildSchema(input: SchemaInput): object[] {
-  const schemas: object[] = [organizationSchema()];
-  if (input.pageType === 'home') schemas.push(webSiteSchema());
+  const schemas: object[] = [organizationSchema(), webSiteSchema()];
   if (input.breadcrumbs?.length) schemas.push(breadcrumbSchema(input.breadcrumbs));
   const colUrl = input.collection ? new URL(input.collection.url, SITE.url).href : undefined;
   const listId = colUrl && input.directoryItems?.length ? `${colUrl}#itemlist` : undefined;

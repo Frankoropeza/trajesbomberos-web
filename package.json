@@ -8,20 +8,29 @@
     "build": "astro check && astro build",
     "preview": "astro preview",
     "check": "astro check",
-    "postbuild": "node scripts/build-id.mjs && node scripts/check-dist-content.mjs && node scripts/check-anclas.mjs && node scripts/check-articulos.mjs",
+    "postbuild": "node scripts/build-id.mjs && node scripts/check-dist-content.mjs && node scripts/check-anclas.mjs && node scripts/check-articulos.mjs && node scripts/check-url-shape.mjs && node scripts/check-links.mjs && node scripts/check-regresiones.mjs && node scripts/check-seo-titulos.mjs && node scripts/check-seo.mjs && node scripts/check-faq.mjs && node scripts/check-duplicacion.mjs --strict && node scripts/check-codigo.mjs",
     "check:articulos": "node scripts/check-articulos.mjs",
-    "test": "npm run check"
+    "test": "npm run check",
+    "prebuild": "node scripts/check-demo.mjs && node scripts/escala-fluida.mjs && node scripts/check-contrast.mjs"
   },
   "dependencies": {
-    "@astrojs/mdx": "^6.0.0",
-    "@astrojs/sitemap": "^3.7.2",
+    "@astrojs/markdown-remark": "^7.4.0",
+    "@astrojs/mdx": "^8.2.1",
+    "@astrojs/sitemap": "^3.7.8",
     "@fontsource/barlow": "^5.3.0",
     "@fontsource/barlow-semi-condensed": "^5.3.0",
-    "astro": "^6.1.1"
+    "astro": "^7.5.3",
+    "sharp": "^0.35.6"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.9",
+    "@astrojs/check": "^0.9.12",
     "rehype-external-links": "^3.0.0",
     "typescript": "^5.9.3"
+  },
+  "overrides": {
+    "svgo": {
+      "css-select": "^7.0.0",
+      "css-what": "^8.1.0"
+    }
   }
 }

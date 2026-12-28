@@ -1,4 +1,5 @@
 ---
+import { relExterno } from '@lib/enlaces-externos';
 import { responsive, SIZES } from '@lib/img';
 // CategoryFeature: spotlight de categoría. 2 columnas: texto
 // estructurado (eyebrow + título + description + features[] con
@@ -33,7 +34,7 @@ const { eyebrow, title, description, features, brands = [], ctaLabel, ctaHref, i
         {brands.map((b) => <span class="chip">{b}</span>)}
       </div>
     )}
-    <a class="btn" href={ctaHref} target={external ? '_blank' : undefined} rel={external ? 'noopener nofollow' : undefined}>{ctaLabel}</a>
+    <a class="btn" href={ctaHref} target={external ? '_blank' : undefined} rel={external ? relExterno(ctaHref) : undefined}>{ctaLabel}</a>
   </div>
   <div class="feature-gallery">
     {images.slice(0, 3).map((img, i) => (
@@ -55,7 +56,7 @@ const { eyebrow, title, description, features, brands = [], ctaLabel, ctaHref, i
   .feature-grid {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
-    gap: clamp(2rem, 5vw, 5rem);
+    gap: var(--space-fluid-32-80);
     align-items: start;
   }
   .feature-grid--flip .feature-text { order: 2; }
@@ -78,7 +79,7 @@ const { eyebrow, title, description, features, brands = [], ctaLabel, ctaHref, i
     background: var(--color-primary-light);
     border: 1px solid rgb(200 16 46 / 0.28);
     color: var(--color-primary);
-    font-size: 0.75rem;
+    font-size: .875rem;
     font-weight: 800;
     line-height: 1;
   }

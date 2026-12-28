@@ -24,7 +24,7 @@ const { facts } = Astro.props;
     border-top: 2px solid var(--color-primary);
   }
   .factlist__item {
-    padding: 1.25rem clamp(1rem, 2vw, 2rem);
+    padding: 1.25rem var(--space-fluid-16-32);
     border-bottom: var(--border);
     border-left: var(--border);
   }
@@ -34,7 +34,7 @@ const { facts } = Astro.props;
     .factlist__item:nth-child(odd) { border-left: 0; padding-left: 0; }
   }
   dt {
-    font-size: 0.75rem;
+    font-size: .875rem;
     font-weight: 800;
     text-transform: uppercase;
     letter-spacing: var(--tracking-wide);

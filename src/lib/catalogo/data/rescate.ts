@@ -42,8 +42,8 @@ export const data: { seccion?: Seccion; tipos: Tipo[] } = {
       ],
       "faq": [
         {
-          "q": "¿Qué son las quijadas de la vida?",
-          "a": "Es el nombre común de las herramientas hidráulicas de rescate, sobre todo el separador y la combinada, que se usan para liberar a personas atrapadas en vehículos."
+          "q": "¿Qué datos de la herramienta hidráulica debo comparar en la ficha del fabricante?",
+          "a": "Compara la fuerza, la apertura y el peso declarados para el modelo. Revisa también si su fuente de energía y sus accesorios caben en la unidad."
         },
         {
           "q": "¿Qué diferencia hay entre separador, cortador y combinada?",

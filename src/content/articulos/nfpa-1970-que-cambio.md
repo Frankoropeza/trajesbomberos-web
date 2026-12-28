@@ -12,6 +12,7 @@ meta:
   - "Edición 2025"
   - "Forestal queda fuera"
 resumen: "NFPA 1971 explicada: qué cubría, cómo quedó dentro de la NFPA 1970 junto con las 1975, 1981 y 1982, qué pasa con los certificados anteriores y cómo citarla en un pliego."
+relatedServices: [{"href": "/trajes/estructural/", "label": "Traje de bombero estructural para ataque interior"}]
 categoria: "normas"
 familia: "estructural"
 productos:

@@ -46,7 +46,8 @@ import { waUrl } from '@lib/wa';
     }
   }
   /* Con el cajón del menú abierto (cualquier ancho < 1280) el FAB taparía su barra de acciones. */
-  :global(html.nav-open) .wa-float {
+  :global(html.nav-open) .wa-float,
+  :global(body:has(.site-header.is-drawer-open)) .wa-float {
     display: none;
   }
 </style>

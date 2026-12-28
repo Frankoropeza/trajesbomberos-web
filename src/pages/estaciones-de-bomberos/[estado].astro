@@ -8,6 +8,7 @@
 // Datos: lib/directorio (snapshot con fuente). Textos editoriales
 // propios de cada estado: src/data/directorio-estados/<slug>.json
 // (encargo D2, revisado por Claude). Cero cifras escritas a mano.
+import { preguntasDirectorio } from '@lib/faq';
 import PageLayout from '@layouts/PageLayout.astro';
 import SectionHeading from '@components/SectionHeading.astro';
 import TileGrid from '@components/home/TileGrid.astro';
@@ -68,6 +69,8 @@ const title = r.total === 1
   : `Bomberos ${EN}: ${nf(r.total)} estaciones por ${UNI}`;
 const description = `Bomberos ${EN}: ${est(r.total)} en ${mun(r.municipios)}, quién opera cada una, teléfono oficial y ubicación. Equipo para corporaciones con CFDI 4.0.`;
 const REVISION = 'septiembre de 2026'; // última pasada de QA completa (verificacion_final.sh)
+
+const faqs = preguntasDirectorio(ed.faqs, `${e.nombre} (cobertura estatal)`, municipios.flatMap(m => m.estaciones));
 
 const menuItems = [
   { label: UNIS.charAt(0).toUpperCase() + UNIS.slice(1), href: '#municipios' },
@@ -139,11 +142,11 @@ const ley = leyPC(e.slug);
   crumbLabel={e.nombre}
   eyebrow={`Directorio de bomberos · ${region.nombre}`}
   h1="Estaciones de bomberos"
-  h1Accent={EN}
+  h1Accent={paginaMunicipio(e.slug, e.slug) ? `en el estado de ${e.nombre}` : EN}
   lead={ed.lead}
   meta={[est(r.total), mun(r.municipios), `${nf(r.conTelefono)} con teléfono oficial`, `Revisión: ${REVISION}`]}
   descRight={[]}
-  faqs={ed.faqs}
+  faqs={faqs}
   directoryItems={directoryItems}
   collection={collection}
   estaciones={estacionesSchema}
@@ -176,7 +179,7 @@ const ley = leyPC(e.slug);
             title={`Teléfonos de bomberos ${EN}`}
             duo={[
               `${conTel.length === r.total ? (r.total === 1 ? 'La estación tiene' : `Las ${nf(r.total)} estaciones tienen`) : `${nf(conTel.length)} de las ${est(r.total)} tienen`} un teléfono publicado por la propia corporación o por una dependencia de gobierno. Úsalo para coordinar capacitaciones, dictámenes, donativos o compras con cada corporación.`,
-              `¿Buscas la información de consulta ciudadana? El directorio de <a href="https://bombero.mx/directorio/${e.slug}/">estaciones de bomberos ${EN} en BOMBERO.MX</a> la reúne junto con la del resto del país.`,
+              `¿Buscas la información de consulta ciudadana? El directorio de <a rel="noopener external" href="https://bombero.mx/directorio/${e.slug}/">estaciones de bomberos ${EN} en BOMBERO.MX</a> la reúne junto con la del resto del país.`,
             ]}
           />
           {conTel.length > 0 && <DataTable
@@ -299,7 +302,7 @@ const ley = leyPC(e.slug);
           `¿Tu corporación no aparece o cambió de teléfono o domicilio? Escríbenos por WhatsApp con el dato oficial y lo actualizamos en la siguiente revisión.`,
         ]}
       />
-      <FAQWithContact items={ed.faqs} />
+      <FAQWithContact items={faqs} />
     </div>
   </section>
 
@@ -307,14 +310,14 @@ const ley = leyPC(e.slug);
 
 <style>
   .ley-link { margin: 1.5rem 0 0; display: flex; flex-wrap: wrap; gap: 0.35rem 0.75rem; align-items: baseline; }
-  .ley-link span { font-family: var(--font-display); font-weight: 600; font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-primary); }
+  .ley-link span { font-family: var(--font-display); font-weight: 600; font-size: .875rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-primary); }
   .ley-link a { font-weight: 600; }
   /* Bloque de municipio: barra con número, título y conteo */
   .muni { scroll-margin-top: calc(var(--sticky-offset) + 1rem); }
   .muni-list {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(min(100%, 20.5rem), 1fr));
-    gap: clamp(2.2rem, 3.5vw, 3rem) 1.1rem;
+    gap: clamp(2.2rem, 3.5vi, 3rem) 1.1rem;
     align-items: stretch;
   }
   .muni { display: flex; flex-direction: column; }
@@ -330,7 +333,7 @@ const ley = leyPC(e.slug);
     gap: 0.35rem 0.8rem;
     min-height: 5.4rem;
   }
-  .muni:not(.muni--multi) .muni__title { font-size: clamp(1.05rem, 1.25vw, 1.2rem); line-height: 1.25; }
+  .muni:not(.muni--multi) .muni__title { font-size: clamp(1.05rem, 1.25vi, 1.2rem); line-height: 1.25; }
   .muni:not(.muni--multi) .muni__meta { grid-column: 2; margin: 0; }
   .muni__head {
     display: flex;
@@ -346,16 +349,16 @@ const ley = leyPC(e.slug);
     background: var(--color-primary);
     color: var(--color-white);
     font-family: var(--font-display);
-    font-size: 0.75rem;
+    font-size: .875rem;
     font-weight: 800;
     letter-spacing: 0.08em;
   }
-  .muni__title { margin: 0; font-size: clamp(1.15rem, 1.5vw, 1.4rem); }
+  .muni__title { margin: 0; font-size: clamp(1.15rem, 1.5vi, 1.4rem); }
   .muni__title a { color: inherit; text-decoration: underline; text-decoration-color: var(--color-primary); text-underline-offset: 4px; }
   .muni__title a:hover { color: var(--color-primary); }
   .muni__meta {
     margin: 0 0 0 auto;
-    font-size: 0.8rem;
+    font-size: .875rem;
     font-weight: 700;
     letter-spacing: 0.05em;
     text-transform: uppercase;
@@ -373,8 +376,8 @@ const ley = leyPC(e.slug);
   .dir-main { gap: 0; }
   .dir-sub { scroll-margin-top: calc(var(--sticky-offset) + 1rem); }
   .dir-sub + .dir-sub {
-    margin-top: clamp(3rem, 5vw, 4.5rem);
-    padding-top: clamp(3rem, 5vw, 4.5rem);
+    margin-top: clamp(3rem, 5vi, 4.5rem);
+    padding-top: clamp(3rem, 5vi, 4.5rem);
     border-top: var(--border);
   }
   .cif-tables {

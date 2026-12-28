@@ -13,6 +13,7 @@ meta:
   - "Expediente de licitación"
 resumen: "Qué incluye un equipo de bombero completo para operación estructural, brigada, forestal o rescate, qué se asigna por persona y cómo comprarlo por kit o partida."
 ancla: "Equipo de bombero completo"
+relatedServices: [{"href": "/kits/", "label": "Equipo de bombero completo estructural, brigadista y forestal"}]
 categoria: "especificacion"
 fecha: 2026-09-29
 autor: "Equipo técnico LORICA"

@@ -9,12 +9,13 @@
 
 /* tokens.css · SSoT visual. Escala canónica: max-width 1279 · 1023 · 767 · 639 · 479 · 379; min-width 1440 (solo escritorio amplio) · 1280 · 1024 · 768 · 640. */
 :root {
+  color-scheme: light;
   /* --- Color ------------------------------------------------ */
-  --color-primary: #c8102e;        /* rojo bombero */
+  --c-primary: #c8102e;
+  --color-primary: var(--c-primary);        /* rojo bombero */
   --color-primary-dark: #9a0c23;
   --color-primary-light: #fdecee;
   --color-accent: #ffc72c;         /* amarillo alta visibilidad */
-  --color-accent-dark: #e0a800;
   --color-ink: #0f1216;            /* tinta (hero, proceso, footer) */
   --color-ink-soft: #1b2027;
   --color-dark: #14161a;
@@ -29,38 +30,82 @@
   /* --- Tipografía ------------------------------------------- */
   --font-sans: 'Barlow', 'Barlow Fallback', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   --font-display: 'Barlow Semi Condensed', 'Barlow Semi Condensed Fallback', 'Barlow', system-ui, sans-serif;
-  --fs-h1: clamp(2.3rem, 4.4vw, 4.1rem);
-  --fs-h2: clamp(1.7rem, 2.6vw, 2.6rem);
-  --fs-h3: clamp(1.05rem, 1.2vw, 1.2rem);
-  --fs-lead: clamp(1.02rem, 1.15vw, 1.2rem);
+  --fs-h1: var(--text-fluid-37-66);
+  --fs-h2: var(--text-fluid-27-42);
+  --fs-h3: var(--text-fluid-17-19);
+  --fs-lead: var(--text-fluid-16-19);
   --fs-body: 1rem;
   --fs-sm: 0.9rem;
-  --fs-xs: 0.75rem;
+  --fs-xs: 0.875rem;
   --tracking-tight: -0.022em;
   --tracking-wide: 0.09em;
 
   /* --- Espaciado -------------------------------------------- */
-  --space-xs: 0.5rem;
   --space-sm: 0.85rem;
   --space-md: 1.4rem;
   --space-lg: 2.4rem;
-  --space-xl: 4rem;
-  --section-y: clamp(3.5rem, 6vw, 6.5rem);
+  --space-fluid-9-23: clamp(0.5625rem, -0.4375rem + 2.0833vi, 1.4375rem);
+  --space-fluid-10-16: clamp(0.625rem, 0.1964rem + 0.8929vi, 1rem);
+  --space-fluid-12-24: clamp(0.75rem, -0.1071rem + 1.7857vi, 1.5rem);
+  --space-fluid-14-26: clamp(0.875rem, 0.0179rem + 1.7857vi, 1.625rem);
+  --space-fluid-16-20: clamp(1rem, 0.7143rem + 0.5952vi, 1.25rem);
+  --space-fluid-16-28: clamp(1rem, 0.1429rem + 1.7857vi, 1.75rem);
+  --space-fluid-16-30: clamp(1rem, 0rem + 2.0833vi, 1.875rem);
+  --space-fluid-16-32: clamp(1rem, -0.1429rem + 2.381vi, 2rem);
+  --space-fluid-16-35: clamp(1rem, -0.3571rem + 2.8274vi, 2.1875rem);
+  --space-fluid-16-56: clamp(1rem, -1.8571rem + 5.9524vi, 3.5rem);
+  --space-fluid-18-72: clamp(1.125rem, -2.7321rem + 8.0357vi, 4.5rem);
+  --space-fluid-19-40: clamp(1.1875rem, -0.3125rem + 3.125vi, 2.5rem);
+  --space-fluid-20-30: clamp(1.25rem, 0.5357rem + 1.4881vi, 1.875rem);
+  --space-fluid-20-36: clamp(1.25rem, 0.1071rem + 2.381vi, 2.25rem);
+  --space-fluid-22-38: clamp(1.375rem, 0.2321rem + 2.381vi, 2.375rem);
+  --space-fluid-24-35: clamp(1.5rem, 0.7143rem + 1.6369vi, 2.1875rem);
+  --space-fluid-24-48: clamp(1.5rem, -0.2143rem + 3.5714vi, 3rem);
+  --space-fluid-24-64: clamp(1.5rem, -1.3571rem + 5.9524vi, 4rem);
+  --space-fluid-26-42: clamp(1.625rem, 0.4821rem + 2.381vi, 2.625rem);
+  --space-fluid-29-64: clamp(1.8125rem, -0.6875rem + 5.2083vi, 4rem);
+  --space-fluid-32-48: clamp(2rem, 0.8571rem + 2.381vi, 3rem);
+  --space-fluid-32-51: clamp(2rem, 0.6429rem + 2.8274vi, 3.1875rem);
+  --space-fluid-32-64: clamp(2rem, -0.2857rem + 4.7619vi, 4rem);
+  --space-fluid-32-72: clamp(2rem, -0.8571rem + 5.9524vi, 4.5rem);
+  --space-fluid-32-80: clamp(2rem, -1.4286rem + 7.1429vi, 5rem);
+  --space-fluid-35-58: clamp(2.1875rem, 0.5446rem + 3.4226vi, 3.625rem);
+  --space-fluid-40-58: clamp(2.5rem, 1.2143rem + 2.6786vi, 3.625rem);
+  --space-fluid-44-56: clamp(2.75rem, 1.8929rem + 1.7857vi, 3.5rem);
+  --space-fluid-48-128: clamp(3rem, -2.7143rem + 11.9048vi, 8rem);
+  --space-fluid-56-104: clamp(3.5rem, 0.0714rem + 7.1429vi, 6.5rem);
+  --space-fluid-56-112: clamp(3.5rem, -0.5rem + 8.3333vi, 7rem);
+  --space-fluid-256-352: clamp(16rem, 9.1429rem + 14.2857vi, 22rem);
+  --space-fluid-320-384: clamp(20rem, 15.4286rem + 9.5238vi, 24rem);
+  --text-fluid-16-19: clamp(1rem, 0.7857rem + 0.4464vi, 1.1875rem);
+  --text-fluid-17-19: clamp(1.0625rem, 0.9196rem + 0.2976vi, 1.1875rem);
+  --text-fluid-17-20: clamp(1.0625rem, 0.8482rem + 0.4464vi, 1.25rem);
+  --text-fluid-18-23: clamp(1.125rem, 0.7679rem + 0.744vi, 1.4375rem);
+  --text-fluid-20-24: clamp(1.25rem, 0.9643rem + 0.5952vi, 1.5rem);
+  --text-fluid-23-31: clamp(1.4375rem, 0.8661rem + 1.1905vi, 1.9375rem);
+  --text-fluid-26-36: clamp(1.625rem, 0.9107rem + 1.4881vi, 2.25rem);
+  --text-fluid-27-42: clamp(1.6875rem, 0.6161rem + 2.2321vi, 2.625rem);
+  --text-fluid-35-46: clamp(2.1875rem, 1.4018rem + 1.6369vi, 2.875rem);
+  --text-fluid-37-66: clamp(2.3125rem, 0.2411rem + 4.3155vi, 4.125rem);
+  --text-fluid-42-53: clamp(2.625rem, 1.8393rem + 1.6369vi, 3.3125rem);
+  --text-fluid-45-58: clamp(2.8125rem, 1.8839rem + 1.9345vi, 3.625rem);
+  --section-y: var(--space-fluid-56-104);
 
   /* --- Layout ----------------------------------------------- */
   /* Sitio full-width: el contenido ocupa el 100% del viewport.
      El aire lateral lo da --container-px (fluido con clamp). */
   --container-max: 100%;
-  --container-px: clamp(1.1rem, 4vw, 4.5rem);
+  --container-px: var(--space-fluid-18-72);
   --header-height: 76px;
   --topbar-height: 40px;
   --sticky-offset: 0px; /* el header ya no es fijo: nada tapa la parte superior del viewport */
-  --gap-grid: clamp(1rem, 1.4vw, 1.75rem);
+  --gap-grid: var(--space-fluid-16-28);
 
   /* --- Superficies ------------------------------------------ */
   --radius: 4px;
   --radius-lg: 6px;
-  --border: 1px solid var(--color-gray-light);
+  --c-border: var(--color-gray-light);
+  --border: 1px solid var(--c-border);
   --shadow-sm: 0 1px 2px rgb(15 18 22 / 0.06);
   --shadow: 0 4px 16px rgb(15 18 22 / 0.07);
   --shadow-lg: 0 18px 44px -12px rgb(15 18 22 / 0.28);
@@ -77,7 +122,10 @@
   :root {
     --header-height: 58px;
     --topbar-height: 40px;
-    --container-px: clamp(1rem, 4vw, 1.25rem);
-    --section-y: clamp(2.75rem, 10vw, 3.5rem);
+    --container-px: var(--space-fluid-16-20);
+    --section-y: var(--space-fluid-44-56);
   }
 }
+
+html { scrollbar-gutter: stable; }
+a, button, input, select, textarea, summary { touch-action: manipulation; }

@@ -15,9 +15,12 @@
 //  · Sin precios (decisión de negocio). Sin reseñas fabricadas.
 import BaseLayout from '@layouts/BaseLayout.astro';
 import Hero from '@components/Hero.astro';
-import QuickNav from '@components/home/QuickNav.astro';
-import CategoryTiles from '@components/home/CategoryTiles.astro';
-import CategorySpotlights from '@components/home/CategorySpotlights.astro';
+import SectionMenu from '@components/SectionMenu.astro';
+import { NAV } from '@config/site';
+import CatalogoFichas from '@components/home/CatalogoFichas.astro';
+import CoberturaSeccion from '@components/home/CoberturaSeccion.astro';
+import ContenidoSeo from '@components/home/ContenidoSeo.astro';
+import CatalogoDetalle from '@components/home/CategorySpotlights.astro';
 import SectionHeading from '@components/SectionHeading.astro';
 import TileGrid from '@components/home/TileGrid.astro';
 import TileCard, { type TileProps, type TileSub } from '@components/home/TileCard.astro';
@@ -40,6 +43,17 @@ import {
 // sin marca, sin «México», sin pipes. Datos: Ahrefs MX (trajes de bomberos 200,
 // traje de bombero profesional 90, traje contra incendio 30+20, venta de trajes
 // para bomberos 10 — hoy #11).
+const RAZONES = [
+  { titulo: 'Modelos de traje con ficha técnica', href: '/trajes/#modelos', texto: 'Revisa la configuración que corresponde al modelo antes de preparar tu requisición.' },
+  { titulo: 'Reposición por pieza', href: '/trajes/estructural/', texto: 'Consulta el chaquetón y la pantalonera por separado si ya cuentas con parte del conjunto.' },
+  { titulo: 'Equipo complementario', href: '/equipo-de-proteccion/', texto: 'Ubica el casco, las botas, los guantes y el equipo de respiración que necesitas cotizar junto con el traje.' },
+];
+const PROCESO = [
+  { titulo: 'Familia de traje', href: '/trajes/', texto: 'Identifica la operación de tu brigada o corporación.' },
+  { titulo: 'Piezas y tallas', href: '/contacto/#mensaje', texto: 'Indica cuántos elementos vas a equipar y qué prendas necesita cada uno.' },
+  { titulo: 'Pliego o requisición', href: '/blog/categoria/licitacion/', texto: 'Si tu compra requiere un pliego, inclúyelo al pedir la propuesta.' },
+  { titulo: 'Cotización por escrito', href: '/contacto/#proceso', texto: 'Revisa las fichas de las partidas y las condiciones de entrega.' },
+];
 const SEO_HOME = {
   title: 'Traje de bombero profesional y trajes para bomberos',
   description:
@@ -178,6 +192,7 @@ const ultimosPosts = (await getPosts()).slice(0, 4);
 ---
 <BaseLayout
   pageType="home"
+  hideFooterCta
   path="/"
   title={SEO_HOME.title}
   description={SEO_HOME.description}
@@ -185,26 +200,14 @@ const ultimosPosts = (await getPosts()).slice(0, 4);
   faqs={faqs}
   directoryItems={directoryItems}
 >
-  <Hero {...hero} solid />
-  <QuickNav />
+  <Hero badge={hero.eyebrow} title={hero.title} accent={hero.accent} subtitle={hero.subtitle} descRight={hero.descRight} solid />
+  <SectionMenu items={NAV.map(({ label, href }) => ({ label, href }))} ctaInterno={{ label: "Contacto y cotización", href: "/contacto/" }} />
 
   <!-- 0 · Índice de categorías del catálogo (4 cards por fila) -->
-  <section class="section" id="categorias">
-    <div class="container">
-      <SectionHeading
-        eyebrow="Categorías de equipo para bomberos"
-        title="Equipo para bomberos: trajes, cascos, botas, guantes y más"
-        duo={[
-          'Reunimos en un solo proveedor el equipo para bomberos completo. Empieza por los <a href="/trajes/">trajes para bomberos</a> por familia de riesgo y sigue con el <a href="/equipo-de-proteccion/">equipo de protección</a>: <a href="/cascos/">cascos</a>, <a href="/equipo-de-respiracion-autonoma/">equipo de respiración autónoma</a>, <a href="/botas/">botas</a>, <a href="/guantes/">guantes</a> y monjas. La unidad se completa con <a href="/rescate-y-herramientas/">herramientas, mangueras y equipo de rescate</a>.',
-          'Elige la categoría y entra a sus tipos y modelos con ficha técnica. Cotizamos por pieza o conjunto completo, con factura CFDI 4.0, sin compra mínima y con envío a los 32 estados.',
-        ]}
-      />
-      <CategoryTiles />
-    </div>
-  </section>
+  <CatalogoFichas />
 
   <!-- 0b · Spotlights de categoría: texto comercial SEO + galería (uno por categoría) -->
-  <CategorySpotlights />
+  <CatalogoDetalle />
 
   <!-- 1 · Trajes: grid principal de categorías (TR-01…) -->
   <section class="section section--alt" id="catalogo">
@@ -243,20 +246,22 @@ const ultimosPosts = (await getPosts()).slice(0, 4);
     </div>
   </section>
 
-  <!-- 13 · FAQ + contacto -->
-  <section class="section" id="faq">
-    <div class="container">
-      <SectionHeading
-        eyebrow="Preguntas frecuentes"
-        title="Lo que conviene saber antes de cotizar"
-        duo={[
-          'Respuestas breves a lo que más nos preguntan al cotizar trajes de bombero: norma vigente, diferencia entre traje estructural y de brigadista, TPP y THL, vida útil y compra por pieza o conjunto.',
-          'También respondemos <a href="/blog/cuanto-cuesta-un-traje-de-bombero/">cuánto cuesta un traje de bombero</a> y qué documentación pide una licitación. Si tu duda no está aquí, escríbenos por WhatsApp con tu operación y el número de elementos, y te respondemos en día hábil.',
-        ]}
-      />
-      <FAQWithContact items={faqs} />
+  <section class="section section--alt" aria-labelledby="razones">
+    <div class="container"><h2 id="razones">Qué puedes comparar antes de comprar</h2>
+      <ul class="reticula">
+        {RAZONES.map(({ href, titulo, texto }) => <li><h3><a href={href}>{titulo}</a></h3><p>{texto}</p></li>)}
+      </ul>
     </div>
   </section>
+  <section class="section" aria-labelledby="proceso-portada">
+    <div class="container"><h2 id="proceso-portada">Cómo cotizar tu equipo de bombero</h2>
+      <ol class="reticula">
+        {PROCESO.map(({ href, titulo, texto }) => <li><h3><a href={href}>{titulo}</a></h3><p>{texto}</p></li>)}
+      </ol>
+    </div>
+  </section>
+  <CoberturaSeccion />
+  <ContenidoSeo />
 
   <!-- Blog técnico: interlinking al contenido editorial -->
   <section class="section section--alt" id="blog">
@@ -287,10 +292,29 @@ const ultimosPosts = (await getPosts()).slice(0, 4);
       <p class="blog-cta"><a href="/blog/">Blog técnico de trajes para bomberos: todas las guías →</a></p>
     </div>
   </section>
+  <!-- 13 · FAQ + contacto -->
+  <section class="section" id="faq">
+    <div class="container">
+      <SectionHeading
+        eyebrow="Preguntas frecuentes"
+        title="Lo que conviene saber antes de cotizar"
+        duo={[
+          'Respuestas breves a lo que más nos preguntan al cotizar trajes de bombero: norma vigente, diferencia entre traje estructural y de brigadista, TPP y THL, vida útil y compra por pieza o conjunto.',
+          'También respondemos <a href="/blog/cuanto-cuesta-un-traje-de-bombero/">cuánto cuesta un traje de bombero</a> y qué documentación pide una licitación. Si tu duda no está aquí, escríbenos por WhatsApp con tu operación y el número de elementos, y te respondemos en día hábil.',
+        ]}
+      />
+      <FAQWithContact items={faqs} />
+    </div>
+  </section>
+
   <QuoteCTA id="cotizar" />
 </BaseLayout>
 
 <style>
+  .reticula li { border-block-start: 3px solid var(--color-primary); padding: var(--space-md); background: white; }
+  .reticula h3, .reticula p { margin: 0 0 .6rem; }
+  .lectura { max-width: 72ch; }
+
   .blog-cta { margin: 2.2rem 0 0; }
   .blog-cta a { font-weight: 800; text-decoration: none; font-size: 1.02rem; }
   .blog-cta a:hover { text-decoration: underline; }
@@ -301,7 +325,7 @@ const ultimosPosts = (await getPosts()).slice(0, 4);
     margin: 2rem 0 0;
     padding-top: 1.4rem;
     border-top: var(--border);
-    font-size: 0.86rem;
+    font-size: .875rem;
     color: var(--color-gray);
     max-width: 92ch;
   }

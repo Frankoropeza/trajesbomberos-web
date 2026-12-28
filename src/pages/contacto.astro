@@ -95,7 +95,7 @@ const faqs = [
             <p class="canal-card__label">WhatsApp</p>
             <p class="canal-card__dato">{CONTACT.telefono}</p>
             <p class="canal-card__nota">Respuesta en el transcurso del día hábil</p>
-            <a href={waUrl(WA_MESSAGES.cotizar)} target="_blank" rel="noopener">Cotizar trajes por WhatsApp</a>
+            <a href={waUrl(WA_MESSAGES.cotizar)} target="_blank" rel="noopener nofollow">Cotizar trajes por WhatsApp</a>
           </article>
           <article class="canal-card">
             <svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M5 3h3l2 5-2 1.5a15 15 0 0 0 6.5 6.5L16 14l5 2v3c0 1.1-.9 2-2 2C10.2 21 3 13.8 3 5c0-1.1.9-2 2-2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -111,13 +111,7 @@ const faqs = [
             <p class="canal-card__nota">Para pliegos, requisiciones y fichas técnicas</p>
             <a href={`mailto:${CONTACT.email}`}>Enviar requisición de trajes por correo</a>
           </article>
-          <article class="canal-card">
-            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="2"/></svg>
-            <p class="canal-card__label">Dirección</p>
-            <p class="canal-card__dato canal-card__dato--address">{DIRECCION.linea1}<br />{DIRECCION.linea2}</p>
-            <p class="canal-card__nota">Visitas con cita previa</p>
-            <a href={DIRECCION.mapsUrl} target="_blank" rel="noopener">Cómo llegar a LORICA en Google Maps</a>
-          </article>
+
         </div>
       </section>
     </div>
@@ -135,12 +129,13 @@ const faqs = [
             <span class="contacto-dir__nombre">LORICA · Trajes para bomberos</span>
             <dl class="contacto-dir__datos">
               <div><dt>Dirección</dt><dd>{DIRECCION.linea1}</dd></div>
-              <div><dt>Alcaldía y C.P.</dt><dd>{DIRECCION.alcaldia}, {DIRECCION.cp}</dd></div>
+              <div><dt>Alcaldía y C.P.</dt><dd>{DIRECCION.linea2}</dd></div>
+              <div><dt>Visitas</dt><dd>Con cita previa</dd></div>
               <div><dt>Horario</dt><dd>{CONTACT.horario}</dd></div>
               <div><dt>Teléfono</dt><dd><a href={`tel:${CONTACT.telefonoHref}`}>{CONTACT.telefono}</a></dd></div>
               <div><dt>Cobertura</dt><dd>{CONTACT.cobertura}</dd></div>
             </dl>
-            <a class="contacto-dir__mapa" href={DIRECCION.mapsUrl} target="_blank" rel="noopener">Cómo llegar a LORICA en Google Maps</a>
+            <a class="contacto-dir__mapa" href={DIRECCION.mapsUrl} target="_blank" rel="noopener external">Cómo llegar a LORICA en Google Maps</a>
           </address>
           <iframe class="contacto-mapa" src="https://maps.google.com/maps?q=Manuel%20Caballero%20161%2C%20Obrera%2C%20Cuauht%C3%A9moc%2C%2006800%20Ciudad%20de%20M%C3%A9xico&z=16&output=embed" title="Mapa: LORICA, Manuel Caballero 161, Col. Obrera, Cuauhtémoc, CDMX" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
         </div>
@@ -156,10 +151,10 @@ const faqs = [
           title="Qué incluir en tu primer mensaje"
         />
         <ol class="mensaje-grid">
-          <li class="mensaje-card"><span>01</span><p><strong>Quién usa el equipo.</strong> {SEGMENTOS.map((s) => s.titulo).join(', ')}. Cada perfil especifica distinto.</p></li>
-          <li class="mensaje-card"><span>02</span><p><strong>La operación.</strong> Ataque interior, conato industrial, línea forestal, rescate vehicular… la familia de traje sale de aquí.</p></li>
-          <li class="mensaje-card"><span>03</span><p><strong>Cuántos elementos y qué piezas.</strong> Conjuntos completos o piezas sueltas; con tallas si ya las tienes.</p></li>
-          <li class="mensaje-card"><span>04</span><p><strong>Si hay pliego o requisición, adjúntalo.</strong> Cotizamos contra documento cuando existe.</p></li>
+          <li class="mensaje-card"><p><strong>Quién usa el equipo.</strong> {SEGMENTOS.map((s) => s.titulo).join(', ')}. Cada perfil especifica distinto.</p></li>
+          <li class="mensaje-card"><p><strong>La operación.</strong> Ataque interior, conato industrial, línea forestal, rescate vehicular… la familia de traje sale de aquí.</p></li>
+          <li class="mensaje-card"><p><strong>Cuántos elementos y qué piezas.</strong> Conjuntos completos o piezas sueltas; con tallas si ya las tienes.</p></li>
+          <li class="mensaje-card"><p><strong>Si hay pliego o requisición, adjúntalo.</strong> Cotizamos contra documento cuando existe.</p></li>
         </ol>
       </section>
     </div>
@@ -193,14 +188,14 @@ const faqs = [
 </PageLayout>
 
 <style>
-  .block { margin-bottom: clamp(3rem, 5vw, 4.5rem); }
+  .block { margin-bottom: clamp(3rem, 5vi, 4.5rem); }
   .block:last-child { margin-bottom: 0; }
 
   .contacto-canales, .mensaje-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--gap-grid); list-style: none; margin: 0; padding: 0; }
   .canal-card, .mensaje-card { display: flex; flex-direction: column; min-height: 18.5rem; padding: 1.4rem; border: var(--border); border-top: 3px solid var(--color-primary); background: var(--color-white); box-shadow: var(--shadow-sm); }
   .canal-card svg { width: 24px; height: 24px; margin-bottom: var(--space-sm); color: var(--color-primary); }
   .canal-card__label { margin: 0 0 .3rem; font-family: var(--font-display); font-weight: 700; font-size: var(--fs-h3); color: var(--color-dark); }
-  .canal-card__dato { margin: 0; font-size: clamp(1.05rem, 1.3vw, 1.3rem); font-weight: 800; line-height: 1.2; color: var(--color-dark); overflow-wrap: anywhere; }
+  .canal-card__dato { margin: 0; font-size: clamp(1.05rem, 1.3vi, 1.3rem); font-weight: 800; line-height: 1.2; color: var(--color-dark); overflow-wrap: anywhere; }
   .canal-card__dato--email { font-size: 1.02rem; }
   .canal-card__dato--address { font-size: .96rem; }
   .canal-card__nota { margin: .75rem 0 1.1rem; color: var(--color-gray); font-size: var(--fs-sm); line-height: 1.45; }
@@ -224,6 +219,7 @@ const faqs = [
   .mensaje-card p { margin: 0; line-height: 1.55; }
   .mensaje-card strong { color: var(--color-dark); }
 
+  @media (min-width: 1024px) { .contacto-canales { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
   @media (max-width: 1023px) {
     .contacto-canales, .mensaje-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }

@@ -13,6 +13,7 @@ meta:
   - "Registro de servicio"
 resumen: "Cómo lavar el traje de bombero: descontaminación en escena, lavado avanzado, secado, inspección de chaquetón, pantalonera, capucha y guantes, y criterios para retirarlo."
 ancla: "Cómo lavar el traje de bombero"
+relatedServices: [{"href": "/trajes/estructural/", "label": "Traje de bombero estructural para ataque interior"}]
 categoria: "mantenimiento"
 familia: "estructural"
 fecha: 2026-09-29

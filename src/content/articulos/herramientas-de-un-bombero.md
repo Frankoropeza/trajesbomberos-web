@@ -13,6 +13,7 @@ meta:
   - "Líneas de agua"
 resumen: "Herramientas de un bombero: qué llevar para entrada forzada, revisión, combate forestal, rescate, abastecimiento e iluminación, y cómo especificarlas por unidad."
 ancla: "Herramientas de un bombero"
+relatedServices: [{"href": "/herramientas/", "label": "Herramientas de bombero para entrada forzada y combate forestal"}]
 categoria: "herramientas-rescate"
 fecha: 2026-09-29
 autor: "Equipo técnico LORICA"

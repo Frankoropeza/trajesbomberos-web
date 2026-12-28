@@ -13,6 +13,7 @@ meta:
   - "Mantenimiento de filo"
 resumen: "Qué es una Pulaski, cómo se usa en la línea de control, cómo se afila y cuándo conviene una McLeod. Guía práctica para brigadas forestales."
 ancla: "Herramienta Pulaski"
+relatedServices: [{"href": "/herramientas/pulaski/", "label": "Pulaski: herramienta forestal para bombero"}]
 categoria: "herramientas-rescate"
 familia: "forestal"
 fecha: 2026-10-05

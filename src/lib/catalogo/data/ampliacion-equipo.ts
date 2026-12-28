@@ -24,7 +24,9 @@ export const data: { modelos: Modelo[] } = { modelos: [
       {
         "q": "¿Qué información necesito para consultar este modelo?",
         "a": "Indica tallas de chaquetón y pantalón, exterior requerido y accesorios para recibir una propuesta desglosada."
-      }
+      },
+      {"q": "¿Cómo se piden las dos prendas CLASSIX?", "a": "El chaquetón y la pantalonera se especifican por separado. Puedes indicar una talla para cada prenda."},
+      {"q": "¿Cómo es el hombro del chaquetón CLASSIX?", "a": "El modelo tiene corte de hombro caído."}
     ],
     "imagen": {
       "src": "/images/productos/traje-estructural-bombero-conjunto-frente.avif",
@@ -60,7 +62,9 @@ export const data: { modelos: Modelo[] } = { modelos: [
       {
         "q": "¿Qué información necesito para consultar este modelo?",
         "a": "Solicita el desglose del conjunto, materiales del exterior y barreras de la configuración ofrecida."
-      }
+      },
+      {"q": "¿Qué parte del corte distingue al G-XTREME 3.0?", "a": "El corte del chaquetón está orientado a la movilidad de los hombros y los brazos."},
+      {"q": "¿Qué materiales conviene desglosar al pedir G-XTREME?", "a": "Pide el detalle del exterior y las barreras de la configuración que te ofrecen."}
     ],
     "imagen": {
       "src": "/images/productos/traje-estructural-bombero-conjunto-frente.avif",
@@ -96,7 +100,9 @@ export const data: { modelos: Modelo[] } = { modelos: [
       {
         "q": "¿Qué información necesito para consultar este modelo?",
         "a": "Indica operación, prendas y tallas. Solicita la documentación correspondiente a esa combinación."
-      }
+      },
+      {"q": "¿Qué cambia entre las versiones de TECGEN51?", "a": "Fire-Dex distingue las versiones por la presencia de barrera y por su aplicación."},
+      {"q": "¿Qué documentación pido para las prendas TECGEN51?", "a": "Solicita la documentación de la combinación de prendas que elegiste para tu operación."}
     ],
     "imagen": {
       "src": "/images/productos/traje-extricacion-rescate-vehicular.avif",
@@ -132,7 +138,8 @@ export const data: { modelos: Modelo[] } = { modelos: [
       {
         "q": "¿Qué información necesito para consultar este modelo?",
         "a": "Especifica sistema de bloqueo y referencia del dispositivo que recibirá el conector."
-      }
+      },
+      {"q": "¿En qué se distingue la forma del OK de la del Am’D?", "a": "El Petzl OK tiene geometría ovalada y simétrica."}
     ],
     "imagen": {
       "src": "/images/catalogo/rescate/tipo-mosquetones-de-rescate.avif",
@@ -168,7 +175,8 @@ export const data: { modelos: Modelo[] } = { modelos: [
       {
         "q": "¿Qué información necesito para consultar este modelo?",
         "a": "Solicita la referencia del cierre requerido y las dimensiones de apertura de esa versión."
-      }
+      },
+      {"q": "¿Qué forma tiene el cuerpo del Am’D?", "a": "El cuerpo de aluminio tiene forma de D asimétrica."}
     ],
     "imagen": {
       "src": "/images/catalogo/rescate/tipo-mosquetones-de-rescate.avif",
@@ -204,7 +212,8 @@ export const data: { modelos: Modelo[] } = { modelos: [
       {
         "q": "¿Qué información necesito para consultar este modelo?",
         "a": "Indica la versión de bloqueo y solicita peso y dimensiones para compararlo con los conectores de aluminio."
-      }
+      },
+      {"q": "¿De qué material es el cuerpo ovalado del OXAN?", "a": "El cuerpo del Petzl OXAN es de acero."}
     ],
     "imagen": {
       "src": "/images/catalogo/rescate/tipo-mosquetones-de-rescate.avif",
@@ -240,7 +249,8 @@ export const data: { modelos: Modelo[] } = { modelos: [
       {
         "q": "¿Qué información necesito para consultar este modelo?",
         "a": "Indica color, protección ocular y configuración de ventilación solicitada."
-      }
+      },
+      {"q": "¿Qué opciones debo definir para el casco VERTEX?", "a": "Especifica el color, la protección ocular y la ventilación que necesitas."}
     ],
     "imagen": {
       "src": "/images/catalogo/cascos/tipo-casco-rescate-tecnico.avif",
@@ -276,7 +286,8 @@ export const data: { modelos: Modelo[] } = { modelos: [
       {
         "q": "¿Qué información necesito para consultar este modelo?",
         "a": "Indica versión y accesorios. Solicita el peso del conjunto con pantalla y lámpara."
-      }
+      },
+      {"q": "¿Qué accesorios cuentan para comparar el peso del STRATO?", "a": "Pide el peso de la configuración con pantalla y lámpara."}
     ],
     "imagen": {
       "src": "/images/catalogo/cascos/tipo-casco-rescate-tecnico.avif",
@@ -312,7 +323,8 @@ export const data: { modelos: Modelo[] } = { modelos: [
       {
         "q": "¿Qué información necesito para consultar este modelo?",
         "a": "Especifica color, protección ocular y accesorios del casco para comparar la configuración completa."
-      }
+      },
+      {"q": "¿Qué perfil de ajuste distingue al UST LowRider?", "a": "La ficha describe un casco de estilo tradicional con perfil de ajuste bajo."}
     ],
     "imagen": {
       "src": "/images/catalogo/cascos/tipo-casco-estructural-tradicional.avif",
@@ -348,7 +360,8 @@ export const data: { modelos: Modelo[] } = { modelos: [
       {
         "q": "¿Qué información necesito para consultar este modelo?",
         "a": "Elige alimentación y solicita el contenido del paquete, incluyendo cargador si corresponde."
-      }
+      },
+      {"q": "¿Qué opciones de alimentación tiene la Survivor X?", "a": "La ficha distingue la opción recargable y la de baterías alcalinas."}
     ],
     "imagen": {
       "src": "/images/catalogo/accesorios/tipo-linterna-de-bombero.avif",
@@ -384,7 +397,8 @@ export const data: { modelos: Modelo[] } = { modelos: [
       {
         "q": "¿Qué información necesito para consultar este modelo?",
         "a": "Indica cuántas unidades irán en vehículo y solicita la referencia de la base de carga."
-      }
+      },
+      {"q": "¿Qué referencia pido para colocar la Fire Vulcan LED en el vehículo?", "a": "Pide la referencia de la base de carga e indica cuántas unidades irán en el vehículo."}
     ],
     "imagen": {
       "src": "/images/catalogo/accesorios/tipo-linterna-de-bombero.avif",
@@ -420,7 +434,8 @@ export const data: { modelos: Modelo[] } = { modelos: [
       {
         "q": "¿Qué información necesito para consultar este modelo?",
         "a": "Indica marca y modelo del casco para confirmar el soporte incluido."
-      }
+      },
+      {"q": "¿Qué dato del casco se necesita para el soporte Vantage 180 X?", "a": "Indica la marca y el modelo del casco para confirmar el soporte incluido."}
     ],
     "imagen": {
       "src": "/images/catalogo/accesorios/tipo-lampara-de-casco.avif",
@@ -456,7 +471,8 @@ export const data: { modelos: Modelo[] } = { modelos: [
       {
         "q": "¿Qué información necesito para consultar este modelo?",
         "a": "Solicita la configuración de batería, cargador y soporte para vehículo."
-      }
+      },
+      {"q": "¿La batería de la Bullard TXS se puede sustituir?", "a": "La ficha describe una batería sustituible. Puedes pedir el detalle de la batería y del cargador."}
     ],
     "imagen": {
       "src": "/images/catalogo/accesorios/tipo-camara-termica.avif",
@@ -492,7 +508,8 @@ export const data: { modelos: Modelo[] } = { modelos: [
       {
         "q": "¿Qué información necesito para consultar este modelo?",
         "a": "Pide resolución del detector, funciones habilitadas y accesorios de la versión ofrecida."
-      }
+      },
+      {"q": "¿Qué procesamiento de imagen identifica a la QXT Pro?", "a": "La cámara Bullard QXT Pro utiliza procesamiento de imagen X-Factor 2.0."}
     ],
     "imagen": {
       "src": "/images/catalogo/accesorios/tipo-camara-termica.avif",
@@ -528,7 +545,8 @@ export const data: { modelos: Modelo[] } = { modelos: [
       {
         "q": "¿Qué información necesito para consultar este modelo?",
         "a": "Indica cantidad y solicita el desglose de depósito, tirantes, manguera, boquilla y repuestos."
-      }
+      },
+      {"q": "¿De qué material son los componentes de la bomba de mochila Indian que destaca el catálogo?", "a": "El catálogo forestal citado señala componentes de bronce en la bomba manual."}
     ],
     "imagen": {
       "src": "/images/catalogo/herramientas/tipo-bomba-de-mochila-forestal.avif",
@@ -564,7 +582,8 @@ export const data: { modelos: Modelo[] } = { modelos: [
       {
         "q": "¿Qué información necesito para consultar este modelo?",
         "a": "Indica rosca de entrada, presión de referencia y caudal de diseño de la línea."
-      }
+      },
+      {"q": "¿Qué tipo de caudal identifica al pitón Metro 1?", "a": "El Metro 1 es un pitón de caudal fijo. Para elegirlo debes definir el caudal nominal y la conexión."}
     ],
     "imagen": {
       "src": "/images/catalogo/mangueras/tipo-piton-boquilla.avif",
@@ -600,7 +619,8 @@ export const data: { modelos: Modelo[] } = { modelos: [
       {
         "q": "¿Qué información necesito para consultar este modelo?",
         "a": "Solicita el código de la variante, diámetro de entrada y tipo de válvula."
-      }
+      },
+      {"q": "¿Qué dato identifica la configuración de una Metro 2?", "a": "Solicita el código de variante y contrástalo con el diámetro de entrada y el tipo de válvula."}
     ],
     "imagen": {
       "src": "/images/catalogo/mangueras/tipo-piton-boquilla.avif",
@@ -636,7 +656,8 @@ export const data: { modelos: Modelo[] } = { modelos: [
       {
         "q": "¿Qué información necesito para consultar este modelo?",
         "a": "Indica el comportamiento de caudal requerido, la conexión y el tipo de empuñadura para seleccionar una referencia."
-      }
+      },
+      {"q": "¿Qué patrones de chorro describe la ficha de G-Force?", "a": "La familia G-Force permite ajustar el patrón entre chorro directo y niebla."}
     ],
     "imagen": {
       "src": "/images/catalogo/mangueras/tipo-piton-boquilla.avif",
@@ -672,7 +693,8 @@ export const data: { modelos: Modelo[] } = { modelos: [
       {
         "q": "¿Qué información necesito para consultar este modelo?",
         "a": "Especifica variante, conexión y rango de caudal documentado para la unidad que solicitas."
-      }
+      },
+      {"q": "¿Qué caudal debo pedir por escrito para Select-O-Matic XD?", "a": "Solicita el rango documentado para la variante y la conexión de la unidad que vas a pedir."}
     ],
     "imagen": {
       "src": "/images/catalogo/mangueras/tipo-piton-boquilla.avif",
@@ -708,7 +730,8 @@ export const data: { modelos: Modelo[] } = { modelos: [
       {
         "q": "¿Qué información necesito para consultar este modelo?",
         "a": "Solicita talla y tipo de puño para comprobar el ajuste con el chaquetón."
-      }
+      },
+      {"q": "¿Qué forro tiene el Fire Hog según la matriz de Veridian?", "a": "Veridian indica forro de modacrílico y exterior de piel para el Fire Hog."}
     ],
     "imagen": {
       "src": "/images/catalogo/guantes/tipo-guante-estructural.avif",
@@ -744,7 +767,8 @@ export const data: { modelos: Modelo[] } = { modelos: [
       {
         "q": "¿Qué información necesito para consultar este modelo?",
         "a": "Indica medidas de mano y pide la tabla de tallas de esta referencia."
-      }
+      },
+      {"q": "¿Qué material se publica para la palma del Fire Knight?", "a": "La matriz del fabricante identifica la palma Eversoft en el Fire Knight."}
     ],
     "imagen": {
       "src": "/images/catalogo/guantes/tipo-guante-estructural.avif",
@@ -780,7 +804,8 @@ export const data: { modelos: Modelo[] } = { modelos: [
       {
         "q": "¿Qué información necesito para consultar este modelo?",
         "a": "Solicita la configuración de puño y el desglose de materiales para compararlo con Fire Hog."
-      }
+      },
+      {"q": "¿Qué fibras menciona la ficha del forro Fire Armor?", "a": "La ficha del Fire Armor menciona modacrílico, Kevlar y Nomex."}
     ],
     "imagen": {
       "src": "/images/catalogo/guantes/tipo-guante-estructural.avif",
@@ -816,7 +841,8 @@ export const data: { modelos: Modelo[] } = { modelos: [
       {
         "q": "¿Qué información necesito para consultar este modelo?",
         "a": "Solicita talla, ancho y documentación del modelo para la operación específica de tu corporación."
-      }
+      },
+      {"q": "¿Qué medidas se piden para cotizar la Airpower XR1 Pro?", "a": "Para este modelo de HAIX se solicita tanto la talla como el ancho."}
     ],
     "imagen": {
       "src": "/images/catalogo/botas/tipo-bota-forestal.avif",
@@ -852,7 +878,8 @@ export const data: { modelos: Modelo[] } = { modelos: [
       {
         "q": "¿Qué información necesito para consultar este modelo?",
         "a": "Indica longitud, color y terminaciones. Solicita la ficha de la referencia elegida para revisar compatibilidad."
-      }
+      },
+      {"q": "¿Qué diámetro identifica a la cuerda AXIS de esta ficha?", "a": "La referencia publicada corresponde a la cuerda semiestática AXIS de 11 mm."}
     ],
     "imagen": {
       "src": "/images/catalogo/rescate/tipo-cuerda-de-rescate.avif",

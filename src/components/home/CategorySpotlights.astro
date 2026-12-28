@@ -19,8 +19,11 @@ import { SPOTLIGHTS } from '@lib/spotlights';
 <style>
   .spotlights { padding-top: 0; }
   .spotlights :global(.spot + .spot) {
-    margin-top: var(--section-y);
-    padding-top: var(--section-y);
+    margin-top: var(--space-md);
+    padding-top: var(--space-md);
     border-top: var(--border);
+  }
+  @media (max-width: 639px) {
+    .spotlights :global(.spot + .spot) { margin-top: .75rem; padding-top: .75rem; }
   }
 </style>

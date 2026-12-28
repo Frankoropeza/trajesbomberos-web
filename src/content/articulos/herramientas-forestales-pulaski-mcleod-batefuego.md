@@ -7,6 +7,7 @@ descRight: ["Cada herramienta requiere inspección, resguardo y asignación por 
 meta: ["Pulaski", "McLeod", "Batefuego", "Bomba de mochila"]
 resumen: "Herramientas forestales: qué hace Pulaski, McLeod, batefuego, rastrillo y bomba de mochila; cómo seleccionar, cuidar e integrar cada partida."
 ancla: "Herramientas forestales"
+relatedServices: [{"href": "/herramientas/pulaski/", "label": "Pulaski: herramienta forestal para bombero"}]
 categoria: "herramientas-rescate"
 fecha: 2026-09-29
 autor: "Equipo técnico LORICA"

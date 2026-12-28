@@ -12,6 +12,7 @@ meta:
   - "Tallas y accesorios"
   - "Costo por vida de servicio"
 resumen: "Qué determina el costo de un traje de bombero y qué debe incluir una cotización para comparar familias, materiales, certificación, tallas, accesorios y entrega."
+relatedServices: [{"href": "/trajes/", "label": "Trajes de bombero por tipo de riesgo"}]
 categoria: "especificacion"
 productos:
   - "/trajes/"

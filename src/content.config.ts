@@ -48,6 +48,8 @@ const articulos = defineCollection({
     resumen: z.string(),                     // texto de la tarjeta en el índice
     ancla: z.string().optional(),             // etiqueta breve del CTA de la tarjeta
 
+    relatedServices: z.array(z.object({ href: z.string().regex(/^\/[a-z0-9/-]+\/$/), label: z.string().min(1) }).strict()).min(1),
+
     // --- taxonomía ---
     categoria: z.enum([
       'especificacion',

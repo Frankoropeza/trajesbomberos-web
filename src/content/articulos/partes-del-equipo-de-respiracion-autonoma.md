@@ -13,6 +13,7 @@ meta:
   - "PASS e indicadores"
 resumen: "Partes del equipo de respiración autónoma: máscara, regulador, reductor, manómetro, alarma, arnés, cilindro, válvula y PASS; función e inspección de cada componente."
 ancla: "Partes del equipo de respiración autónoma"
+relatedServices: [{"href": "/equipo-de-respiracion-autonoma/mascaras-y-reguladores-era/", "label": "Máscaras y reguladores para ERA"}]
 categoria: "equipo"
 fecha: 2026-09-29
 autor: "Equipo técnico LORICA"

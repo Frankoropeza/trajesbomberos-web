@@ -2,9 +2,9 @@
 // Footer en seis zonas: CTA, catálogo, empresa y soporte, normas, legales y
 // acento. Las rutas internas se validan antes de renderizar; BaseLayout emite
 // el JSON-LD, por lo que este componente no añade datos estructurados.
-import { CONTACT, EMPRESA, FOOTER, MARCA, SITE, WA_MESSAGES, type FooterColumn, type FooterLink, DIRECCION } from '@config/site';
+import { CONTACT, EMPRESA, FOOTER, SOCIAL, MARCA, SITE, WA_MESSAGES, type FooterColumn, type FooterLink, DIRECCION } from '@config/site';
 import { rutaExiste } from '@lib/rutas';
-import { waUrl } from '@lib/wa';
+import { waUrl, telUrl } from '@lib/wa';
 
 interface FooterCta {
   title: string;
@@ -34,12 +34,13 @@ const columnasValidas = (columns: readonly FooterColumn[]): { title: string; lin
   .filter((column) => column.links.length > 0);
 const catalogo = columnasValidas(FOOTER.catalogo);
 const soporte = columnasValidas(FOOTER.soporte);
-const legales = FOOTER.legales.filter(rutaValida);
+const { legales: LEGAL } = FOOTER;
+const legales = LEGAL.filter(rutaValida);
 const secondary = cta?.secondary && rutaExiste(cta.secondary.href) ? cta.secondary : undefined;
 ---
 <footer class="site-footer">
   <!-- Zona 1 · CTA -->
-  {showCta && <section class="fcta" aria-label="Cotización de trajes para bomberos">
+  {showCta && <section class="fcta footer__cta" aria-label="Cotización de trajes para bomberos">
     <div class="container fcta__inner">
       <ul class="fcta__commitments" aria-label="Compromisos de compra">
         {[MARCA.experienciaCorta, 'Ficha técnica por partida', 'Factura CFDI 4.0', 'Envío a los 32 estados'].map((item) => <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg>{item}</li>)}
@@ -51,7 +52,7 @@ const secondary = cta?.secondary && rutaExiste(cta.secondary.href) ? cta.seconda
       <div class="fcta__actions">
         <a class="fcta__wa" href={waUrl(WA_MESSAGES.cotizar)} target="_blank" rel="noopener nofollow">Cotizar trajes por WhatsApp</a>
         {secondary && <a class="fcta__secondary" href={secondary.href}>{secondary.label}</a>}
-        <a class="fcta__tel" href={`tel:${CONTACT.telefonoHref}`}>{CONTACT.telefono}</a>
+        <a class="fcta__tel" href={telUrl()}>{CONTACT.telefono}</a>
       </div>
     </div>
   </section>}
@@ -80,15 +81,16 @@ const secondary = cta?.secondary && rutaExiste(cta.secondary.href) ? cta.seconda
         <p class="fbrand__name"><img src="/images/marca/lorica-icono-neg.svg" width="34" height="40" alt="" /><span class="fbrand__lockup"><img src="/images/marca/lorica-wordmark-neg.svg" width="160" height="22" alt={SITE.name} /><span>Trajes para bomberos</span></span></p>
         <p class="fbrand__positioning">{CONTACT.posicionamiento}</p>
         <p class="fbrand__copy">{MARCA.nombre} equipa a bomberos desde hace {MARCA.experiencia}: trajes con ficha técnica, factura CFDI 4.0, sin compra mínima y entrega en {MARCA.cobertura}.</p>
+        {SOCIAL.length > 0 && <nav aria-label="Redes sociales">{SOCIAL.map(red => <a href={red.url} rel="noopener nofollow">{red.nombre}</a>)}</nav>}
         <dl class="fnap">
-          <div class="fnap__dir"><dt>Dirección</dt><dd><a href={DIRECCION.mapsUrl} target="_blank" rel="noopener">{DIRECCION.linea1}<br />{DIRECCION.linea2}</a></dd></div>
-          <div><dt>Teléfono</dt><dd><a href={`tel:${CONTACT.telefonoHref}`}>{CONTACT.telefono}</a></dd></div>
+          <div class="fnap__dir"><dt>Dirección</dt><dd><a href={DIRECCION.mapsUrl} target="_blank" rel="noopener external">{DIRECCION.linea1}<br />{DIRECCION.linea2}</a></dd></div>
+          <div><dt>Teléfono</dt><dd><a href={telUrl()}>{CONTACT.telefono}</a></dd></div>
           <div><dt>WhatsApp</dt><dd><a href={waUrl(WA_MESSAGES.cotizar)} target="_blank" rel="noopener nofollow">Cotizar trajes por WhatsApp</a></dd></div>
           <div><dt>Correo</dt><dd><a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a></dd></div>
-          <div><dt>Horario</dt><dd>{CONTACT.horario}</dd></div>
+          <div><dt class="footer__schedule">Horario</dt><dd>{CONTACT.horario}</dd></div>
           <div><dt>Cobertura</dt><dd>{CONTACT.cobertura}</dd></div>
         </dl>
-        <div class="fbrand__actions"><a class="fbrand__wa" href={waUrl(WA_MESSAGES.cotizar)} target="_blank" rel="noopener nofollow">Cotizar trajes por WhatsApp</a><a class="fbrand__call" href={`tel:${CONTACT.telefonoHref}`}>Llamar {CONTACT.telefono}</a></div>
+        <div class="fbrand__actions"><a class="fbrand__wa" href={waUrl(WA_MESSAGES.cotizar)} target="_blank" rel="noopener nofollow">Cotizar trajes por WhatsApp</a><a class="fbrand__call" href={telUrl()}>Llamar {CONTACT.telefono}</a></div>
       </div>
       <div class="fgrid fgrid--support">
         {soporte.map((column) => (
@@ -112,7 +114,7 @@ const secondary = cta?.secondary && rutaExiste(cta.secondary.href) ? cta.seconda
   </section>
 
   <!-- Zona 5 · Legales -->
-  <div class="fbottom">
+  <div class="fbottom footer__bottom">
     <div class="container fbottom__inner">
       <p>© {year} {EMPRESA.razonSocial ?? SITE.legalName}. Todos los derechos reservados. <span aria-hidden="true">·</span> Presencia en los 32 estados de México</p>
       <nav aria-label="Enlaces legales">{legales.map((link) => <a href={link.href}>{link.label}</a>)}</nav>
@@ -129,7 +131,7 @@ const secondary = cta?.secondary && rutaExiste(cta.secondary.href) ? cta.seconda
   }
 </script>
 
-<style>
+<style is:global>
   .site-footer {
     background: var(--color-ink);
     color: #a8aeb6;
@@ -145,8 +147,8 @@ const secondary = cta?.secondary && rutaExiste(cta.secondary.href) ? cta.seconda
     grid-template-columns: minmax(0, 1fr) auto;
     grid-template-areas: "text actions" "commit actions";
     align-items: center;
-    gap: clamp(1.2rem, 3vw, 2.5rem);
-    padding-block: clamp(1.25rem, 2.3vw, 1.85rem);
+    gap: var(--space-fluid-19-40);
+    padding-block: var(--space-fluid-20-30);
   }
 
   .fcta__commitments {
@@ -157,7 +159,7 @@ const secondary = cta?.secondary && rutaExiste(cta.secondary.href) ? cta.seconda
     margin: 0;
     padding: 0;
     list-style: none;
-    font-size: .78rem;
+    font-size: .875rem;
     font-weight: 700;
   }
 
@@ -177,7 +179,7 @@ const secondary = cta?.secondary && rutaExiste(cta.secondary.href) ? cta.seconda
 
   .fcta__title {
     margin: 0 0 .18rem;
-    font-size: clamp(1.1rem, 1.7vw, 1.45rem);
+    font-size: var(--text-fluid-18-23);
     font-weight: 800;
     letter-spacing: var(--tracking-tight);
   }
@@ -205,7 +207,7 @@ const secondary = cta?.secondary && rutaExiste(cta.secondary.href) ? cta.seconda
     min-height: 44px;
     padding: .65rem 1rem;
     border-radius: var(--radius);
-    font-size: .84rem;
+    font-size: .875rem;
     font-weight: 800;
     text-decoration: none;
   }
@@ -224,7 +226,7 @@ const secondary = cta?.secondary && rutaExiste(cta.secondary.href) ? cta.seconda
     border: 1px solid rgb(255 255 255 / .8);
     border-radius: var(--radius);
     color: var(--color-white);
-    font-size: .84rem;
+    font-size: .875rem;
     font-weight: 800;
     text-decoration: none;
   }
@@ -241,7 +243,7 @@ const secondary = cta?.secondary && rutaExiste(cta.secondary.href) ? cta.seconda
 
   .fcatalog,
   .fsupport {
-    padding-block: clamp(2.2rem, 4vw, 3.6rem);
+    padding-block: var(--space-fluid-35-58);
   }
 
   .ffloor-label {
@@ -250,7 +252,7 @@ const secondary = cta?.secondary && rutaExiste(cta.secondary.href) ? cta.seconda
     gap: .8rem;
     margin: 0 0 1.35rem;
     color: #d2d7dd;
-    font-size: .75rem;
+    font-size: .875rem;
     font-weight: 800;
     letter-spacing: var(--tracking-wide);
     text-transform: uppercase;
@@ -266,7 +268,7 @@ const secondary = cta?.secondary && rutaExiste(cta.secondary.href) ? cta.seconda
 
   .fgrid {
     display: grid;
-    gap: clamp(1.25rem, 2.2vw, 2.25rem);
+    gap: var(--space-fluid-20-36);
   }
 
   .fgrid--catalog {
@@ -281,7 +283,7 @@ const secondary = cta?.secondary && rutaExiste(cta.secondary.href) ? cta.seconda
   .fsupport__grid {
     display: grid;
     grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
-    gap: clamp(2rem, 5vw, 4.5rem);
+    gap: var(--space-fluid-32-72);
   }
 
   .fgrid--support {
@@ -309,7 +311,7 @@ const secondary = cta?.secondary && rutaExiste(cta.secondary.href) ? cta.seconda
 
   .fcol__title {
     display: block;
-    font-size: 0.75rem;
+    font-size: .875rem;
     font-weight: 800;
     letter-spacing: var(--tracking-wide);
     text-transform: uppercase;
@@ -326,7 +328,7 @@ const secondary = cta?.secondary && rutaExiste(cta.secondary.href) ? cta.seconda
   .fcol a {
     display: block;
     color: #a8aeb6;
-    font-size: .86rem;
+    font-size: .875rem;
     line-height: 1.4;
     text-decoration: none;
   }
@@ -361,7 +363,7 @@ const secondary = cta?.secondary && rutaExiste(cta.secondary.href) ? cta.seconda
 
   .fbrand__lockup span {
     color: #d2d7dd;
-    font-size: .75rem;
+    font-size: .875rem;
     font-weight: 600;
     letter-spacing: .13em;
     text-transform: uppercase;
@@ -370,14 +372,14 @@ const secondary = cta?.secondary && rutaExiste(cta.secondary.href) ? cta.seconda
   .fbrand__positioning {
     margin: 0 0 .7rem;
     color: #d2d7dd;
-    font-size: .82rem;
+    font-size: .875rem;
     font-weight: 700;
   }
 
   .fbrand__copy {
     max-width: 47ch;
     margin: 0 0 1.25rem;
-    font-size: .86rem;
+    font-size: .875rem;
     line-height: 1.5;
   }
 
@@ -395,7 +397,7 @@ const secondary = cta?.secondary && rutaExiste(cta.secondary.href) ? cta.seconda
   .fnap dt {
     margin-bottom: .1rem;
     color: #9aa1ab;
-    font-size: .75rem;
+    font-size: .875rem;
     font-weight: 800;
     letter-spacing: var(--tracking-wide);
     text-transform: uppercase;
@@ -404,7 +406,7 @@ const secondary = cta?.secondary && rutaExiste(cta.secondary.href) ? cta.seconda
   .fnap dd {
     margin: 0;
     color: #d2d7dd;
-    font-size: .82rem;
+    font-size: .875rem;
   }
 
   .fnap a {
@@ -450,14 +452,14 @@ const secondary = cta?.secondary && rutaExiste(cta.secondary.href) ? cta.seconda
     border: 1px solid rgb(255 255 255 / .2);
     border-radius: var(--radius);
     color: #d2d7dd;
-    font-size: .75rem;
+    font-size: .875rem;
     font-weight: 700;
   }
 
   .fnote p {
     margin: 0;
     color: #8a9099;
-    font-size: .76rem;
+    font-size: .875rem;
     line-height: 1.55;
   }
 
@@ -482,7 +484,7 @@ const secondary = cta?.secondary && rutaExiste(cta.secondary.href) ? cta.seconda
   .fbottom nav {
     margin: 0;
     color: #7d848c;
-    font-size: .76rem;
+    font-size: .875rem;
   }
 
   .fbottom nav {
@@ -604,4 +606,5 @@ const secondary = cta?.secondary && rutaExiste(cta.secondary.href) ? cta.seconda
       flex-direction: column;
     }
   }
+  .footer__bottom { padding-bottom: 5.75rem; }
 </style>

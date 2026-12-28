@@ -13,6 +13,7 @@ meta:
   - "Cuidado del aluminizado"
 resumen: "Traje aluminizado de aproximación o de entrada: diferencia de riesgo, construcción, piezas, límites y datos publicados del Romak Fire Mark One MPX-8."
 ancla: "Traje aluminizado"
+relatedServices: [{"href": "/trajes/aproximacion/", "label": "Traje aluminizado de aproximación para calor radiante"}]
 categoria: "comparativas"
 familia: "aproximacion"
 fecha: 2026-09-29

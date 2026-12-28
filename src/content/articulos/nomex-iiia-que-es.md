@@ -7,6 +7,7 @@ descRight:
   - "En bomberos se usa en ropa de estación, brigada y componentes de equipo, pero no todos los usos exigen la misma construcción."
 meta: ["Meta-aramida", "Mezcla 93/5/2", "Fibra inherente", "Cuidado de prenda"]
 resumen: "Qué es Nomex IIIA, cómo se diferencia de PBI, Kevlar y algodón ignífugo, y qué revisar al elegir una prenda para bomberos o brigada."
+relatedServices: [{"href": "/trajes/estructural/", "label": "Traje de bombero estructural para ataque interior"}]
 categoria: "especificacion"
 productos:
   - "/trajes/estructural/"

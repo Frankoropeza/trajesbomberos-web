@@ -8,6 +8,7 @@ descRight:
   - "La talla se prueba con el calcetín de trabajo y considerando el volumen de la plantilla, no sólo con la equivalencia marcada en una caja."
 meta: ["Bota de hule", "Bota de piel", "Talla mexicana", "Suela y puntera"]
 resumen: "Cómo elegir botas de bombero: diferencias entre hule y piel, talla mexicana, suela, puntera y datos que deben venir en la cotización."
+relatedServices: [{"href": "/botas/", "label": "Botas de bombero estructurales, forestales y de brigada"}]
 categoria: "especificacion"
 productos:
   - "/botas/"

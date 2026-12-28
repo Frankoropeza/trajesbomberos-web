@@ -13,6 +13,7 @@ meta:
   - "Ficha por partida"
 resumen: "De qué está hecho un traje de bombero: capas, materiales declarados de modelos estructurales y cómo pedir un composite verificable en cotización."
 ancla: "Materiales traje de bombero"
+relatedServices: [{"href": "/trajes/estructural/modelos/skold-hero-nomex/", "label": "Traje de bombero estructural Sköld Hero Nomex IIIA"}]
 categoria: "especificacion"
 familia: "estructural"
 fecha: 2026-09-29

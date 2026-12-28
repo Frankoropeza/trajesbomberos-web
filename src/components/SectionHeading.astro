@@ -9,18 +9,23 @@ import { duoPagina } from '@lib/titulos/paginas';
 interface Props {
   eyebrow: string;
   title: string;
+  titleAccent?: string;
+  principal?: boolean;
   description?: string;
   duo?: string[];
   clave?: string;
   dark?: boolean;
 }
-const { eyebrow, title, description, clave, dark = false } = Astro.props;
+const { eyebrow, title, titleAccent, principal, description, clave, dark = false } = Astro.props;
 const duo = Astro.props.duo ?? (clave ? duoPagina(Astro.url.pathname, clave) : undefined);
 ---
-<div class:list={['sec-heading', { 'sec-heading--dark': dark, 'sec-heading--duo': !!duo }]} data-clave={clave}>
+{principal ? <div class="sec-heading--dark">
+  {eyebrow && <p class="eyebrow sec-heading__eyebrow">{eyebrow}</p>}
+  <h1>{title}{titleAccent && <> <span>{titleAccent}</span></>}</h1>
+</div> : <div class:list={['sec-heading', { 'sec-heading--dark': dark, 'sec-heading--duo': !!duo }]} data-clave={clave}>
   <div class="sec-heading__main">
     <p class="eyebrow sec-heading__eyebrow">{eyebrow}</p>
-    <h2>{title}</h2>
+    <h2>{title}{titleAccent && <> <span>{titleAccent}</span></>}</h2>
     {description && !duo && <p class="sec-heading__desc">{description}</p>}
   </div>
   {duo && (
@@ -28,14 +33,17 @@ const duo = Astro.props.duo ?? (clave ? duoPagina(Astro.url.pathname, clave) : u
       {duo.map((p) => <p set:html={p} />)}
     </div>
   )}
-</div>
+</div>}
 
 <style>
-  .sec-heading { margin-bottom: clamp(2rem, 3.5vw, 3.2rem); }
+  h1 { font-size: var(--fs-h1); margin: 0 0 1.1rem; text-wrap: balance; }
+  .sec-heading--dark h1 span, .sec-heading--dark h2 span { color: var(--color-accent); }
+
+  .sec-heading { margin-bottom: var(--space-fluid-32-51); }
   .sec-heading--duo {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
-    gap: clamp(2rem, 5vw, 5rem);
+    gap: var(--space-fluid-32-80);
     align-items: start;
   }
   h2 { font-size: var(--fs-h2); margin: 0 0 0.7rem; text-wrap: balance; }

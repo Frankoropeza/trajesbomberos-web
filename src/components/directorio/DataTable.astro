@@ -1,4 +1,5 @@
 ---
+import { relExterno } from '@lib/enlaces-externos';
 // DataTable: tabla de datos del directorio (cabecera tinta con filete
 // rojo, filas con borde gris). La primera celda de cada fila es <th>.
 // Celdas: texto o { text, href, ext? } (ext: enlace externo en otra pestaña, nofollow). Columnas numéricas alineadas a la
@@ -18,7 +19,7 @@ const cls = (c: Col) => [c.num && 'num', c.hideMobile && 'hm', c.accent && 'acc'
         {rows.map((r) => (
           <tr>
             {r.map((cell, i) => {
-              const content = typeof cell === 'object' ? (cell.ext ? <a href={cell.href} target="_blank" rel="noopener nofollow">{cell.text}</a> : <a href={cell.href}>{cell.text}</a>) : cell;
+              const content = typeof cell === 'object' ? (cell.ext ? <a href={cell.href} target="_blank" rel={relExterno(cell.href)}>{cell.text}</a> : <a href={cell.href}>{cell.text}</a>) : cell;
               return i === 0 && !cols[0].num
                 ? <th scope="row" class={cls(cols[i])}>{content}</th>
                 : <td class={cls(cols[i])}>{content}</td>;
@@ -54,7 +55,7 @@ const cls = (c: Col) => [c.num && 'num', c.hideMobile && 'hm', c.accent && 'acc'
     padding: 0.6rem 1.1rem;
     background: var(--color-light);
     color: var(--color-gray);
-    font-size: 0.75rem;
+    font-size: .875rem;
     font-weight: 800;
     letter-spacing: 0.06em;
     text-transform: uppercase;
@@ -70,7 +71,7 @@ const cls = (c: Col) => [c.num && 'num', c.hideMobile && 'hm', c.accent && 'acc'
   }
   tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
   tbody th { font-weight: 700; color: var(--color-dark); }
-  tbody a { color: var(--color-dark); font-weight: 700; text-decoration: none; }
+  tbody a { display: inline-block; min-height: 24px; line-height: 1.5; color: var(--color-dark); font-weight: 700; text-decoration: none; }
   @media (hover: hover) { tbody a:hover { color: var(--color-primary); text-decoration: underline; text-underline-offset: 3px; } }
   .dt th.num, .dt td.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
   .dt td.num { font-weight: 700; color: var(--color-dark); }

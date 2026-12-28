@@ -13,6 +13,7 @@ meta:
   - "Descontaminación"
 resumen: "Niveles de protección Hazmat A, B, C y D: qué cubre cada uno, qué respiración corresponde, cómo integrar traje encapsulado, botas y guantes químicos."
 ancla: "Niveles de protección Hazmat"
+relatedServices: [{"href": "/trajes/hazmat/", "label": "Traje Hazmat para materiales peligrosos"}]
 categoria: "comparativas"
 familia: "hazmat"
 fecha: 2026-09-29

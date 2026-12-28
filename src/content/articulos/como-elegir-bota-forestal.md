@@ -13,6 +13,7 @@ meta:
   - "NFPA 1950"
 resumen: "Cómo elegir bota forestal: piel, agujetas, caña alta, suela de tacos, talla en pendiente, domado y cuidado. Lo que necesita saber tu brigada antes de comprar."
 ancla: "Cómo elegir bota forestal"
+relatedServices: [{"href": "/botas/bota-forestal/", "label": "Bota forestal para bombero y brigadista de línea de fuego"}]
 categoria: "equipo"
 familia: "forestal"
 fecha: 2026-10-05

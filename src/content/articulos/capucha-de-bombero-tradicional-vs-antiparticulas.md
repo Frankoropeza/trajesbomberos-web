@@ -7,6 +7,7 @@ descRight: ["Nomex, apertura facial, capas y babero se comparan por modelo.", "L
 meta: ["Nomex y capas", "Apertura facial", "ERA y casco", "Lavado controlado"]
 resumen: "Capucha de bombero o monja de bombero: compara construcción tradicional y barrera de partículas, modelos PAC II, CAP1005 y FPEN, interfaz, lavado y retiro."
 ancla: "Capucha de bombero"
+relatedServices: [{"href": "/capuchas/", "label": "Monja para bombero y capuchas de protección"}]
 categoria: "equipo"
 fecha: 2026-09-29
 autor: "Equipo técnico LORICA"

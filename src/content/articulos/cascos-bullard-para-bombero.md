@@ -9,6 +9,7 @@ descRight:
 meta: ["Tres modelos Bullard", "Uso forestal y estructural", "Interfaz con ERA", "Inspección por condición"]
 resumen: "Casco Bullard: compara FH911H forestal, LTX estructural y UST LW estilo Nueva York por material, norma declarada, peso, accesorios, compatibilidad e inspección."
 ancla: "Casco Bullard"
+relatedServices: [{"href": "/cascos/bullard-ust-lw/", "label": "Casco Bullard UST LW ultraligero con ReTrack"}]
 categoria: "equipo"
 fecha: 2026-09-29
 autor: "Equipo técnico LORICA"

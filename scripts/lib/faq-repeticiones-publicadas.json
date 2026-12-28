@@ -1,0 +1,145 @@
+{
+  "preguntas": {
+    "¿Qué información necesito para consultar este modelo?": [
+      "accesorios/bullard-qxt-pro/index.html",
+      "accesorios/bullard-txs/index.html",
+      "accesorios/streamlight-fire-vulcan-led/index.html",
+      "accesorios/streamlight-survivor-x/index.html",
+      "accesorios/streamlight-vantage-180-x/index.html",
+      "botas/haix-airpower-xr1-pro/index.html",
+      "cascos/bullard-ust-lowrider/index.html",
+      "cascos/petzl-strato/index.html",
+      "cascos/petzl-vertex/index.html",
+      "guantes/veridian-fire-armor/index.html",
+      "guantes/veridian-fire-hog/index.html",
+      "guantes/veridian-fire-knight/index.html",
+      "herramientas/indian-mochila-forestal/index.html",
+      "mangueras-y-accesorios/elkhart-brass-select-o-matic-xd/index.html",
+      "mangueras-y-accesorios/task-force-tips-g-force/index.html",
+      "mangueras-y-accesorios/task-force-tips-metro-1/index.html",
+      "mangueras-y-accesorios/task-force-tips-metro-2/index.html",
+      "rescate/petzl-amd/index.html",
+      "rescate/petzl-axis-11-mm/index.html",
+      "rescate/petzl-ok/index.html",
+      "rescate/petzl-oxan/index.html",
+      "trajes/estructural/modelos/msa-globe-classix/index.html",
+      "trajes/estructural/modelos/msa-globe-g-xtreme-3-0/index.html",
+      "trajes/extricacion/modelos/fire-dex-tecgen51/index.html"
+    ],
+    "¿La cámara térmica ve a través de las paredes?": [
+      "accesorios/camara-termica/index.html",
+      "blog/camara-termica-para-bomberos-como-elegir/index.html"
+    ],
+    "¿Qué diferencia hay entre un traje de brigadista y uno estructural?": [
+      "blog/checklist-equipo-brigada-contra-incendio/index.html",
+      "blog/como-leer-la-etiqueta-traje-de-bombero/index.html",
+      "blog/licitacion-trajes-bomberos-expediente/index.html",
+      "blog/nfpa-1970-que-cambio/index.html",
+      "blog/tpp-y-thl-traje-estructural/index.html",
+      "blog/traje-aluminizado-aproximacion-vs-entrada/index.html",
+      "blog/vida-util-traje-bombero-nfpa-1850/index.html",
+      "index.html"
+    ],
+    "¿Qué son TPP y THL, y por qué importan?": [
+      "blog/como-elegir-traje-para-bomberos/index.html",
+      "blog/licitacion-trajes-bomberos-expediente/index.html",
+      "blog/traje-estructural-o-brigadista/index.html",
+      "index.html"
+    ],
+    "¿Cuánto dura un traje estructural?": [
+      "blog/como-elegir-traje-para-bomberos/index.html",
+      "blog/traje-estructural-o-brigadista/index.html",
+      "index.html"
+    ],
+    "¿Qué diferencia hay entre pitón, chiflón y boquilla?": [
+      "blog/tipos-de-piton-contra-incendio/index.html",
+      "mangueras-y-accesorios/piton-boquilla/index.html"
+    ],
+    "¿Cuántas estaciones de bomberos hay en Aguascalientes y dónde están?": [
+      "estaciones-de-bomberos/aguascalientes/aguascalientes/index.html",
+      "estaciones-de-bomberos/aguascalientes/index.html"
+    ],
+    "¿Cómo compra equipo una corporación de bomberos en Aguascalientes?": [
+      "estaciones-de-bomberos/aguascalientes/aguascalientes/index.html",
+      "estaciones-de-bomberos/aguascalientes/index.html"
+    ],
+    "¿Qué dice la ley sobre brigadas y simulacros?": [
+      "estaciones-de-bomberos/aguascalientes/ley-de-proteccion-civil/index.html",
+      "estaciones-de-bomberos/sonora/ley-de-proteccion-civil/index.html"
+    ],
+    "¿Qué pide la ley sobre brigadas y simulacros?": [
+      "estaciones-de-bomberos/baja-california/ley-de-proteccion-civil/index.html",
+      "estaciones-de-bomberos/jalisco/ley-de-proteccion-civil/index.html",
+      "estaciones-de-bomberos/tamaulipas/ley-de-proteccion-civil/index.html"
+    ],
+    "¿Cómo compra equipo una corporación de bomberos en Chihuahua?": [
+      "estaciones-de-bomberos/chihuahua/chihuahua/index.html",
+      "estaciones-de-bomberos/chihuahua/index.html"
+    ],
+    "¿Cuántas estaciones de bomberos hay en Colima y dónde están?": [
+      "estaciones-de-bomberos/colima/colima/index.html",
+      "estaciones-de-bomberos/colima/index.html"
+    ],
+    "¿Cuántas estaciones de bomberos hay en Durango y dónde están?": [
+      "estaciones-de-bomberos/durango/durango/index.html",
+      "estaciones-de-bomberos/durango/index.html"
+    ],
+    "¿Qué pide la ley sobre unidades internas y simulacros?": [
+      "estaciones-de-bomberos/guanajuato/ley-de-proteccion-civil/index.html",
+      "estaciones-de-bomberos/tlaxcala/ley-de-proteccion-civil/index.html"
+    ],
+    "¿Cómo compra equipo una corporación de bomberos en Puebla?": [
+      "estaciones-de-bomberos/puebla/index.html",
+      "estaciones-de-bomberos/puebla/puebla/index.html"
+    ],
+    "¿Cuántas estaciones de bomberos hay en Veracruz y dónde están?": [
+      "estaciones-de-bomberos/veracruz/index.html",
+      "estaciones-de-bomberos/veracruz/veracruz/index.html"
+    ],
+    "¿Cómo compra equipo una corporación de bomberos en Veracruz?": [
+      "estaciones-de-bomberos/veracruz/index.html",
+      "estaciones-de-bomberos/veracruz/veracruz/index.html"
+    ],
+    "¿Cuántas estaciones de bomberos hay en Zacatecas y dónde están?": [
+      "estaciones-de-bomberos/zacatecas/index.html",
+      "estaciones-de-bomberos/zacatecas/zacatecas/index.html"
+    ]
+  },
+  "respuestas": {
+    "No.": [
+      "blog/botas-de-bombero-modelos-comparados/index.html",
+      "blog/capucha-de-bombero-tradicional-vs-antiparticulas/index.html",
+      "blog/capucha-de-bombero-tradicional-vs-antiparticulas/index.html"
+    ],
+    "El alcance de protección. El estructural lleva tres capas obligatorias (exterior, barrera de humedad y barrera térmica) y está pensado para ataque interior en edificaciones. El de brigadista está pensado para fuego incipiente en industria. Se parecen a la vista y cuestan muy distinto. Te decimos cuál corresponde a tu operación antes de cotizar.": [
+      "blog/checklist-equipo-brigada-contra-incendio/index.html",
+      "blog/como-leer-la-etiqueta-traje-de-bombero/index.html",
+      "blog/licitacion-trajes-bomberos-expediente/index.html",
+      "blog/nfpa-1970-que-cambio/index.html",
+      "blog/tpp-y-thl-traje-estructural/index.html",
+      "blog/traje-aluminizado-aproximacion-vs-entrada/index.html",
+      "blog/vida-util-traje-bombero-nfpa-1850/index.html",
+      "index.html"
+    ],
+    "TPP mide la protección térmica y THL la capacidad de disipar calor del cuerpo. Los mínimos de referencia NFPA son TPP 35 y THL 205. Buscar el TPP más alto posible es un error: si el THL queda bajo, aumenta el estrés térmico de quien trabaja dentro del traje. Por eso conviene fijar ambos valores en el pliego, medidos sobre el mismo composite.": [
+      "blog/como-elegir-traje-para-bomberos/index.html",
+      "blog/licitacion-trajes-bomberos-expediente/index.html",
+      "blog/traje-estructural-o-brigadista/index.html",
+      "index.html"
+    ],
+    "Bajo NFPA 1850, el retiro es a los 10 años desde la fecha de fabricación, incluso si el traje nunca se usó. Además requiere inspección avanzada anual y dos lavados avanzados por año. Revisa siempre la fecha de fabricación en la etiqueta antes de aceptar un pedido.": [
+      "blog/como-elegir-traje-para-bomberos/index.html",
+      "blog/traje-estructural-o-brigadista/index.html",
+      "index.html"
+    ],
+    "En amarillo, según su ficha.": [
+      "cascos/skold-viking/index.html",
+      "trajes/estructural/modelos/skold-hero-nomex/index.html"
+    ],
+    "No se publica una norma específica para esta herramienta. La cotización se basa en la especificación del fabricante.": [
+      "herramientas/mcleod/index.html",
+      "herramientas/pulaski/index.html",
+      "herramientas/rastrillo-forestal/index.html"
+    ]
+  }
+}

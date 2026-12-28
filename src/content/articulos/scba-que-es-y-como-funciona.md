@@ -13,6 +13,7 @@ meta:
   - "Control de aire"
 resumen: "SCBA o equipo de aire autónomo: qué significa, cómo funciona el circuito abierto, sus componentes, autonomía nominal, ERA de combate, industrial y de escape."
 ancla: "SCBA y equipo de aire autónomo"
+relatedServices: [{"href": "/equipo-de-respiracion-autonoma/", "label": "Equipo de respiración autónoma para bomberos y brigadas"}]
 categoria: "equipo"
 fecha: 2026-09-29
 autor: "Equipo técnico LORICA"

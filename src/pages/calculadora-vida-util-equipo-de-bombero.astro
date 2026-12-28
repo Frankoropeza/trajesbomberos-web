@@ -1,4 +1,5 @@
 ---
+import FAQWithContact from '@components/FAQWithContact.astro';
 import PageLayout from '@layouts/PageLayout.astro';
 import SectionHeading from '@components/SectionHeading.astro';
 
@@ -22,6 +23,9 @@ const citations = [
   },
 ];
 const faqs = [
+  { q: '¿Dónde se guardan los datos que escribo en la bitácora?', a: 'Los datos se manejan en tu navegador. Puedes exportar el resultado para integrarlo al control de tu corporación.' },
+  { q: '¿Cómo registro una pieza distinta de las seis iniciales?', a: 'Usa «Agregar pieza del equipo», selecciona «Otra pieza» y escribe el nombre que debe aparecer en la bitácora.' },
+  { q: '¿Qué identificador puedo poner al registro del equipo?', a: 'El campo opcional «Elemento / número económico» permite identificar el registro antes de imprimirlo o exportarlo.' },
   { q: '¿La fecha de retiro se cuenta desde la compra?', a: 'No. La herramienta cuenta diez años desde el mes de fabricación indicado en la etiqueta de cada pieza.' },
   { q: '¿Una pieza puede retirarse antes de los diez años?', a: 'Sí. Daño, contaminación, una reparación no autorizada o una inspección fallida pueden exigir retiro o evaluación antes.' },
   { q: '¿Qué pasa si no tengo la fecha de fabricación?', a: 'No inventes una fecha. Separa la pieza hasta localizar la etiqueta, el expediente de compra o la documentación del fabricante.' },
@@ -68,7 +72,7 @@ const faqs = [
           <input id="equipment-reference" name="equipment-reference" type="text" maxlength="120" autocomplete="off" />
         </div>
         <p id="calculator-summary" class="calculator__summary" aria-live="polite">Ingresa la fecha de fabricación de cada pieza para obtener el resumen.</p>
-        <div class="calculator__table-wrap" tabindex="0">
+        <div class="calculator__table-wrap" tabindex="0" role="region" aria-label="Bitácora por pieza">
           <table class="calculator__table">
             <thead>
               <tr>
@@ -154,7 +158,7 @@ const faqs = [
 
       <section class="block" id="reglas">
         <SectionHeading eyebrow="Referencia rápida" title="Reglas que usa el cálculo" description="Estas frecuencias organizan el control. No sustituyen la evaluación de condición ni la instrucción del fabricante." />
-        <div class="rules-table-wrap" tabindex="0">
+        <div class="rules-table-wrap" tabindex="0" role="region" aria-label="Reglas de la calculadora">
           <table class="rules-table">
             <thead><tr><th scope="col">Regla</th><th scope="col">Frecuencia</th><th scope="col">Fuente</th></tr></thead>
             <tbody>
@@ -189,21 +193,14 @@ const faqs = [
 
       <section class="block" id="preguntas">
         <SectionHeading eyebrow="Preguntas frecuentes" title="Dudas sobre el retiro y la bitácora" description="La herramienta ordena fechas. La decisión de servicio exige revisar cada pieza y su historial." />
-        <div class="calculator-faq">
-          {faqs.map((faq, index) => (
-            <details open={index === 0}>
-              <summary>{faq.q}</summary>
-              <p>{faq.a}</p>
-            </details>
-          ))}
-        </div>
+        <FAQWithContact items={faqs} asunto="Bitácora del equipo de bombero" />
       </section>
 
       <section class="calculator-sources" aria-labelledby="fuentes-title">
         <p class="calculator__byline">{publicationLine}</p>
         <h2 id="fuentes-title">Fuentes</h2>
         <ul>
-          <li><strong>Fuente:</strong> <a href="https://www.nfpa.org/codes-and-standards/nfpa-1851-standard-development/1851">NFPA 1851, edición 2020</a>. Define el retiro a diez años, la inspección avanzada y la limpieza avanzada que utiliza el cálculo.</li>
+          <li><strong>Fuente:</strong> <a rel="noopener external" href="https://www.nfpa.org/codes-and-standards/nfpa-1851-standard-development/1851">NFPA 1851, edición 2020</a>. Define el retiro a diez años, la inspección avanzada y la limpieza avanzada que utiliza el cálculo.</li>
           <li><strong>Fuente:</strong> NFPA 1850, consolidación vigente. Integra el marco de selección, cuidado y mantenimiento del equipo de protección personal.</li>
           <li><strong>Fuente:</strong> etiqueta de cada pieza. La fecha de fabricación se lee en la etiqueta de chaquetón, pantalonera y demás componentes; no se infiere de la fecha de compra.</li>
         </ul>
@@ -305,13 +302,17 @@ const faqs = [
     });
     updateOtherField(row);
   };
+  const plantilla = rows?.querySelector('tr')?.cloneNode(true) as HTMLTableRowElement | undefined;
   const addRow = () => {
-    if (!rows) return;
+    if (!rows || !plantilla) return;
     rowNumber += 1;
-    const row = document.createElement('tr');
-    row.className = 'calculator__row';
+    const row = plantilla.cloneNode(true) as HTMLTableRowElement;
     row.dataset.row = String(rowNumber);
-    row.innerHTML = `<td data-label="Pieza"><label class="sr-only" for="piece-${rowNumber}">Pieza</label><select id="piece-${rowNumber}" class="piece-type" name="piece-type"><option>Chaquetón</option><option>Pantalonera</option><option>Capucha</option><option>Guantes</option><option>Botas</option><option>Casco</option><option value="Otra pieza">Otra pieza</option></select><label class="sr-only" for="piece-other-${rowNumber}">Nombre de otra pieza</label><input id="piece-other-${rowNumber}" class="piece-other" name="piece-other" type="text" maxlength="80" hidden /></td><td data-label="Fecha de fabricación"><label class="sr-only" for="manufactured-${rowNumber}">Fecha de fabricación</label><input id="manufactured-${rowNumber}" class="manufactured-at" name="manufactured-at" type="month" /></td><td data-label="Última inspección avanzada"><label class="sr-only" for="inspection-${rowNumber}">Última inspección avanzada</label><input id="inspection-${rowNumber}" class="inspection-at" name="inspection-at" type="month" /></td><td data-label="Última limpieza avanzada"><label class="sr-only" for="cleaning-${rowNumber}">Última limpieza avanzada</label><input id="cleaning-${rowNumber}" class="cleaning-at" name="cleaning-at" type="month" /></td><td class="calculator__result" data-label="Resultado"><span class="result-empty">Ingresa fabricación</span></td><td class="calculator__remove" data-label="Acción"><button class="button-text remove-piece" type="button" aria-label="Quitar pieza">Quitar</button></td>`;
+    row.querySelectorAll<HTMLElement>('[id], label[for]').forEach(element => {
+      const attr = element.hasAttribute('id') ? 'id' : 'for';
+      element.setAttribute(attr, element.getAttribute(attr)!.replace(/-\d+$/, '-' + rowNumber));
+    });
+    row.querySelector('.remove-piece')?.setAttribute('aria-label', 'Quitar pieza');
     rows.append(row);
     bindRow(row);
     row.querySelector<HTMLSelectElement>('.piece-type')?.focus();
@@ -342,22 +343,23 @@ const faqs = [
 
 <style>
   .block { margin-bottom: 4rem; }
-  .calculator__hero-source { margin: 1rem 0 0; color: #d6dae0; font-size: .78rem; line-height: 1.5; }
-  .calculator { min-width: 0; padding: clamp(1rem, 2.5vw, 2rem); background: var(--color-light); border-top: 4px solid var(--color-primary); }
+  .calculator__hero-source { margin: 1rem 0 0; color: #d6dae0; font-size: .875rem; line-height: 1.5; }
+  .calculator { min-width: 0; padding: clamp(1rem, 2.5vi, 2rem); background: var(--color-light); border-top: 4px solid var(--color-primary); }
   .calculator__identity { display: grid; gap: .35rem; max-width: 34rem; margin-bottom: 1.25rem; }
   .calculator__identity label { color: var(--color-dark); font-weight: 700; }
   .calculator__identity label span { color: var(--color-gray); font-weight: 400; }
-  .calculator input, .calculator select { width: 100%; min-height: 44px; padding: .55rem .65rem; border: var(--border); border-radius: var(--radius); background: var(--color-white); color: var(--color-dark); font: inherit; }
+  .calculator input, .calculator select { min-width: 0; width: 100%; min-height: 44px; padding: .55rem .65rem; border: var(--border); border-radius: var(--radius); background: var(--color-white); color: var(--color-dark); font: inherit; }
   .calculator__summary { margin: 0 0 1rem; padding: .85rem 1rem; background: var(--color-ink); color: var(--color-white); font-weight: 700; }
+  .calculator, .calculator__table-wrap, .rules-table-wrap { max-width: 100%; min-width: 0; }
   .calculator__table-wrap, .rules-table-wrap { min-width: 0; overflow-x: auto; border: var(--border); background: var(--color-white); }
   .calculator__table, .rules-table { width: 100%; min-width: 980px; border-collapse: collapse; }
-  th { background: var(--color-ink); color: var(--color-white); font-size: .78rem; letter-spacing: .04em; text-align: left; text-transform: uppercase; }
+  th { background: var(--color-ink); color: var(--color-white); font-size: .875rem; letter-spacing: .04em; text-align: left; text-transform: uppercase; }
   th, td { padding: .85rem; border-bottom: var(--border); vertical-align: top; }
   .calculator__table tr:last-child td, .rules-table tr:last-child td { border-bottom: 0; }
   .piece-other { margin-top: .5rem; }
   .calculator__result { min-width: 20rem; color: var(--color-gray); font-size: .88rem; line-height: 1.45; }
   .calculator__result strong, .calculator__result span:not(.result-empty) { display: block; }
-  .status { width: max-content; margin-bottom: .35rem; padding: .2rem .5rem; border-radius: 2px; font-size: .75rem; letter-spacing: .03em; text-transform: uppercase; }
+  .status { width: max-content; margin-bottom: .35rem; padding: .2rem .5rem; border-radius: 2px; font-size: .875rem; letter-spacing: .03em; text-transform: uppercase; }
   .status--vigente { background: #d7f2df; color: #135d2b; }
   .status--planear-reemplazo { background: #fff0bd; color: #6d4b00; }
   .status--retirar { background: #fde0e5; color: #8a1028; }
@@ -390,13 +392,15 @@ const faqs = [
   @media (max-width: 767px) {
     .calculator { margin-inline: calc(var(--container-px) * -1); padding: 1rem var(--container-px); }
     .calculator__actions .btn { width: 100%; }
+  }
+  @media screen and (max-width: 1199px) {
     .calculator__table-wrap { overflow: visible; border: 0; background: transparent; }
     .calculator__table { display: block; min-width: 0; }
     .calculator__table thead { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
     .calculator__table tbody { display: grid; gap: .85rem; min-width: 0; }
     .calculator__table tr { display: block; min-width: 0; padding: .9rem; border: var(--border); background: var(--color-white); }
     .calculator__table td { display: grid; grid-template-columns: minmax(0, 1fr); gap: .35rem; min-width: 0; padding: .6rem 0; border: 0; }
-    .calculator__table td::before { content: attr(data-label); color: var(--color-dark); font-size: .78rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+    .calculator__table td::before { content: attr(data-label); color: var(--color-dark); font-size: .875rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
     .calculator__table .calculator__result { min-width: 0; }
     .calculator__table .calculator__remove { padding-bottom: 0; }
     .calculator__table .calculator__remove .remove-piece { justify-self: start; }

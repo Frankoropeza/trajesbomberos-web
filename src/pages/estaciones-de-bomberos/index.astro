@@ -76,6 +76,8 @@ const metodo = [
 const equipo = tilesEquipo(['estructural', 'forestal', 'extricacion']);
 
 const faqs = [
+  { q: '¿Cuántas estaciones del directorio nacional tienen teléfono registrado?', a: `De las ${nf(N.total)} estaciones del directorio nacional, ${nf(N.conTelefono)} tienen teléfono publicado.` },
+  { q: '¿Cuántas fichas del directorio nacional indican una dirección?', a: `La dirección consta en ${nf(N.conDireccion)} de las ${nf(N.total)} fichas registradas en México.` },
   {
     q: '¿Cuántas estaciones de bomberos hay en México?',
     a: `No hay un censo nacional público de estaciones de bomberos. Tenemos localizadas ${nf(N.total)} en los 32 estados y ${nf(N.municipios)} municipios y alcaldías, cada una verificada con una fuente oficial, y la cifra crece con cada revisión.`,
@@ -284,7 +286,7 @@ const cta: CtaPreset = {
           'Para una compra, separa el equipamiento por unidad, riesgo y operación. Trajes, protección contra incendios, herramientas hidráulicas, mangueras y rescate requieren una ficha técnica por partida, una recepción documentada y compatibilidad con la unidad que los usará.',
         ]}
       />
-      <p class="directorio__nota">Este sitio no sustituye al 911. Para reportar una emergencia usa el sistema público; para teléfonos, ubicaciones y trámites ciudadanos consulta <a href="https://bombero.mx/" rel="external">BOMBERO.MX</a>. Aquí concentramos el directorio y recursos para corporaciones, gobiernos y responsables de equipamiento.</p>
+      <p class="directorio__nota">Este sitio no sustituye al 911. Para reportar una emergencia usa el sistema público; para teléfonos, ubicaciones y trámites ciudadanos consulta <a href="https://bombero.mx/" rel="noopener external">BOMBERO.MX</a>. Aquí concentramos el directorio y recursos para corporaciones, gobiernos y responsables de equipamiento.</p>
     </div>
   </section>
 
@@ -306,7 +308,7 @@ const cta: CtaPreset = {
 </PageLayout>
 
 <style>
-  .normativa { margin-top: clamp(3rem, 5vw, 4.5rem); padding-top: clamp(3rem, 5vw, 4.5rem); border-top: var(--border); scroll-margin-top: calc(var(--sticky-offset) + 1rem); }
+  .normativa { margin-top: clamp(3rem, 5vi, 4.5rem); padding-top: clamp(3rem, 5vi, 4.5rem); border-top: var(--border); scroll-margin-top: calc(var(--sticky-offset) + 1rem); }
   .normativa__grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.4rem 1.5rem; }
   .normativa__grid a { display: block; padding: 0.55rem 0; border-bottom: 1px solid var(--color-gray-light); font-weight: 600; color: var(--color-dark); text-decoration: none; }
   .normativa__grid a:hover { color: var(--color-primary); }

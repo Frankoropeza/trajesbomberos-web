@@ -1,5 +1,6 @@
 /* global.css · base + utilidades compartidas. Los tokens viven en tokens.css */
 @import './tokens.css';
+@import './layout.css';
 
 *, *::before, *::after { box-sizing: border-box; }
 html {
@@ -53,11 +54,6 @@ th { font-family: var(--font-display); }
 .feature-desc { max-width: 68ch; }
 
 /* --- Secciones: ritmo vertical y bandas --------------------- */
-.section { padding-block: var(--section-y); position: relative; }
-.section--alt { background: var(--color-light); border-block: var(--border); }
-.section--dark { background: var(--color-ink); color: var(--color-light); }
-.section--tight { padding-block: calc(var(--section-y) * 0.66); }
-
 /* --- Botones ------------------------------------------------ */
 .btn {
   display: inline-flex;
@@ -127,7 +123,7 @@ th { font-family: var(--font-display); }
   background: var(--color-light);
   border: 1px solid var(--color-gray-light);
   color: var(--color-gray);
-  font-size: 0.75rem;
+  font-size: .875rem;
   font-weight: 600;
   letter-spacing: 0.02em;
 }
@@ -156,8 +152,8 @@ th { font-family: var(--font-display); }
   display: grid;
   /* DIS-22: la barra mide 20–24rem; con 280 px fijos la columna de lectura
      quedaba más ancha de lo que pide la medida y la barra, más estrecha. */
-  grid-template-columns: minmax(0, 1fr) clamp(20rem, 24vw, 24rem);
-  gap: clamp(2rem, 4vw, 4rem);
+  grid-template-columns: minmax(0, 1fr) var(--space-fluid-320-384);
+  gap: var(--space-fluid-32-64);
   align-items: start;
 }
 .layout-main { display: grid; gap: 0; min-width: 0; }

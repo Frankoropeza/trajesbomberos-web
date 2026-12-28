@@ -7,6 +7,7 @@ descRight: ["El tipo de vehículo y los materiales presentes se evalúan antes d
 meta: ["Separador", "Cizalla", "Herramienta combinada", "Ariete"]
 resumen: "Quijadas de la vida y cizalla hidráulica: tipos, criterios de selección, fuente de poder, cuidado, EPP y límites de capacitación para rescate."
 ancla: "Quijadas de la vida"
+relatedServices: [{"href": "/rescate/herramienta-hidraulica-de-rescate/", "label": "Equipo hidráulico de rescate y quijadas de la vida"}]
 categoria: "herramientas-rescate"
 fecha: 2026-09-29
 autor: "Equipo técnico LORICA"

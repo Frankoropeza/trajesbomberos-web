@@ -7,6 +7,7 @@ descRight: ["La inspección registra carcasa, suspensión, barbiquejo, visor, re
 meta: ["Inspección por usuario", "Daño por calor e impacto", "Piezas reemplazables", "Reposición por modelo"]
 resumen: "Cuándo reemplazar el casco de bombero: criterios de inspección por condición, daño por calor, impacto o contaminantes, registro de usuario y compra de reposición compatible."
 ancla: "Reemplazar casco de bombero"
+relatedServices: [{"href": "/cascos/", "label": "Casco de bomberos estructural, forestal y de rescate"}]
 categoria: "mantenimiento"
 fecha: 2026-09-29
 autor: "Equipo técnico LORICA"

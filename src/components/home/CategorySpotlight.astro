@@ -9,14 +9,17 @@ import { responsive, SIZES } from '@lib/img';
 // Los párrafos admiten <a>/<strong>: texto propio del sitio, nunca
 // entrada de usuario. Regla del sitio: cero animaciones/transiciones.
 import type { SpotProps } from '@lib/spotlights/types';
-const { id, numero, eyebrow, titulo, parrafos, puntos, cta, wa, nota, imagenes, flip = false, nivel = 2 } = Astro.props as SpotProps;
+const { id, eyebrow, titulo, parrafos, puntos, cta, wa, nota, imagenes, flip = false, nivel = 2 } = Astro.props as SpotProps;
 const [grande, ...chicas] = imagenes;
 ---
 <article class:list={['spot', { 'spot--flip': flip }]} id={id} aria-labelledby={`${id}-titulo`}>
   <div class="spot__text">
-    <p class="eyebrow spot__eyebrow"><span class="spot__num">{numero}</span>{eyebrow}</p>
+    <p class="eyebrow spot__eyebrow">{eyebrow}</p>
     {nivel === 2 ? <h2 class="spot__title" id={`${id}-titulo`}>{titulo}</h2> : <h3 class="spot__title" id={`${id}-titulo`}>{titulo}</h3>}
-    {parrafos.map((p, i) => <p class:list={['spot__p', { 'spot__p--lead': i === 0 }]} set:html={p} />)}
+    <p class="spot__p spot__p--lead" set:html={parrafos[0]} />
+    <details class="spot__detalle">
+      <summary>Detalles de {eyebrow.toLowerCase()}</summary>
+      {parrafos.slice(1).map(p => <p class="spot__p" set:html={p} />)}
 
     <ul class="spot__puntos">
       {puntos.map((pt) => (
@@ -29,6 +32,7 @@ const [grande, ...chicas] = imagenes;
         </li>
       ))}
     </ul>
+    </details>
 
     <div class="spot__ctas">
       <a class="btn btn--lg" href={cta.href}>{cta.label}</a>
@@ -51,11 +55,11 @@ const [grande, ...chicas] = imagenes;
   </div>
 </article>
 
-<style>
+<style is:global>
   .spot {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr);
-    gap: clamp(2rem, 4.5vw, 4.5rem);
+    gap: var(--space-fluid-32-72);
     align-items: center;
   }
   .spot--flip .spot__text { order: 2; }
@@ -63,23 +67,11 @@ const [grande, ...chicas] = imagenes;
 
   /* --- Columna de texto ------------------------------------- */
   .spot__eyebrow { display: flex; align-items: center; gap: 0.6rem; }
-  .spot__num {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    min-width: 2.1rem;
-    padding: 0.2rem 0.45rem;
-    background: var(--color-primary);
-    color: var(--color-white);
-    font-family: var(--font-display);
-    font-weight: 800;
-    letter-spacing: 0.06em;
-  }
   .spot__title { font-size: var(--fs-h2); margin: 0.2rem 0 1.1rem; text-wrap: balance; max-width: 22ch; }
   .spot__p { margin: 0 0 1rem; color: var(--color-gray); line-height: 1.65; max-width: 68ch; }
   .spot__p--lead { font-size: var(--fs-lead); color: var(--color-dark); }
-  .spot__p :global(a) { color: var(--color-primary); font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
-  .spot__p :global(strong) { color: var(--color-dark); }
+  .spot__p a { color: var(--color-primary); font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
+  .spot__p strong { color: var(--color-dark); }
 
   .spot__puntos {
     list-style: none;
@@ -109,7 +101,7 @@ const [grande, ...chicas] = imagenes;
   .spot__gallery {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: clamp(0.6rem, 1vw, 1rem);
+    gap: var(--space-fluid-10-16);
   }
   .spot__fig {
     position: relative;
@@ -131,8 +123,8 @@ const [grande, ...chicas] = imagenes;
   /* Escritorio: la galería llena la altura del texto (sin huecos). */
   @media (min-width: 1024px) {
     .spot { align-items: stretch; }
-    .spot__gallery { grid-template-rows: minmax(0, 1.55fr) minmax(0, 1fr); min-height: 560px; }
-    .spot__fig, .spot__fig--big { aspect-ratio: auto; min-height: 200px; }
+    .spot__gallery { grid-template-rows: minmax(0, 1.55fr) minmax(0, 1fr); height: var(--space-fluid-256-352); }
+    .spot__fig, .spot__fig--big { aspect-ratio: auto; min-height: 0; }
   }
   .spot__fig figcaption {
     position: absolute;
@@ -143,7 +135,7 @@ const [grande, ...chicas] = imagenes;
     background: rgb(15 18 22 / 0.86);
     color: var(--color-white);
     font-family: var(--font-display);
-    font-size: 0.8rem;
+    font-size: .875rem;
     font-weight: 700;
     letter-spacing: 0.02em;
     line-height: 1.3;
@@ -158,6 +150,30 @@ const [grande, ...chicas] = imagenes;
   @media (max-width: 639px) {
     .spot__puntos { grid-template-columns: 1fr; }
     .spot__ctas .btn { width: 100%; }
-    .spot__fig figcaption { font-size: 0.75rem; padding: 0.3rem 0.55rem; }
+    .spot__fig figcaption { font-size: .875rem; padding: 0.3rem 0.55rem; }
+  }
+  .spot__detalle { margin-block: var(--space-sm); }
+  .spot summary { padding-block: .4rem; color: var(--color-primary); font-weight: 700; cursor: pointer; }
+  .spot__ctas a { min-width: 0; white-space: normal; }
+  @media (min-width: 1024px) {
+    .spot { grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); gap: var(--space-lg); align-items: center; }
+    .spot--flip { grid-template-columns: minmax(0, 1fr) minmax(0, 1.75fr); }
+  }
+  @media (max-width: 639px) {
+    .spot { gap: .5rem; }
+    .spot__title { margin-bottom: .5rem; }
+    .spot__p--lead { margin-bottom: .5rem; line-height: 1.45; }
+    .spot__detalle { margin-block: .25rem; }
+    .spot__ctas { gap: .4rem; }
+    .spot__nota { margin-top: .4rem; }
+  }
+  @media (width < 768px) {
+    .spot__gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .spot__fig, .spot__fig--big { grid-column: auto; aspect-ratio: auto; border: 0; overflow: visible; }
+    .spot__fig img { position: static; height: 5rem; }
+    .spot__fig figcaption { position: static; max-width: none; padding: .25rem;
+      color: var(--color-dark);
+      background: var(--color-light);
+      font-size: 14px; }
   }
 </style>

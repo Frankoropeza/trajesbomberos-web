@@ -1,4 +1,5 @@
 ---
+import { relExterno } from '@lib/enlaces-externos';
 import { responsive, SIZES } from '@lib/img';
 // TileCard: card homologada de TODO el index (categorías, familias de
 // traje, complementos). Estructura fija: imagen 4:3 → título (2 líneas
@@ -25,23 +26,29 @@ export interface TileProps {
   /** Enlace externo (WhatsApp): abre en pestaña nueva con rel seguro. */
   external?: boolean;
 }
-const { codigo, titulo, desc, href, cta, img, alt, pos, subs, fit = 'cover', estado, nota, external = false } = Astro.props as TileProps;
-const ext = external ? { target: '_blank', rel: 'noopener nofollow' } : {};
+const { titulo, desc, href, cta, img, alt, pos, subs, fit = 'cover', estado, nota, external = false } = Astro.props as TileProps;
+const atributosExternos = (url: string) => ({
+  target: '_blank', rel: relExterno(url),
+});
+const ext = external ? atributosExternos(href) : {};
 ---
 <li class="ct">
-  <a class:list={['ct__media', { 'ct__media--contain': fit === 'contain' }]} href={href} tabindex="-1" aria-hidden="true" {...ext}>
+  {img && <a class:list={['ct__media', { 'ct__media--contain': fit === 'contain' }]} href={href} tabindex="-1" aria-hidden="true" {...ext}>
     <img src={img} {...responsive(img, SIZES.tile)} alt={alt} style={pos ? `object-position:${pos}` : undefined} width="800" height="600" loading="lazy" decoding="async" />
     {estado && <span class={`ct__estado ct__estado--${estado.tone}`}>{estado.label}</span>}
     {nota && <span class="ct__nota">{nota}</span>}
-    <span class="ct__code">{codigo}</span>
-  </a>
+  </a>}
+  {!img && estado && <div class="ct__media ct__media--texto">
+    <span class={`ct__estado ct__estado--${estado.tone}`}>{estado.label}</span>
+    <strong>{titulo}</strong>
+  </div>}
   <div class="ct__body">
     <h3 class="ct__title"><a href={href} {...ext}>{titulo}</a></h3>
     <p class="ct__desc">{desc}</p>
     <ul class="ct__subs" aria-label={`Subcategorías de ${titulo}`}>
       {subs.map((s) => (
         <li>
-          <a class="ct__sub" href={s.href} aria-label={`${s.label}, ${titulo}`} {...(s.external ? { target: '_blank', rel: 'noopener nofollow' } : {})}>
+          <a class="ct__sub" href={s.href}  {...(s.external ? atributosExternos(s.href) : {})}>
             <span>{s.label}</span>
           </a>
         </li>
@@ -51,7 +58,7 @@ const ext = external ? { target: '_blank', rel: 'noopener nofollow' } : {};
   </div>
 </li>
 
-<style>
+<style is:global>
   .ct {
     display: flex;
     flex-direction: column;
@@ -70,6 +77,8 @@ const ext = external ? { target: '_blank', rel: 'noopener nofollow' } : {};
     overflow: hidden;
     background: var(--color-light);
   }
+  .ct__media--texto { display: grid; place-items: center; padding: 2.5rem 1rem 1rem; text-align: center; }
+  .ct__media--texto .ct__estado { justify-self: start; text-align: left; }
   .ct__media img {
     position: absolute;
     inset: 0;
@@ -89,7 +98,7 @@ const ext = external ? { target: '_blank', rel: 'noopener nofollow' } : {};
     padding: 0.3rem 0.6rem;
     border-left: 3px solid currentColor;
     background: rgb(255 255 255 / 0.96);
-    font-size: 0.75rem;
+    font-size: .875rem;
     font-weight: 800;
     line-height: 1.25;
     display: -webkit-box;
@@ -107,7 +116,7 @@ const ext = external ? { target: '_blank', rel: 'noopener nofollow' } : {};
     padding: 0.3rem 0.55rem;
     background: rgb(20 22 26 / 0.82);
     color: var(--color-white);
-    font-size: 0.75rem;
+    font-size: .875rem;
     font-weight: 700;
   }
   .ct__code {
@@ -118,7 +127,7 @@ const ext = external ? { target: '_blank', rel: 'noopener nofollow' } : {};
     background: var(--color-primary);
     color: var(--color-white);
     font-family: var(--font-display);
-    font-size: 0.75rem;
+    font-size: .875rem;
     font-weight: 800;
     letter-spacing: 0.08em;
   }
@@ -149,7 +158,7 @@ const ext = external ? { target: '_blank', rel: 'noopener nofollow' } : {};
   /* Texto: 3 líneas reservadas */
   .ct__desc {
     margin: 0 0 1rem;
-    font-size: 0.87rem;
+    font-size: .875rem;
     line-height: 1.5;
     color: var(--color-gray);
     min-height: calc(0.87rem * 1.5 * 3);
@@ -175,7 +184,7 @@ const ext = external ? { target: '_blank', rel: 'noopener nofollow' } : {};
     min-height: 46px;
     padding: 0.35rem 0.1rem;
     color: var(--color-dark);
-    font-size: 0.86rem;
+    font-size: .875rem;
     font-weight: 600;
     line-height: 1.25;
     text-decoration: none;
@@ -210,7 +219,7 @@ const ext = external ? { target: '_blank', rel: 'noopener nofollow' } : {};
     border-radius: var(--radius);
     color: var(--color-white);
     font-family: var(--font-display);
-    font-size: 0.86rem;
+    font-size: .875rem;
     font-weight: 800;
     line-height: 1.2;
     letter-spacing: 0.01em;

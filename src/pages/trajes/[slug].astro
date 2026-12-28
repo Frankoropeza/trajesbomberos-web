@@ -1,4 +1,5 @@
 ---
+import Prosa from '@components/Prosa.astro';
 // L3 · familia de traje (/trajes/<slug>/) con la plantilla CategoriaL2, igual que las L2 y los
 // hubs de sección. Texto: src/content/categorias/trajes-<slug>.md (Zod estricto; sin .md, el
 // build falla). Datos de catálogo: piezas de la familia (cards), modelos de la familia
@@ -35,4 +36,4 @@ const directoryItems = [
 ];
 const guias = await guiasL2(d);
 ---
-<CategoriaL2 {d} {tiles} {spotlights} {modelos} {filasModelos} {directoryItems} {guias} parent={{ name: 'Trajes', href: '/trajes/' }} hermanas={tilesFamilias(f.slug)}><Content /></CategoriaL2>
+<CategoriaL2 {d} {tiles} {spotlights} {modelos} {filasModelos} {directoryItems} {guias} parent={{ name: 'Trajes', href: '/trajes/' }} hermanas={tilesFamilias(f.slug)}><Prosa contenido={Content} /></CategoriaL2>

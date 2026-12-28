@@ -1,0 +1,768 @@
+{
+  "/aviso-de-privacidad/": [
+    {
+      "q": "¿Quién responde por el uso de mis datos personales?",
+      "a": "LORICA · Trajes para bomberos es responsable del tratamiento de los datos personales que nos proporcionas a través de este sitio, de WhatsApp, del teléfono y del correo electrónico. Para cualquier asunto relacionado con este aviso puedes escribirnos a {correo}."
+    },
+    {
+      "q": "¿Para qué se usan mis medidas corporales?",
+      "a": "No solicitamos datos personales sensibles. Si al pedir tallas nos compartes medidas corporales, las usamos únicamente para determinar la talla del equipo."
+    },
+    {
+      "q": "¿Cómo puedo dejar de recibir información comercial?",
+      "a": "Si no deseas que tus datos se usen para la finalidad adicional, puedes indicarlo en cualquier momento escribiendo a {correo}. Tu negativa no afecta la atención de tu cotización ni de tu pedido."
+    },
+    {
+      "q": "¿Se venden mis datos a terceros?",
+      "a": "No vendemos ni cedemos tus datos personales a terceros con fines comerciales."
+    },
+    {
+      "q": "¿Qué política se aplica a los mensajes que envío por WhatsApp?",
+      "a": "Cuando nos escribes por WhatsApp, la plataforma procesa tus mensajes de acuerdo con sus propios términos y políticas de privacidad. Nosotros usamos la conversación únicamente para las finalidades descritas en este aviso."
+    },
+    {
+      "q": "¿Cómo solicito acceso a mis datos o su rectificación?",
+      "a": "Escribe a {correo} con tu nombre, medio de contacto, identificación y la descripción del derecho que deseas ejercer y de los datos a los que se refiere."
+    },
+    {
+      "q": "¿Puedo revocar el consentimiento que otorgué para tratar mis datos?",
+      "a": "El aviso reconoce la revocación del consentimiento y señala el correo de contacto para presentar la solicitud."
+    },
+    {
+      "q": "¿Dónde se anuncian las modificaciones al aviso?",
+      "a": "Cualquier modificación a este aviso de privacidad se publicará en esta misma página, con su fecha de actualización."
+    }
+  ],
+  "/terminos-y-condiciones/": [
+    {
+      "q": "¿A qué operaciones se aplican las condiciones de compra?",
+      "a": "Estos términos aplican a las cotizaciones, pedidos y entregas de trajes para bomberos y equipo de protección que LORICA · Trajes para bomberos realiza en México a través de este sitio, WhatsApp, teléfono o correo electrónico. Al confirmar un pedido aceptas estos términos junto con las condiciones particulares de tu cotización."
+    },
+    {
+      "q": "¿Qué valor tiene la información técnica del catálogo?",
+      "a": "Las fichas, tablas y artículos de este sitio tienen fines informativos y de orientación para especificar equipo. No sustituyen la ficha técnica del fabricante, el certificado del producto ni el análisis de riesgo de tu operación. Las imágenes son ilustrativas del tipo de prenda: la marca, el modelo, los materiales y la certificación exactos se establecen por escrito en cada cotización."
+    },
+    {
+      "q": "¿Dónde puedo revisar las condiciones de mi cotización?",
+      "a": "Cada cotización se elabora por escrito, con partidas, especificación técnica, norma de referencia y condiciones de entrega."
+    },
+    {
+      "q": "¿Cómo se confirma un pedido de equipo?",
+      "a": "Un pedido se considera confirmado cuando ambas partes lo aceptan por escrito, con la cotización vigente como referencia."
+    },
+    {
+      "q": "¿Cómo se confirma la corrida de tallas para fabricación?",
+      "a": "Las prendas se suministran según la corrida de tallas que confirmes por escrito. El equipo fabricado o ajustado a medida, o con tallaje especial, se produce a partir de esa confirmación, por lo que conviene validar las medidas antes de cerrar el pedido."
+    },
+    {
+      "q": "¿Desde cuándo se cuenta el plazo de entrega de mi pedido?",
+      "a": "El tiempo de entrega se compromete por escrito en la cotización y se cuenta a partir de la confirmación del pedido y, en su caso, del anticipo."
+    },
+    {
+      "q": "¿Qué datos se usan para facturar el pedido?",
+      "a": "Emitimos factura electrónica (CFDI 4.0) con los datos fiscales que nos proporciones al confirmar el pedido."
+    },
+    {
+      "q": "¿A quién pertenecen los textos y las marcas del catálogo?",
+      "a": "Los textos, tablas, diseño y elementos gráficos de este sitio pertenecen a LORICA · Trajes para bomberos o se usan con autorización. Las marcas de fabricantes que se mencionan pertenecen a sus titulares y se citan solo como referencia técnica."
+    }
+  ],
+  "/empresa/": [
+    {
+      "q": "¿Cuál es la especialidad de LORICA?",
+      "a": "La especialidad es el traje de bombero. El casco, las botas y los demás complementos se especifican junto con el conjunto."
+    },
+    {
+      "q": "¿Qué experiencia tiene la empresa en esta línea de equipo?",
+      "a": "LORICA lleva {experiencia} en el ramo de los trajes para bomberos."
+    },
+    {
+      "q": "¿Adónde se puede coordinar el envío del equipo?",
+      "a": "La empresa coordina la entrega a estación o domicilio en los 32 estados."
+    },
+    {
+      "q": "¿Qué información acompaña cada partida del pedido?",
+      "a": "La ficha técnica identifica el composite, las tallas y el alcance de uso de la partida."
+    },
+    {
+      "q": "¿Cómo se comunica la fecha de entrega del pedido?",
+      "a": "La fecha comprometida se indica por escrito en la cotización."
+    },
+    {
+      "q": "¿Qué documento se entrega para facturación?",
+      "a": "LORICA entrega factura CFDI con los datos de la organización o dependencia."
+    },
+    {
+      "q": "¿En qué casos se ofrece una guía de tallas?",
+      "a": "Cuando el pedido lo amerita, la guía sirve para levantar las medidas por elemento."
+    },
+    {
+      "q": "¿Qué apoyo se ofrece para un expediente de licitación?",
+      "a": "El soporte incluye correspondencia de normas y documentación del fabricante."
+    }
+  ],
+  "/404.html": [
+    {
+      "q": "¿Por qué llegué a la página de error 404?",
+      "a": "La dirección que abriste cambió o la página que buscabas ya no existe."
+    },
+    {
+      "q": "¿Dónde puedo retomar la búsqueda de un traje estructural?",
+      "a": "El enlace de la familia estructural está junto a los demás tipos de traje en esta página de error."
+    },
+    {
+      "q": "¿Qué enlace me lleva a los trajes de brigadista?",
+      "a": "Selecciona la familia de brigadista en el listado de trajes de esta página."
+    },
+    {
+      "q": "¿Cómo encuentro el catálogo forestal desde esta dirección?",
+      "a": "La opción de trajes forestales te lleva directamente a esa familia."
+    },
+    {
+      "q": "¿Dónde puedo revisar todas las familias en conjunto?",
+      "a": "Entra a «Trajes para bomberos» para recuperar el catálogo desde su índice."
+    },
+    {
+      "q": "¿Puedo continuar hacia una guía técnica desde el error 404?",
+      "a": "Sí. El enlace al blog técnico de bomberos abre el índice de artículos."
+    },
+    {
+      "q": "¿Qué opción abre la página de contacto desde aquí?",
+      "a": "El enlace «Cotizar trajes para bomberos» lleva a la página de contacto."
+    },
+    {
+      "q": "¿Puedo pedir una cotización aunque el enlace anterior ya no funcione?",
+      "a": "El botón de cotización por WhatsApp permite iniciar la consulta desde esta página de error."
+    }
+  ],
+  "/accesorios/": [
+    {
+      "q": "¿Qué accesorios de iluminación distingue el catálogo?",
+      "a": "La lámpara de casco deja las manos libres y la linterna permite dirigir la luz."
+    },
+    {
+      "q": "¿Dónde se comparan los accesorios por función y modelo?",
+      "a": "La comparativa de accesorios reúne los tipos publicados y las fichas de los modelos correspondientes."
+    }
+  ],
+  "/botas/bota-de-brigada-industrial/": [
+    {
+      "q": "¿Con qué uniforme debo probar el calzado de brigada?",
+      "a": "Pruébalo con el uniforme que utiliza tu brigada y considera las rutas de evacuación previstas."
+    },
+    {
+      "q": "¿Qué partes de la bota de brigada se revisan al recibirla?",
+      "a": "Al recibir el calzado revisa la talla, el cierre, la suela y la condición de la puntera."
+    },
+    {
+      "q": "¿Cómo se define la bota para mi centro de trabajo?",
+      "a": "La selección parte de las tareas autorizadas y del análisis de riesgo del centro de trabajo."
+    }
+  ],
+  "/botas/bota-forestal/": [
+    {
+      "q": "¿Cómo se prueba el ajuste de una bota forestal?",
+      "a": "La ficha propone caminar, subir y bajar sobre terreno irregular al probar el ajuste."
+    },
+    {
+      "q": "¿Qué distingue el cierre de la Fire Ranger del de la Strong Fire?",
+      "a": "La Fire Ranger tiene agujetas y caña alta. La Strong Fire se describe con caña corta y cierre YKK."
+    },
+    {
+      "q": "¿Qué reviso en una bota forestal antes de integrarla al uniforme?",
+      "a": "Revisa agujetas, ojillos, unión de la suela y apoyo del tobillo junto con el pantalón y las polainas."
+    }
+  ],
+  "/gabinetes-para-traje-de-bombero/": [
+    {
+      "q": "¿Qué disposiciones de gabinete compara la guía?",
+      "a": "La guía distingue entre gabinete individual cerrado, gabinete con visor e hilera abierta en estación."
+    },
+    {
+      "q": "¿Qué prendas y accesorios se consideran al medir el espacio del gabinete?",
+      "a": "La tabla de medidas incluye chaquetón, pantalonera, casco, botas, guantes, capucha y ERA."
+    }
+  ],
+  "/guantes/": [
+    {
+      "q": "¿Qué familias aparecen en el catálogo de guantes para bombero?",
+      "a": "El catálogo distingue guantes estructurales, de rescate y extricación, forestales y de brigadista."
+    }
+  ],
+  "/herramientas/pulaski/": [
+    {
+      "q": "¿Qué partes de la Pulaski se revisan para su resguardo?",
+      "a": "La ficha de la Pulaski dedica un apartado al filo, el mango y su protección."
+    }
+  ],
+  "/trajes/forestal/": [
+    {
+      "q": "¿La prenda superior del conjunto forestal es un chaquetón?",
+      "a": "El conjunto forestal que describe la ficha lleva una camisola en lugar de un chaquetón."
+    }
+  ],
+  "/trajes/hazmat/traje-encapsulado-nivel-a/": [
+    {
+      "q": "¿Qué incluye la configuración de traje encapsulado nivel A?",
+      "a": "En la ficha del traje encapsulado nivel A, el apartado «Incluye» indica: Traje encapsulado con visor y cierre Configuración de interfaces indicada en la orden Ficha de compatibilidad y alcance solicitados"
+    },
+    {
+      "q": "¿Qué se cotiza por separado en el pedido de traje encapsulado nivel A?",
+      "a": "En la ficha del traje encapsulado nivel A, el apartado «Se cotiza aparte» indica: Equipo de respiración autónoma Guantes interiores o de repuesto Procedimiento operativo y personal de descontaminación"
+    }
+  ],
+  "/trajes/hazmat/traje-nivel-b/": [
+    {
+      "q": "¿Qué incluye la configuración de traje químico nivel B?",
+      "a": "En la ficha del traje químico nivel B, el apartado «Incluye» indica: Prenda química en configuración nivel B Especificación de interfaces solicitadas Ficha técnica del material"
+    },
+    {
+      "q": "¿Qué se cotiza por separado en el pedido de traje químico nivel B?",
+      "a": "En la ficha del traje químico nivel B, el apartado «Se cotiza aparte» indica: ERA Cartuchos o respirador purificador Descontaminación operativa"
+    }
+  ],
+  "/blog/categoria/comparativas/": [
+    {
+      "q": "¿Dónde se revisa el alcance de un kit por familia de equipo?",
+      "a": "La comparativa de kits organiza la selección entre equipo estructural, de brigadista y forestal."
+    },
+    {
+      "q": "¿Qué guía se centra en el conjunto para trabajo forestal?",
+      "a": "El artículo sobre el combatiente forestal aborda el equipo de protección de esa operación."
+    },
+    {
+      "q": "¿Dónde aparecen respiración, guantes y botas dentro de la comparación Hazmat?",
+      "a": "La lectura sobre niveles de protección aborda cómo se integran esos componentes con el traje."
+    },
+    {
+      "q": "¿Qué distingue la comparación entre Hero Nomex IIIA y Hero PBI MAX?",
+      "a": "La lectura separa capa exterior, componentes y estatus publicado de cada configuración."
+    },
+    {
+      "q": "¿Cómo organiza el blog la comparación de trajes aluminizados?",
+      "a": "La comparativa de aproximación y entrada revisa riesgo, construcción, piezas y límites de cada configuración."
+    },
+    {
+      "q": "¿Qué complementos incluye la guía de extricación vehicular?",
+      "a": "El artículo incluye guantes, casco y herramienta hidráulica junto con las piezas del traje."
+    },
+    {
+      "q": "¿Qué criterios usa el artículo sobre trajes Romak Fire?",
+      "a": "El artículo separa composite, configuración y estatus declarado de los modelos estructurales."
+    },
+    {
+      "q": "¿Dónde se explica qué pedir para uniforme, brigada y ataque estructural?",
+      "a": "La lectura sobre el uniforme organiza las prendas y el equipo por operación."
+    }
+  ],
+  "/blog/categoria/equipo/": [
+    {
+      "q": "¿El artículo de cámaras térmicas también trata la interpretación de imágenes?",
+      "a": "Sí. La guía incluye errores de lectura y entrenamiento del personal, además de las especificaciones de la cámara."
+    },
+    {
+      "q": "¿Qué elementos de la bota forestal trata la guía de elección?",
+      "a": "El artículo reúne piel, agujetas, altura de la caña, suela, ajuste en pendiente y cuidado de la bota."
+    },
+    {
+      "q": "¿Qué guía del directorio aborda específicamente el ERA de escape?",
+      "a": "La lectura sobre EEBD está dedicada al equipo de respiración de escape."
+    },
+    {
+      "q": "¿Qué accesorios de iluminación y visión aparecen en la guía de accesorios?",
+      "a": "La comparación incluye la lámpara Streamlight Vantage, la cámara térmica y los goggles ESS Striketeam XTO."
+    },
+    {
+      "q": "¿Por qué datos se comparan las botas Workman, Filtrex, Fire Ranger y Strong Fire?",
+      "a": "La comparativa organiza las botas por tipo, materiales y altura para distinguir las configuraciones."
+    },
+    {
+      "q": "¿Qué modelos aparecen en la comparación de capuchas?",
+      "a": "La guía de capuchas identifica PAC II, CAP1005 y FPEN al comparar construcciones."
+    },
+    {
+      "q": "¿Qué cascos Bullard aparecen en la guía de modelos?",
+      "a": "El artículo compara FH911H, LTX y UST LW, con información sobre materiales y accesorios."
+    },
+    {
+      "q": "¿Cómo se organiza la lista de equipo de brigada contra incendio?",
+      "a": "La lista ordena el equipo por nivel de actuación y relaciona la revisión con los requisitos del centro de trabajo."
+    }
+  ],
+  "/blog/categoria/equipo/pagina/2/": [
+    {
+      "q": "¿Qué artículo introduce el circuito abierto y la autonomía nominal?",
+      "a": "La guía sobre SCBA reúne el funcionamiento del circuito abierto, sus componentes y la autonomía nominal."
+    },
+    {
+      "q": "¿Qué tipos de casco aparecen en la clasificación de la guía?",
+      "a": "La clasificación incluye casco tradicional, europeo, forestal, de rescate técnico y de brigada industrial."
+    },
+    {
+      "q": "¿Qué modelos menciona la guía de guantes para bombero?",
+      "a": "La guía de tipos de guante compara Firemax VI, FPGS y Fire Pro II."
+    },
+    {
+      "q": "¿Cuáles son las tres familias de ERA que distingue la lectura de SCBA?",
+      "a": "El resumen del SCBA distingue equipos de combate, industriales y de escape."
+    },
+    {
+      "q": "¿Qué guía trata la interfaz entre casco, capucha y máscara?",
+      "a": "En la segunda página de equipo, la guía de tipos de casco relaciona esa interfaz con visor y uso."
+    },
+    {
+      "q": "¿La guía de guantes también aborda la talla?",
+      "a": "Sí. El resumen de tipos de guante incluye talla e inspección además de los modelos comparados."
+    },
+    {
+      "q": "¿Qué lectura reúne los guantes estructurales y los de brigada?",
+      "a": "El artículo de tipos de guantes los compara con los de rescate y los forestales."
+    },
+    {
+      "q": "¿Qué equipo tiene un artículo dedicado al aire en circuito abierto?",
+      "a": "El SCBA. Su guía introduce el circuito y los componentes del equipo de aire autónomo."
+    }
+  ],
+  "/blog/categoria/especificacion/": [
+    {
+      "q": "¿Qué guía del índice aborda la revisión del traje encapsulado?",
+      "a": "La lectura sobre el traje nivel A incluye la prueba a presión y la revisión de la prenda."
+    },
+    {
+      "q": "¿Qué prendas considera la guía de medición del traje?",
+      "a": "La guía incluye chaquetón, pantalonera, guantes y botas, además de la validación del conjunto."
+    },
+    {
+      "q": "¿La guía sobre peso se limita al chaquetón y la pantalonera?",
+      "a": "También considera la carga que agregan las otras piezas del equipo a la configuración completa."
+    },
+    {
+      "q": "¿Dónde se presenta el conjunto de protección del bombero?",
+      "a": "La guía de equipo completo reúne las prendas y los complementos que integran el conjunto."
+    },
+    {
+      "q": "¿Dónde se explican las diferencias entre las barreras de un traje?",
+      "a": "La guía de materiales distingue la capa exterior, la barrera de humedad y la barrera térmica."
+    },
+    {
+      "q": "¿Dónde se revisan tallas e interfaces al comparar las piezas del traje?",
+      "a": "El artículo sobre las partes del traje explica su función y qué datos revisar en las fichas."
+    },
+    {
+      "q": "¿Qué datos del calzado conviene revisar en la guía de compra?",
+      "a": "La guía de botas trata talla mexicana, suela y puntera, además de la información que debe aparecer en la cotización."
+    },
+    {
+      "q": "¿Qué partes del ajuste del casco revisa la guía de selección?",
+      "a": "El artículo sobre elección de casco aborda ajuste, suspensión y protección ocular en relación con el resto del equipo."
+    }
+  ],
+  "/blog/categoria/especificacion/pagina/2/": [
+    {
+      "q": "¿La guía de costo distingue los factores que cambian una oferta?",
+      "a": "Sí. El artículo explica cómo influyen la familia, los materiales y las tallas al comparar cotizaciones."
+    },
+    {
+      "q": "¿Qué materiales aparecen junto a Nomex IIIA en la guía?",
+      "a": "El artículo compara Nomex IIIA con PBI, Kevlar y algodón ignífugo."
+    },
+    {
+      "q": "¿Cómo organiza la guía la comparación entre familias y precios?",
+      "a": "La guía de elección empieza por la operación, sigue con la familia y el composite, y deja el precio para el final."
+    },
+    {
+      "q": "¿Qué guía sirve para pedir valores comparables del traje estructural?",
+      "a": "La lectura de TPP y THL aborda qué mide cada valor y qué pedir en la cotización."
+    },
+    {
+      "q": "¿La comparación de costos también considera accesorios y entrega?",
+      "a": "La guía de costo incluye accesorios y entrega entre los datos de una cotización comparable."
+    },
+    {
+      "q": "¿En qué momento aparece el precio en la guía para elegir el traje?",
+      "a": "El orden que presenta el resumen es operación, familia, composite y, al final, precio."
+    },
+    {
+      "q": "¿Qué guía de especificación aborda las fibras de la ropa de brigada?",
+      "a": "La lectura sobre Nomex IIIA compara esa fibra con PBI, Kevlar y algodón ignífugo."
+    },
+    {
+      "q": "¿Qué dos valores trata la guía para comparar ofertas de trajes estructurales?",
+      "a": "El artículo de rendimiento térmico trata TPP y THL y explica qué valores pedir en la cotización."
+    }
+  ],
+  "/blog/categoria/herramientas-rescate/": [
+    {
+      "q": "¿Qué comparación del índice se centra en la elección de cuerda?",
+      "a": "La guía de cuerdas contrasta las opciones estática y dinámica para rescate."
+    },
+    {
+      "q": "¿Qué tema distingue la guía de guantes para extricación?",
+      "a": "La guía se centra en guantes de rescate y en la resistencia al corte."
+    },
+    {
+      "q": "¿Dónde puedo revisar la descripción de la Pulaski forestal?",
+      "a": "La lectura sobre la herramienta Pulaski explica su función dentro del equipo forestal."
+    },
+    {
+      "q": "¿Qué opciones reúne la guía de pitones?",
+      "a": "La lectura incluye chorro sólido, niebla fija, configuración seleccionable y automática."
+    },
+    {
+      "q": "¿Qué guía identifica el modelo Romak HAC1007?",
+      "a": "La comparativa del hacha, la barra Halligan y el gancho incluye las medidas del modelo Romak HAC1007."
+    },
+    {
+      "q": "¿Qué controles se tratan en la guía de equipo vertical?",
+      "a": "El artículo relaciona la compatibilidad del conjunto con su inspección, registro y almacenamiento."
+    },
+    {
+      "q": "¿Qué tipos de herramienta reúne la guía general para bomberos?",
+      "a": "El índice de herramientas incluye hacha, Halligan, gancho, Pulaski, mangueras e iluminación."
+    },
+    {
+      "q": "¿Qué lectura forestal también incluye el rastrillo y la bomba de mochila?",
+      "a": "La comparativa de herramientas forestales los incluye junto con la McLeod, la Pulaski y el batefuego."
+    }
+  ],
+  "/blog/categoria/herramientas-rescate/pagina/2/": [
+    {
+      "q": "¿Dónde se relacionan las herramientas hidráulicas con su fuente de poder?",
+      "a": "La lectura sobre quijadas de la vida incluye fuente de poder, cuidado, equipo de protección y criterios de selección."
+    },
+    {
+      "q": "¿Qué artículo cierra el listado de herramientas y rescate?",
+      "a": "La segunda página del listado reúne la lectura sobre quijadas de la vida y cizalla hidráulica."
+    },
+    {
+      "q": "¿La lectura sobre cizallas sólo distingue tipos de herramienta?",
+      "a": "También aborda selección, cuidado y fuente de poder del equipo hidráulico."
+    },
+    {
+      "q": "¿Qué guía de herramientas incluye los límites de capacitación?",
+      "a": "El resumen del artículo de quijadas señala los límites de capacitación para rescate."
+    },
+    {
+      "q": "¿Dónde se menciona el equipo de protección en la página de cizallas?",
+      "a": "El resumen incluye EPP entre los temas de la guía de cizalla y quijadas."
+    },
+    {
+      "q": "¿Qué otros temas puedo consultar junto al listado de rescate?",
+      "a": "El selector del blog incluye equipo de protección, mantenimiento y especificación, además de herramientas y rescate."
+    },
+    {
+      "q": "¿Cómo regreso a las demás guías de herramientas?",
+      "a": "La paginación de herramientas y rescate enlaza a la primera página de la categoría."
+    },
+    {
+      "q": "¿Dónde amplío la búsqueda a artículos ajenos al rescate?",
+      "a": "El enlace «Todos los temas» del selector abre el listado completo del blog técnico."
+    }
+  ],
+  "/blog/categoria/licitacion/": [
+    {
+      "q": "¿Qué lectura trata la reposición sin pedir un conjunto completo?",
+      "a": "El artículo sobre equipamiento de bomberos voluntarios aborda la compra por pieza."
+    },
+    {
+      "q": "¿Dónde puedo consultar el tema de documentación para una licitación?",
+      "a": "La guía sobre licitación de trajes está dedicada al expediente técnico de compra."
+    },
+    {
+      "q": "¿Qué compra aborda la guía para cuerpos voluntarios?",
+      "a": "La guía para voluntarios organiza la compra por pieza y la reposición escalonada."
+    },
+    {
+      "q": "¿La guía para voluntarios contempla equipo usado y donaciones?",
+      "a": "Sí. Su resumen incluye donaciones, equipo usado, documentos y prioridades de compra."
+    },
+    {
+      "q": "¿Qué aspectos del pedido revisa la lectura sobre kits para voluntarios?",
+      "a": "La guía reúne prioridades, kits y tallas para planear el equipamiento por pieza."
+    },
+    {
+      "q": "¿Qué guía ayuda a identificar por qué se descalifica una propuesta?",
+      "a": "La guía del expediente explica qué pide un pliego mexicano y qué puede descalificar una propuesta."
+    },
+    {
+      "q": "¿Dónde se explica qué revisar en la junta de aclaraciones?",
+      "a": "En esta categoría, el apartado dedicado a la junta repasa la documentación técnica que se revisa en papel."
+    },
+    {
+      "q": "¿Qué documentación menciona el índice para una compra corporativa?",
+      "a": "La guía de la categoría señala la especificación por escrito, la factura y la fecha de entrega comprometida."
+    }
+  ],
+  "/blog/categoria/mantenimiento/": [
+    {
+      "q": "¿Dónde se aborda la relación entre la capucha y la descontaminación?",
+      "a": "La guía sobre exposición ocupacional reúne esos temas junto con el uso del ERA y las vías de entrada de contaminantes."
+    },
+    {
+      "q": "¿Qué temas de mantenimiento del cilindro aparecen en el índice?",
+      "a": "La guía del cilindro de fibra de carbono aborda la inspección y la prueba hidrostática junto con la lectura de la etiqueta."
+    },
+    {
+      "q": "¿Qué antecedentes considera la guía de inspección del casco?",
+      "a": "La guía organiza la revisión por condición y por antecedentes de calor, impacto o contaminación."
+    },
+    {
+      "q": "¿Dónde encuentro el tema de descontaminación del traje?",
+      "a": "La lectura de lavado y descontaminación aborda ese tema dentro del mantenimiento del traje."
+    },
+    {
+      "q": "¿Dónde se aborda el registro de inspección y lavado del traje?",
+      "a": "El artículo sobre vida útil del traje estructural relaciona el retiro del equipo con su historial de mantenimiento."
+    },
+    {
+      "q": "¿Qué artículos de mantenimiento tratan el casco y el cilindro por separado?",
+      "a": "La categoría incluye una lectura sobre reemplazo de casco y otra sobre cilindros de fibra de carbono del ERA."
+    },
+    {
+      "q": "¿Qué dos revisiones menciona la introducción de mantenimiento?",
+      "a": "La introducción distingue entre inspección de rutina e inspección avanzada."
+    },
+    {
+      "q": "¿Qué guías de mantenimiento se centran en el traje?",
+      "a": "El listado incluye lavado y descontaminación del traje y una lectura específica sobre su vida útil."
+    }
+  ],
+  "/blog/categoria/normas/": [
+    {
+      "q": "¿Qué datos de identificación se revisan en la guía de etiquetas?",
+      "a": "El artículo incluye fecha, talla e instrucciones de cuidado junto con los datos normativos que aparecen en la etiqueta."
+    },
+    {
+      "q": "¿Qué guía relaciona el riesgo del centro de trabajo con el equipo de brigada?",
+      "a": "La guía sobre NOM-002-STPS-2010 organiza la consulta de requisitos y documentación para la brigada."
+    },
+    {
+      "q": "¿Qué guía del índice se centra en la transición a NFPA 1970?",
+      "a": "El artículo dedicado a los cambios de NFPA 1970 reúne el tema para la consulta de trajes de bombero."
+    },
+    {
+      "q": "¿Qué guía de normas sirve al recibir una prenda?",
+      "a": "La lectura sobre la etiqueta del traje organiza los datos que se revisan al recibir el equipo."
+    },
+    {
+      "q": "¿Qué artículo trata el equipo para una brigada del centro de trabajo?",
+      "a": "El listado normativo incluye la guía de NOM-002-STPS-2010 dedicada a la brigada contra incendio."
+    },
+    {
+      "q": "¿Dónde se explica cómo citar la norma anterior en un pliego?",
+      "a": "La guía sobre lo que cambió de NFPA 1971 a NFPA 1970 incluye el tema del pliego."
+    },
+    {
+      "q": "¿Qué datos de cuidado se pueden revisar junto con la talla?",
+      "a": "La lectura sobre etiquetas incluye las instrucciones de cuidado, la fecha y la talla."
+    },
+    {
+      "q": "¿Qué guía plantea qué ocurre con los certificados anteriores?",
+      "a": "El resumen del artículo sobre el cambio de NFPA 1971 a NFPA 1970 incluye la cuestión de los certificados anteriores."
+    }
+  ],
+  "/blog/": [
+    {
+      "q": "¿Qué lectura ayuda a comparar cámaras térmicas para bomberos?",
+      "a": "«Cámara térmica para bomberos: cómo funciona y cómo elegirla». Cámara térmica para bomberos: cómo funciona, para qué sirve, qué especificaciones comparar, errores de lectura y cómo entrenar a tu personal antes de usarla."
+    },
+    {
+      "q": "¿Qué artículo trata la exposición ocupacional de los bomberos?",
+      "a": "«Cáncer en bomberos: cómo reducir la exposición». Cáncer en bomberos: qué dijo la IARC, por dónde entran los contaminantes y qué hábitos de capucha, ERA y descontaminación reducen la exposición de tu gente."
+    },
+    {
+      "q": "¿Dónde se explica cómo probar la talla de una bota forestal?",
+      "a": "«Cómo elegir bota forestal para combatiente». Cómo elegir bota forestal: piel, agujetas, caña alta, suela de tacos, talla en pendiente, domado y cuidado. Lo que necesita saber tu brigada antes de comprar."
+    },
+    {
+      "q": "¿Qué artículo distingue cuerda estática y dinámica para rescate?",
+      "a": "«Cuerda estática o dinámica: cuál usar en rescate». Cuerda estática o dinámica para rescate: en qué se diferencian, cuándo usar cada una, clases NFPA, diámetros, inspección y cómo comprarla sin errores."
+    },
+    {
+      "q": "¿Dónde se explica qué es un EEBD?",
+      "a": "«ERA de escape (EEBD): qué es y dónde colocarlo». Qué es un EEBD o ERA de escape: tipos, duración, diferencia con un ERA de combate, cuántos necesitas, dónde colocarlos y cómo inspeccionarlos."
+    },
+    {
+      "q": "¿Qué lectura compara guantes de extricación?",
+      "a": "«Guantes de extricación: resistencia al corte y destreza». Guantes de extricación: cómo leer los niveles de corte ANSI/ISEA 105 y EN 388, en qué se diferencian del estructural y cómo elegirlos y probarlos."
+    },
+    {
+      "q": "¿Qué guía está dedicada a la herramienta Pulaski?",
+      "a": "«Pulaski: qué es, partes y cómo se usa». Qué es una Pulaski, cómo se usa en la línea de control, cómo se afila y cuándo conviene una McLeod. Guía práctica para brigadas forestales."
+    },
+    {
+      "q": "¿Qué lectura compara kits estructurales, forestales y de brigadista?",
+      "a": "«Kit de bombero: estructural, brigadista o forestal». Kit de bombero estructural, brigadista o forestal: qué trae cada uno, modelos que surtimos, normas, cómo elegir el tuyo y los errores que encarecen la compra."
+    }
+  ],
+  "/blog/pagina/2/": [
+    {
+      "q": "¿Qué lectura se dedica al traje encapsulado nivel A?",
+      "a": "«Traje encapsulado nivel A: colocación, prueba y retiro». Traje encapsulado nivel A: cómo se prueba a presión, cómo se coloca con ayudante, cuánto tiempo se puede trabajar, cómo se retira y cuándo sacarlo de servicio."
+    },
+    {
+      "q": "¿Qué guía reúne PASS, cámara térmica y lámpara de casco?",
+      "a": "«Accesorios para bombero». Accesorios para bombero: qué revisar en dispositivo PASS, cámara térmica, lámpara Streamlight Vantage, goggles ESS Striketeam XTO y maleta Romak BPS1005."
+    },
+    {
+      "q": "¿Qué modelos de botas puedo comparar en una sola guía?",
+      "a": "«Botas de bombero: modelos comparados». Botas de bombero: comparación de Workman Fire, Sköld Workman, Croydon Filtrex, Fire Ranger y Strong Fire por tipo, materiales, altura, componentes y norma declarada."
+    },
+    {
+      "q": "¿Qué lectura compara la monja tradicional con la capucha antipartículas?",
+      "a": "«Capucha de bombero tradicional vs antipartículas». Capucha de bombero o monja de bombero: compara construcción tradicional y barrera de partículas, modelos PAC II, CAP1005 y FPEN, interfaz, lavado y retiro."
+    },
+    {
+      "q": "¿Dónde encuentro una comparación de cascos Bullard?",
+      "a": "«Casco Bullard para bombero». Casco Bullard: compara FH911H forestal, LTX estructural y UST LW estilo Nueva York por material, norma declarada, peso, accesorios, compatibilidad e inspección."
+    },
+    {
+      "q": "¿Dónde encuentro una lista de verificación para equipo de brigada?",
+      "a": "«Checklist de equipo para brigadas contra incendio». Lista de verificación del equipo indispensable para brigadas contra incendio por nivel de actuación, con lo que exige la NOM-002-STPS-2010 y los documentos que conviene tener a la mano."
+    },
+    {
+      "q": "¿Qué guía explica los datos de la etiqueta de un cilindro de ERA?",
+      "a": "«Cilindro de fibra de carbono para ERA». Cilindro de fibra de carbono para ERA: construcción, presión de 4,500 psi, autonomía nominal, etiqueta DOT, inspección, prueba hidrostática, carga y almacenamiento."
+    },
+    {
+      "q": "¿Qué lectura explica cómo revisar la etiqueta al recibir un traje?",
+      "a": "«Cómo leer la etiqueta del traje de bombero». Etiqueta del traje de bombero: qué datos debe tener, cómo revisar norma, certificación, fecha, talla e instrucciones de cuidado al recibir, licitar y mantener equipo estructural."
+    }
+  ],
+  "/blog/pagina/3/": [
+    {
+      "q": "¿Qué lectura trata el reemplazo del casco de bombero?",
+      "a": "«Cuándo reemplazar el casco de bombero». Cuándo reemplazar el casco de bombero: criterios de inspección por condición, daño por calor, impacto o contaminantes, registro de usuario y compra de reposición compatible."
+    },
+    {
+      "q": "¿Dónde se analiza cuánto aporta cada pieza al peso del conjunto?",
+      "a": "«Cuánto pesa un traje de bombero y qué carga realmente llevas». Cuánto pesa un traje de bombero, qué agrega cada pieza del equipo y cómo reducir carga sin perder la protección que pide la operación."
+    },
+    {
+      "q": "¿Dónde se comparan hacha, Halligan y gancho bichero?",
+      "a": "«Hacha de bombero, barra Halligan y gancho». Hacha de bombero, barra Halligan y gancho bichero: funciones, datos de la Romak HAC1007, criterios de compra, cuidado y límites operativos."
+    },
+    {
+      "q": "¿Dónde se explica la compra de equipo por pieza para voluntarios?",
+      "a": "«Equipo para bomberos voluntarios: compra por pieza». Cómo equipar a un cuerpo de bomberos voluntarios con compra por pieza: prioridades, kits, tallas, donaciones, equipo usado, documentos y reposición escalonada."
+    },
+    {
+      "q": "¿Qué guía ayuda a distinguir las piezas del equipo completo?",
+      "a": "«Equipo de bombero completo: qué incluye por operación». Qué incluye un equipo de bombero completo para operación estructural, brigada, forestal o rescate, qué se asigna por persona y cómo comprarlo por kit o partida."
+    },
+    {
+      "q": "¿Qué lectura reúne el equipo de protección del combatiente forestal?",
+      "a": "«Equipo de protección para combatiente forestal». Equipo de protección para combatiente forestal: ropa, casco, goggles, guantes, botas y modelos publicados para armar una dotación de línea de fuego."
+    },
+    {
+      "q": "¿Qué artículo reúne cuerda, arnés y conectores para rescate vertical?",
+      "a": "«Equipo de rescate vertical». Equipo de rescate vertical: criterios para arnés, cuerda, mosquetones y kit; inspección, retiro, almacenamiento y registro por sistema."
+    },
+    {
+      "q": "¿Qué lectura organiza las herramientas según la operación?",
+      "a": "«Herramientas de un bombero». Herramientas de un bombero: qué llevar para entrada forzada, revisión, combate forestal, rescate, abastecimiento e iluminación, y cómo especificarlas por unidad."
+    }
+  ],
+  "/blog/pagina/4/": [
+    {
+      "q": "¿Qué guía se dedica al lavado del traje de bombero?",
+      "a": "«Cómo lavar y descontaminar el traje de bombero». Cómo lavar el traje de bombero: descontaminación en escena, lavado avanzado, secado, inspección de chaquetón, pantalonera, capucha y guantes, y criterios para retirarlo."
+    },
+    {
+      "q": "¿Qué artículo relaciona la manguera con sus acoples y adaptadores?",
+      "a": "«Mangueras contra incendio: tipos y conexiones». Manguera de bombero y manguera contra incendio: tipos, conexiones, pitón, llave de hidrante, selección, inspección, secado y control de inventario."
+    },
+    {
+      "q": "¿Qué lectura distingue las tres capas del traje?",
+      "a": "«De qué está hecho un traje de bombero estructural». De qué está hecho un traje de bombero: capas, materiales declarados de modelos estructurales y cómo pedir un composite verificable en cotización."
+    },
+    {
+      "q": "¿Qué guía del índice permite comparar los niveles Hazmat?",
+      "a": "«Niveles de protección Hazmat: A, B, C y D». Niveles de protección Hazmat A, B, C y D: qué cubre cada uno, qué respiración corresponde, cómo integrar traje encapsulado, botas y guantes químicos."
+    },
+    {
+      "q": "¿Dónde encuentro una guía de las partes del ERA?",
+      "a": "«Partes del equipo de respiración autónoma». Partes del equipo de respiración autónoma: máscara, regulador, reductor, manómetro, alarma, arnés, cilindro, válvula y PASS; función e inspección de cada componente."
+    },
+    {
+      "q": "¿Qué artículo organiza las partes de un traje estructural?",
+      "a": "«Partes del traje de bombero: sistema e interfaces». Las partes del traje de bombero, su función dentro del equipo estructural y qué revisar en fichas, tallas e interfaces antes de comprar o reponer."
+    },
+    {
+      "q": "¿Qué guía trata las quijadas de la vida y la cizalla hidráulica?",
+      "a": "«Quijadas de la vida: herramienta hidráulica de rescate». Quijadas de la vida y cizalla hidráulica: tipos, criterios de selección, fuente de poder, cuidado, EPP y límites de capacitación para rescate."
+    },
+    {
+      "q": "¿Qué lectura explica la sigla SCBA?",
+      "a": "«SCBA: qué es y cómo funciona». SCBA o equipo de aire autónomo: qué significa, cómo funciona el circuito abierto, sus componentes, autonomía nominal, ERA de combate, industrial y de escape."
+    }
+  ],
+  "/blog/pagina/5/": [
+    {
+      "q": "¿Qué lectura compara los tipos de casco para bombero?",
+      "a": "«Tipos de casco de bombero». Tipos de casco de bombero: tradicional, europeo, forestal, rescate técnico y brigada industrial; cómo comparar visor, uso, norma declarada e interfaz con capucha y máscara."
+    },
+    {
+      "q": "¿Dónde encuentro una comparación de tipos de guantes?",
+      "a": "«Guantes de bombero». Guantes de bombero: diferencias entre estructural, rescate, forestal y brigada; comparación de Firemax VI, FPGS y Fire Pro II, talla e inspección."
+    },
+    {
+      "q": "¿Qué guía distingue entre traje de aproximación y de entrada?",
+      "a": "«Traje aluminizado: aproximación vs entrada al fuego». Traje aluminizado de aproximación o de entrada: diferencia de riesgo, construcción, piezas, límites y datos publicados del Romak Fire Mark One MPX-8."
+    },
+    {
+      "q": "¿Dónde se compara el traje de extricación con el estructural?",
+      "a": "«Traje de extricación para rescate vehicular». Traje de extricación para rescate vehicular: piezas, riesgos, comparación con estructural, guantes, casco, herramienta hidráulica y descontaminación de escena."
+    },
+    {
+      "q": "¿Qué guía compara los modelos estructurales de Romak Fire?",
+      "a": "«Trajes estructurales Romak: comparativa de 5 modelos». Comparativa de trajes estructurales Romak Fire: composite, estatus declarado, configuración y criterios para seleccionar Protector, Profesional, Defender, Vantage o Maverick II."
+    },
+    {
+      "q": "¿Qué lectura compara botas de hule y botas de piel?",
+      "a": "«Cómo elegir botas de bombero: hule, piel y talla». Cómo elegir botas de bombero: diferencias entre hule y piel, talla mexicana, suela, puntera y datos que deben venir en la cotización."
+    },
+    {
+      "q": "¿Qué guía relaciona el casco con los demás elementos del equipo?",
+      "a": "«Cómo elegir casco de bombero: tipo y ajuste». Guía para elegir casco de bombero: tipos de uso, ajuste, suspensión, protección ocular y compatibilidad con el resto del equipo."
+    },
+    {
+      "q": "¿Qué artículo compara equipos de respiración autónoma para distintas operaciones?",
+      "a": "«Cómo elegir equipo de respiración autónoma». Cómo elegir equipo de respiración autónoma: combate o industrial, cilindros, máscaras, duración nominal, mantenimiento y criterios para una cotización comparable."
+    }
+  ],
+  "/blog/pagina/6/": [
+    {
+      "q": "¿Qué artículo aborda la NOM-002-STPS-2010 para brigadas?",
+      "a": "«NOM-002-STPS-2010: qué equipo necesita tu brigada». Qué pide la NOM-002-STPS-2010 para una brigada contra incendio, cómo cambia el equipo con el riesgo del centro de trabajo y qué documentar antes de comprar."
+    },
+    {
+      "q": "¿Dónde se compara Nomex IIIA con otras fibras?",
+      "a": "«Nomex IIIA: qué es y por qué se usa en trajes de bombero». Qué es Nomex IIIA, cómo se diferencia de PBI, Kevlar y algodón ignífugo, y qué revisar al elegir una prenda para bomberos o brigada."
+    },
+    {
+      "q": "¿Qué guía distingue uniforme de estación y equipo de protección?",
+      "a": "«Uniforme de bombero: qué incluye». Qué incluye el uniforme de bombero, cómo se diferencia del equipo de protección y qué pedir para estación, brigada, ataque estructural o incendio forestal."
+    },
+    {
+      "q": "¿En qué artículo se describen los cambios de la NFPA 1970?",
+      "a": "«NFPA 1971 explicada». NFPA 1971 explicada: qué cubría, cómo quedó dentro de la NFPA 1970 junto con las 1975, 1981 y 1982, qué pasa con los certificados anteriores y cómo citarla en un pliego."
+    },
+    {
+      "q": "¿Dónde se comparan los trajes estructurales con los de brigadista?",
+      "a": "«Traje estructural o de brigadista». En qué se diferencian de verdad, qué exige la NOM-002-STPS-2010 a una brigada industrial y cómo saber cuál corresponde a tu riesgo antes de pedir tres cotizaciones que no se pueden comparar."
+    },
+    {
+      "q": "¿Dónde se explican las siglas TPP y THL?",
+      "a": "«TPP y THL: los dos números del traje estructural». Qué mide el TPP, qué mide el THL, por qué van en direcciones opuestas y qué valores pedir en tu cotización para que dos ofertas sean realmente comparables."
+    },
+    {
+      "q": "¿Qué guía del blog trata el retiro del traje estructural?",
+      "a": "«Vida útil del traje de bombero». Por qué el traje estructural se retira a los diez años de fabricado, qué régimen de inspección y lavado marca la NFPA 1850 y cómo llevar el registro sin volverlo un trámite imposible."
+    },
+    {
+      "q": "¿Qué guía ayuda a preparar el expediente de compra de trajes?",
+      "a": "«Licitación de trajes para bomberos». Qué documentos pide un pliego mexicano de equipo contra incendios, qué descalifica una propuesta y cómo armar el expediente técnico completo antes de la junta de aclaraciones."
+    }
+  ]
+}

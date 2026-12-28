@@ -13,6 +13,7 @@ meta:
   - "NFPA 1930"
 resumen: "Cámara térmica para bomberos: cómo funciona, para qué sirve, qué especificaciones comparar, errores de lectura y cómo entrenar a tu personal antes de usarla."
 ancla: "Cámara térmica para bomberos"
+relatedServices: [{"href": "/accesorios/camara-termica/", "label": "Cámara térmica para bomberos: búsqueda y ataque"}]
 categoria: "equipo"
 fecha: 2026-10-05
 autor: "Equipo técnico LORICA"

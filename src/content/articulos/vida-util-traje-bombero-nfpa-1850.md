@@ -12,6 +12,7 @@ meta:
   - "Revisión anual a fondo"
   - "Bitácora por elemento"
 resumen: "Por qué el traje estructural se retira a los diez años de fabricado, qué régimen de inspección y lavado marca la NFPA 1850 y cómo llevar el registro sin volverlo un trámite imposible."
+relatedServices: [{"href": "/trajes/estructural/", "label": "Traje de bombero estructural para ataque interior"}]
 categoria: "mantenimiento"
 familia: "estructural"
 productos:

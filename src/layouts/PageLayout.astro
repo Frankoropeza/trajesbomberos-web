@@ -4,8 +4,10 @@
 // El hero es EXACTAMENTE el mismo componente que usa la home:
 // misma retícula, mismo padding, misma escala tipográfica.
 // Las migas se generan desde la ruta, no se escriben a mano.
+import encabezados from '../data/encabezados.json';
 import BaseLayout from '@layouts/BaseLayout.astro';
-import Breadcrumbs from '@components/Breadcrumbs.astro';
+import FAQWithContact from '@components/FAQWithContact.astro';
+import { completarFaqDePagina } from '@lib/faq';
 import Hero from '@components/Hero.astro';
 import SectionMenu from '@components/SectionMenu.astro';
 import type { SchemaInput } from '@lib/seo';
@@ -66,6 +68,14 @@ const {
   hideFooterCta,
 } = Astro.props;
 
+const preguntas = completarFaqDePagina(path, faqs);
+const nuevoH1 = [h1, h1Accent].filter(Boolean).join(' ') === title
+  ? (encabezados as Record<string, string>)[path] : undefined;
+const acentoVisible = nuevoH1 && h1Accent && !nuevoH1.endsWith(h1Accent) ? undefined : h1Accent;
+const tituloVisible = nuevoH1
+  ? (acentoVisible ? nuevoH1.slice(0, -acentoVisible.length).trimEnd() : nuevoH1)
+  : h1;
+
 // Migas derivadas de la ruta: home (keyword) › [padre] › actual
 const parents = parent ? (Array.isArray(parent) ? parent : [parent]) : [];
 const crumbs = [
@@ -80,7 +90,7 @@ const crumbs = [
   description={description}
   path={path}
   keywords={keywords}
-  faqs={faqs}
+  faqs={preguntas}
   directoryItems={directoryItems}
   article={article}
   breadcrumbs={crumbs}
@@ -95,12 +105,11 @@ const crumbs = [
   hideWhatsAppFloat={hideWhatsAppFloat}
   hideFooterCta={hideFooterCta}
 >
-  <Breadcrumbs items={crumbs} />
 
   <Hero
     eyebrow={eyebrow}
-    title={h1}
-    accent={h1Accent}
+    title={tituloVisible}
+    accent={acentoVisible}
     subtitle={lead}
     descRight={descRight}
     meta={meta}
@@ -110,4 +119,7 @@ const crumbs = [
   <SectionMenu items={menuItems} cta={menuCta} ctaInterno={menuCtaInterno} />
 
   <slot />
+  {!faqs?.length && preguntas.length > 0 && <section class="section">
+    <div class="container"><h2>Preguntas sobre {[tituloVisible, acentoVisible].filter(Boolean).join(' ')}</h2><FAQWithContact data-fwc-modulo items={preguntas} /></div>
+  </section>}
 </BaseLayout>

@@ -13,6 +13,7 @@ meta:
   - "Compra por pieza"
 resumen: "Cuánto pesa un traje de bombero, qué agrega cada pieza del equipo y cómo reducir carga sin perder la protección que pide la operación."
 ancla: "Cuánto pesa un traje de bombero"
+relatedServices: [{"href": "/trajes/estructural/", "label": "Traje de bombero estructural para ataque interior"}]
 categoria: "especificacion"
 familia: "estructural"
 fecha: 2026-09-29

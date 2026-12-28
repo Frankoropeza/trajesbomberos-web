@@ -28,7 +28,7 @@ interface Props {
   incluyeMas?: number;
   badge?: string;
   href?: string;
-  ctaLabel: 'Ver equipo' | 'Conocer la categoría' | 'Solicitar cotización' | 'Armar mi conjunto';
+  ctaLabel?: string;
   waNombre?: string;
   extra?: { label: string; href: string }[];
 }
@@ -46,7 +46,6 @@ const {
   incluyeMas = 0,
   badge,
   href,
-  ctaLabel,
   waNombre = titulo,
   extra = [],
 } = Astro.props as Props;
@@ -100,10 +99,10 @@ const wa = waUrl(WA_MESSAGES.categoria(waNombre));
     )}
     <div class="cc__cta">
       {href ? (
-        <span aria-hidden="true">{ctaLabel}</span>
+        <span aria-hidden="true">{titulo}</span>
       ) : (
-        <a href={wa} target="_blank" rel="noopener nofollow" aria-label={`Solicitar cotización de ${titulo} por WhatsApp (se abre en otra pestaña)`}>
-          {ctaLabel}
+        <a href={wa} target="_blank" rel="noopener nofollow" aria-label={`${titulo} por WhatsApp`}>
+          {titulo}
         </a>
       )}
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
@@ -159,7 +158,7 @@ const wa = waUrl(WA_MESSAGES.categoria(waNombre));
     gap: 0.25rem;
     text-align: center;
     color: var(--color-gray);
-    font-size: 0.8rem;
+    font-size: .875rem;
     background: repeating-linear-gradient(45deg, var(--color-light) 0 12px, var(--color-gray-light) 12px 24px);
   }
   .cc__placeholder strong { font: 800 2rem/1 var(--font-display); color: var(--color-ink); }
@@ -168,7 +167,7 @@ const wa = waUrl(WA_MESSAGES.categoria(waNombre));
   .cc__op {
     margin: 0;
     color: var(--color-primary);
-    font-size: 0.75rem;
+    font-size: .875rem;
     font-weight: 800;
     letter-spacing: 0.07em;
     text-transform: uppercase;
@@ -178,7 +177,7 @@ const wa = waUrl(WA_MESSAGES.categoria(waNombre));
   .cc__link { color: inherit; text-decoration: none; }
   /* Enlace estirado: toda la card es clicable sin anidar <a> */
   .cc__link::after { content: ''; position: absolute; inset: 0; z-index: 1; }
-  .cc__link:focus-visible { outline: none; }
+  .cc__link:focus-visible { outline: 2px solid transparent; }
   .cc__status {
     align-self: flex-start;
     margin: 0;
@@ -186,7 +185,7 @@ const wa = waUrl(WA_MESSAGES.categoria(waNombre));
     background: var(--color-light);
     border: 1px dashed var(--color-gray-soft);
     color: var(--color-dark);
-    font-size: 0.75rem;
+    font-size: .875rem;
     font-weight: 800;
   }
   .cc__desc { margin: 0; color: var(--color-gray); font-size: 0.9rem; line-height: 1.55; }
@@ -197,14 +196,14 @@ const wa = waUrl(WA_MESSAGES.categoria(waNombre));
     background: var(--color-light);
     border-left: 3px solid var(--color-primary);
     color: var(--color-dark);
-    font-size: 0.78rem;
+    font-size: .875rem;
     font-weight: 700;
     line-height: 1.35;
   }
   .cc__norma span {
     display: block;
     color: var(--color-gray);
-    font-size: 0.75rem;
+    font-size: .875rem;
     font-weight: 800;
     letter-spacing: 0.08em;
     text-transform: uppercase;
@@ -212,7 +211,7 @@ const wa = waUrl(WA_MESSAGES.categoria(waNombre));
   .cc__incluye-t {
     margin: 0.15rem 0 0.25rem;
     color: var(--color-gray);
-    font-size: 0.75rem;
+    font-size: .875rem;
     font-weight: 800;
     letter-spacing: 0.08em;
     text-transform: uppercase;
@@ -222,7 +221,7 @@ const wa = waUrl(WA_MESSAGES.categoria(waNombre));
     position: relative;
     padding-left: 1rem;
     color: var(--color-dark);
-    font-size: 0.8rem;
+    font-size: .875rem;
     line-height: 1.35;
   }
   .cc__incluye li::before {
@@ -234,12 +233,12 @@ const wa = waUrl(WA_MESSAGES.categoria(waNombre));
     height: 6px;
     background: var(--color-primary);
   }
-  .cc__mas { margin: 0.3rem 0 0; color: var(--color-gray); font-size: 0.75rem; font-weight: 700; }
+  .cc__mas { margin: 0.3rem 0 0; color: var(--color-gray); font-size: .875rem; font-weight: 700; }
   .cc__meta {
     margin: auto 0 0;
     padding-top: 0.3rem;
     color: var(--color-dark);
-    font-size: 0.78rem;
+    font-size: .875rem;
     font-weight: 700;
   }
   .cc__meta::before {
@@ -259,7 +258,7 @@ const wa = waUrl(WA_MESSAGES.categoria(waNombre));
     align-items: center;
     gap: 0 0.8rem;
     margin: 0;
-    font-size: 0.8rem;
+    font-size: .875rem;
   }
   .cc__extra span { color: var(--color-gray); }
   .cc__extra a { font-weight: 800; min-height: 32px; display: inline-flex; align-items: center; }
@@ -289,20 +288,20 @@ const wa = waUrl(WA_MESSAGES.categoria(waNombre));
     .cc__media img { position: absolute; inset: 0; }
     .cc__media::after { inset: 0 0 0 auto; width: 5px; height: auto; }
     .cc__badge { display: none; }
-    .cc__code { top: 0.4rem; left: 0.4rem; font-size: 0.75rem; }
+    .cc__code { top: 0.4rem; left: 0.4rem; font-size: .875rem; }
     .cc__placeholder strong { font-size: 1.3rem; }
     .cc__body { gap: 0.3rem; padding: 0.8rem 0.85rem 0; }
-    .cc__op { font-size: 0.75rem; }
+    .cc__op { font-size: .875rem; }
     h3 { font-size: 1.05rem; }
     .cc__desc {
-      font-size: 0.84rem;
+      font-size: .875rem;
       display: -webkit-box;
       -webkit-line-clamp: 3;
       -webkit-box-orient: vertical;
       overflow: hidden;
     }
     .cc__chips, .cc__extra, .cc__norma, .cc__incluye { display: none; }
-    .cc__meta { font-size: 0.75rem; }
-    .cc__cta { margin: 0.4rem -0.85rem 0; padding: 0.6rem 0.85rem; min-height: 44px; font-size: 0.84rem; }
+    .cc__meta { font-size: .875rem; }
+    .cc__cta { margin: 0.4rem -0.85rem 0; padding: 0.6rem 0.85rem; min-height: 44px; font-size: .875rem; }
   }
 </style>

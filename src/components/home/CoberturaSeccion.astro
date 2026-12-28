@@ -1,0 +1,26 @@
+---
+import { MARCA } from '@config/site';
+import { REGIONES, estadosDeRegion, rutaEstado } from '@lib/directorio';
+import SectionHeading from '../SectionHeading.astro';
+---
+<section class="section section--dark">
+  <div class="container">
+    <SectionHeading dark eyebrow="Cobertura" title="Entrega de equipo" titleAccent="en los 32 estados"
+      duo={[`Coordinamos entregas en ${MARCA.cobertura}. Indica el estado y el lugar de entrega al solicitar la cotización.`,
+        'La propuesta identifica la configuración y las tallas de cada partida. Las condiciones de entrega quedan por escrito.']} />
+    <h3>Directorio de estaciones por entidad</h3>
+    <div class="regiones">
+      {REGIONES.map(region => <details>
+        <summary>{region.nombre}</summary>
+        <ul>{estadosDeRegion(region.slug).map(estado => <li><a href={rutaEstado(estado.slug)}>{estado.nombre}</a></li>)}</ul>
+      </details>)}
+    </div>
+    <a class="btn" href="/contacto/#mensaje">Datos para cotizar la entrega</a>
+  </div>
+</section>
+<style>
+  .regiones { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,14rem),1fr)); gap: var(--space-sm); align-items: start; margin-block: var(--space-md); }
+  details { padding: .6rem .8rem; border-block-start: 2px solid var(--color-accent); }
+  summary { cursor: pointer; font-weight: 700; }
+  details a { display: inline-block; min-height: 24px; color: var(--color-accent); }
+</style>

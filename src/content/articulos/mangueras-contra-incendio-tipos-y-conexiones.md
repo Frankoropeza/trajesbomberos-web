@@ -7,6 +7,7 @@ descRight: ["Cada partida se especifica por ambos extremos, longitud, construcci
 meta: ["Manguera de ataque", "Acoples y roscas", "Pitón", "Llave de hidrante"]
 resumen: "Manguera de bombero y manguera contra incendio: tipos, conexiones, pitón, llave de hidrante, selección, inspección, secado y control de inventario."
 ancla: "Mangueras contra incendio"
+relatedServices: [{"href": "/mangueras-y-accesorios/", "label": "Manguera contra incendio chiflones y accesorios"}]
 categoria: "herramientas-rescate"
 fecha: 2026-09-29
 autor: "Equipo técnico LORICA"

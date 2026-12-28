@@ -2,14 +2,19 @@
 // BaseLayout: metas por la regla de las 3 keywords + ÚNICO emisor
 // de JSON-LD (regla B3, via buildSchema). mobile.css se importa AL
 // FINAL del cascade para vencer estilos scoped.
+import { completarFaqDePagina } from '@lib/faq';
+import FAQWithContact from '@components/FAQWithContact.astro';
+import descripciones from '../data/descripciones.json';
 import { SITE } from '@config/site';
 import {
   buildKeywordTitle,
   buildKeywordDescription,
   buildSchema,
+  serializeJsonLd,
   metaAudit,
   type SchemaInput,
 } from '@lib/seo';
+import Breadcrumbs from '@components/Breadcrumbs.astro';
 import Topbar from '@components/Topbar.astro';
 import Header from '@components/Header.astro';
 import Footer from '@components/Footer.astro';
@@ -48,7 +53,7 @@ interface Props extends SchemaInput {
 
 const {
   pageType,
-  faqs,
+  faqs: preguntasPublicadas,
   directoryItems,
   breadcrumbs,
   article,
@@ -59,7 +64,7 @@ const {
   producto,
   webApplication,
   title = buildKeywordTitle(),
-  description = buildKeywordDescription(),
+  description: descripcionOriginal = buildKeywordDescription(),
   path = '/',
   keywords,
   ogImage: ogImagePath,
@@ -70,9 +75,11 @@ const {
   hideFooterCta = false,
 } = Astro.props;
 
+const description = (descripciones as Record<string, string>)[path] ?? descripcionOriginal;
 const canonical = new URL(path, SITE.url).href;
 const ogImage = new URL(ogImagePath ?? '/images/og-trajes-para-bomberos.png', SITE.url).href;
 const ogImageType = ogImagePath ? 'image/jpeg' : 'image/png';
+const faqs = completarFaqDePagina(path, preguntasPublicadas);
 const schemas = buildSchema({ pageType, faqs, directoryItems, breadcrumbs, article, product, collection, item, producto, estaciones, webApplication });
 
 const ogType = pageType === 'articulo' ? 'article' : 'website';
@@ -115,17 +122,19 @@ if (!audit.ok) console.warn(`[metaAudit] ${path}:`, audit.problems.join(' '));
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={ogImage} />
-    {schemas.map((s) => (
-      <script is:inline type="application/ld+json" set:html={JSON.stringify(s)} />
-    ))}
+    <script is:inline type="application/ld+json" set:html={serializeJsonLd({ '@context': 'https://schema.org', '@graph': schemas })} />
     <Clarity />
   </head>
   <body>
     <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
     <Topbar />
     <Header />
+    {breadcrumbs?.length && <Breadcrumbs items={breadcrumbs} />}
     <main id="main-content">
       <slot />
+      {!preguntasPublicadas?.length && faqs.length > 0 && <section class="section">
+        <div class="container"><h2>Preguntas sobre {title}</h2><FAQWithContact items={faqs} /></div>
+      </section>}
     </main>
     <Footer cta={footerCta} showCta={!hideFooterCta} />
     {!hideWhatsAppFloat && <WhatsAppFloat />}

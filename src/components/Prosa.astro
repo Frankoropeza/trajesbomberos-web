@@ -1,0 +1,8 @@
+---
+import type { MarkdownInstance } from 'astro';
+import ImagenProsa from './ImagenProsa.astro';
+
+interface Props { contenido: MarkdownInstance<Record<string, unknown>>['Content'] }
+const { contenido: Contenido } = Astro.props;
+---
+<Contenido components={{ img: ImagenProsa }} />

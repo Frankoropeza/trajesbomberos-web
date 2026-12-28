@@ -1,52 +1,24 @@
 ---
-// Topbar: izquierda frase de posicionamiento; derecha accesos de
-// contacto. El logotipo NO va aquí (vive en el Header, debajo).
-// El horario se oculta en móvil (mobile.css → .topbar__extra).
-import { CONTACT, WA_MESSAGES } from '@config/site';
-import { waUrl } from '@lib/wa';
+import { CONTACT, SITE, WA_MESSAGES } from '@config/site';
+import { waUrl, telUrl } from '@lib/wa';
 ---
-<div class="topbar">
-  <div class="container topbar__inner">
-    <p class="topbar__claim">{CONTACT.posicionamiento}</p>
-    <div class="topbar__contact">
-      <a class="topbar__corp" href="/empresa/">Proveedor de trajes para bomberos</a>
-      <span class="topbar__extra">{CONTACT.horario}</span>
-      <a href={`tel:${CONTACT.telefonoHref}`}>{CONTACT.telefono}</a>
-      <a href={waUrl(WA_MESSAGES.cotizar)} target="_blank" rel="noopener nofollow">Cotizar trajes por WhatsApp</a>
-    </div>
+<div class="topbar"><div class="container topbar__inner">
+  <strong>{SITE.topbarClaim}</strong>
+  <div class="topbar__contact">
+    <a class="topbar__corp" href="/empresa/">Proveedor de trajes para bomberos</a>
+    <span class="topbar__extra">{CONTACT.horario}</span>
+    <a class="email" href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a>
+    <a href={telUrl()} rel="nofollow">{CONTACT.telefono}</a>
+    <a href={waUrl(WA_MESSAGES.cotizar)} target="_blank" rel="noopener nofollow"><span class="topbar__extra">Cotizar trajes por&nbsp;</span>WhatsApp</a>
   </div>
-</div>
-
+</div></div>
 <style>
-  .topbar {
-    background: var(--color-ink);
-    color: var(--color-light);
-    font-size: 0.82rem;
-    min-height: var(--topbar-height);
-    display: flex;
-    align-items: center;
-  }
-  .topbar__inner {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 1rem;
-    width: 100%;
-  }
-  .topbar__claim { margin: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .topbar__contact { display: flex; gap: 1rem; align-items: center; flex-shrink: 0; }
-  .topbar__contact a { color: var(--color-accent); text-decoration: none; font-weight: 600; }
-  .topbar__contact a { white-space: nowrap; }
-  .topbar__corp { color: var(--color-light); }
-  @media (hover: hover) {
-    .topbar__corp:hover { color: var(--color-accent); text-decoration: underline; }
-  }
-  /* Bajo 1280 px el enlace corporativo vive en el cajón del menú. */
-  @media (max-width: 1279px) { .topbar__contact .topbar__corp { display: none; } }
-  @media (max-width: 639px) {
-    .topbar__extra,
-    .topbar__claim { display: none; }
-    .topbar__contact { width: 100%; justify-content: space-between; }
-    .topbar__contact a { display: inline-flex; align-items: center; min-height: 44px; }
-  }
+  .topbar { background: var(--color-ink); color: white; border-bottom: 2px solid var(--c-primary); font-size: .875rem; }
+  .topbar__inner, .topbar__contact { display: flex; align-items: center; gap: .7rem; }
+  .topbar__inner { justify-content: space-between; min-height: var(--topbar-height); }
+  .topbar__contact { column-gap: var(--space-fluid-12-24); }
+  .topbar a:is(:hover, :focus-visible) { text-decoration: underline; }
+  a { text-decoration: none; display: inline-flex; align-items: center; min-height: 32px; color: var(--color-accent); }
+  @media (max-width: 1099px) { .topbar__corp, .topbar__extra { display: none; } }
+  @media (max-width: 639px) { .topbar__contact .email { display: none !important; } }
 </style>

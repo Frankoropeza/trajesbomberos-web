@@ -28,10 +28,17 @@ if (!lista) {
 }
 modelos = modelos.filter((m) => m.id !== exclude);
 if (limit) modelos = modelos.slice(0, limit);
+const fotos = new Set<string>();
+const tarjetas = modelos.map(modelo => {
+  const tarjeta = tileDeModelo(modelo);
+  if (!tarjeta.img || fotos.has(tarjeta.img)) return { ...tarjeta, img: '' };
+  fotos.add(tarjeta.img);
+  return tarjeta;
+});
 ---
 {modelos.length > 0 && (
   <TileGrid {cols}>
-    {modelos.map((m) => <TileCard {...tileDeModelo(m)} />)}
+    {tarjetas.map(tarjeta => <TileCard {...tarjeta} />)}
   </TileGrid>
 )}
 

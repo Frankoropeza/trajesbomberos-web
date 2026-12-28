@@ -13,6 +13,7 @@ meta:
   - "Inspección por turno"
 resumen: "Qué es un EEBD o ERA de escape: tipos, duración, diferencia con un ERA de combate, cuántos necesitas, dónde colocarlos y cómo inspeccionarlos."
 ancla: "ERA de escape EEBD"
+relatedServices: [{"href": "/equipo-de-respiracion-autonoma/era-de-escape/", "label": "ERA de escape EEBD para evacuación de corta duración"}]
 categoria: "equipo"
 fecha: 2026-10-05
 autor: "Equipo técnico LORICA"

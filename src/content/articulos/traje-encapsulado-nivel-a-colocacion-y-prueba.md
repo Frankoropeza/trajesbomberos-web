@@ -13,6 +13,7 @@ meta:
   - "NFPA 1990"
 resumen: "Traje encapsulado nivel A: cómo se prueba a presión, cómo se coloca con ayudante, cuánto tiempo se puede trabajar, cómo se retira y cuándo sacarlo de servicio."
 ancla: "Traje encapsulado: colocación y prueba"
+relatedServices: [{"href": "/trajes/hazmat/traje-encapsulado-nivel-a/", "label": "Traje encapsulado nivel A para vapor químico"}]
 categoria: "especificacion"
 familia: "hazmat"
 fecha: 2026-10-05

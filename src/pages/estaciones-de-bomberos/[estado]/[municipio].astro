@@ -6,6 +6,7 @@
 // sólido + SectionMenu) → aviso 911 → retícula con sidebar → secciones duo.
 // Textos editoriales propios: src/data/directorio-municipios/<estado>--<municipio>.json
 // (encargo D6 de Codex, revisado por Claude). Cero cifras escritas a mano.
+import { preguntasDirectorio } from '@lib/faq';
 import PageLayout from '@layouts/PageLayout.astro';
 import SectionHeading from '@components/SectionHeading.astro';
 import TileGrid from '@components/home/TileGrid.astro';
@@ -58,6 +59,8 @@ const title = [t1, `Bomberos en ${NOM}: ${est(n)} y contacto oficial`, `Bomberos
 const d1 = `${est(n)} de bomberos en ${NOM}${OFICIAL ? ` (${OFICIAL})` : ''}, ${e.nombre}: quién opera cada una, teléfono oficial y ubicación. Equipo con CFDI 4.0.`;
 const description = d1.length <= 160 ? d1 : `${est(n)} de bomberos en ${NOM}, ${e.nombre}: quién opera cada una, teléfono oficial y ubicación.`;
 const keywords = [`bomberos en ${NOM}`, `estaciones de bomberos en ${NOM}`, `bomberos ${enEstado(e)}`] as const;
+
+const faqs = preguntasDirectorio(ed.faqs, `${NOM}, ${e.nombre}`, m.estaciones);
 
 const menuItems = [
   { label: 'Estaciones', href: '#estaciones' },
@@ -117,7 +120,7 @@ const ctaText = `Con ${MARCA.experiencia} de experiencia, ${MARCA.nombre} cotiza
   lead={ed.lead}
   meta={[est(n), ...(conTel.length ? [`${nf(conTel.length)} con teléfono oficial`] : []), e.nombre, `Revisión: ${REVISION}`]}
   descRight={[]}
-  faqs={ed.faqs}
+  faqs={faqs}
   collection={collection}
   estaciones={estacionesSchema}
 >
@@ -147,7 +150,7 @@ const ctaText = `Con ${MARCA.experiencia} de experiencia, ${MARCA.nombre} cotiza
               title={`Teléfonos de bomberos en ${NOM}`}
               duo={[
                 `${conTel.length === n ? `Las ${nf(n)} estaciones tienen` : `${nf(conTel.length)} de las ${est(n)} tienen`} un teléfono publicado por la propia corporación o por una dependencia de gobierno. Úsalo para coordinar capacitaciones, dictámenes, donativos o compras.`,
-                `¿Buscas la información de consulta ciudadana? El directorio de <a href="https://bombero.mx/directorio/${e.slug}/">estaciones de bomberos ${enEstado(e)} en BOMBERO.MX</a> la reúne junto con la del resto del país.`,
+                `¿Buscas la información de consulta ciudadana? El directorio de <a rel="noopener external" href="https://bombero.mx/directorio/${e.slug}/">estaciones de bomberos ${enEstado(e)} en BOMBERO.MX</a> la reúne junto con la del resto del país.`,
               ]}
             />
             <DataTable
@@ -226,7 +229,7 @@ const ctaText = `Con ${MARCA.experiencia} de experiencia, ${MARCA.nombre} cotiza
         title={`Bomberos en ${NOM}: preguntas frecuentes`}
         duo={[`¿Tu corporación no aparece o cambió de teléfono o domicilio? Escríbenos por <a href="${waUrl(`Hola, quiero actualizar el dato de una estación de bomberos en ${NOM}.`)}" target="_blank" rel="noopener nofollow">WhatsApp</a> con el dato oficial y lo actualizamos en la siguiente revisión.`]}
       />
-      <FAQWithContact items={ed.faqs} />
+      <FAQWithContact items={faqs} />
     </div>
   </section>
 </PageLayout>
@@ -235,8 +238,8 @@ const ctaText = `Con ${MARCA.experiencia} de experiencia, ${MARCA.nombre} cotiza
   .dir-main { gap: 0; }
   .dir-sub { scroll-margin-top: calc(var(--sticky-offset) + 1rem); }
   .dir-sub + .dir-sub {
-    margin-top: clamp(3rem, 5vw, 4.5rem);
-    padding-top: clamp(3rem, 5vw, 4.5rem);
+    margin-top: clamp(3rem, 5vi, 4.5rem);
+    padding-top: clamp(3rem, 5vi, 4.5rem);
     border-top: var(--border);
   }
   .muni__grid {

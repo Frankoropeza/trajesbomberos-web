@@ -7,6 +7,7 @@ descRight: ["La selección inicia por tarea, usuario, interfaces y datos publica
 meta: ["Arnés", "Cuerda", "Mosquetones", "Registro"]
 resumen: "Equipo de rescate vertical: criterios para arnés, cuerda, mosquetones y kit; inspección, retiro, almacenamiento y registro por sistema."
 ancla: "Equipo de rescate vertical"
+relatedServices: [{"href": "/rescate/kit-de-rescate-vertical/", "label": "Kit de rescate vertical y técnicas de rescate"}]
 categoria: "herramientas-rescate"
 fecha: 2026-09-29
 autor: "Equipo técnico LORICA"

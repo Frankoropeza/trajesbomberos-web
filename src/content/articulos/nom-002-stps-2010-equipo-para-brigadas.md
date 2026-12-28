@@ -8,6 +8,7 @@ descRight:
   - "El EPP se selecciona para conato, evacuación o una operación de mayor exposición; confundir esas tareas es comprar una prenda que no responde al riesgo."
 meta: ["NOM-002-STPS-2010", "Riesgo ordinario o alto", "Selección de EPP", "Capacitación"]
 resumen: "Qué pide la NOM-002-STPS-2010 para una brigada contra incendio, cómo cambia el equipo con el riesgo del centro de trabajo y qué documentar antes de comprar."
+relatedServices: [{"href": "/kits/kit-brigadista/", "label": "Kit brigadista contra incendio"}]
 categoria: "normas"
 familia: "brigadista"
 productos:

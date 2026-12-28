@@ -6,14 +6,19 @@
 // Campos accesibles (for/id), inputs a 16px (no-zoom iOS, en
 // mobile.css), honeypot. NUNCA hardcodea un número (regla D4).
 // El schema FAQPage NO se emite aquí (regla B3: BaseLayout).
+import { completarFaqDePagina as completarFaq } from '@lib/faq';
+import { stripTags } from '@lib/faq-texto';
 import { CONTACT } from '@config/site';
 
 interface Props {
   items: { q: string; a: string }[];
+  'data-fwc-modulo'?: boolean;
   asunto?: string;
   boton?: string;
 }
-const { items, asunto, boton = 'Enviar cotización de trajes por WhatsApp' } = Astro.props;
+const { items: publicadas, asunto, boton = 'Enviar cotización de trajes por WhatsApp' } = Astro.props;
+
+const items = completarFaq(Astro.url.pathname, publicadas);
 
 const TIPOS = [
   'Cuerpo de bomberos',
@@ -25,12 +30,12 @@ const TIPOS = [
   'Otro',
 ];
 ---
-<div class="faqc-grid">
+<section class="faqc-grid" data-fwc-modulo={Astro.props['data-fwc-modulo'] === false ? undefined : ''} aria-label="Preguntas y contacto">
   <div class="faqc-list">
     {items.map((item, i) => (
-      <details class="faqc-item" open={i === 0}>
-        <summary><strong>{item.q}</strong></summary>
-        <p>{item.a}</p>
+      <details class="faq__item faqc-item" open={i === 0}>
+        <summary class="faq__q"><strong>{item.q}</strong></summary>
+        <div class="faq__a"><p>{stripTags(item.a)}</p></div>
       </details>
     ))}
   </div>
@@ -38,7 +43,7 @@ const TIPOS = [
   <aside class="faqc-card">
     <h3>¿Tu duda no está aquí?</h3>
     <p class="faqc-card__lead">Te respondemos por WhatsApp en el transcurso del día hábil.</p>
-    <form class="cform" id="faq-contact-form" data-wa={CONTACT.whatsapp} data-asunto={asunto}>
+    <form data-lead-form class="cform" id="faq-contact-form" data-wa={CONTACT.whatsapp} data-asunto={asunto}>
       <div class="cform__field">
         <label for="cf-nombre">Nombre (opcional)</label>
         <input type="text" id="cf-nombre" name="nombre" autocomplete="name" />
@@ -65,7 +70,7 @@ const TIPOS = [
       <a class="cform__tel" href={`tel:${CONTACT.telefonoHref}`}>Prefiero llamar directamente</a>
     </form>
   </aside>
-</div>
+</section>
 
 <script>
   // Sin imports: un import de @config/site arrastra las 36 fichas
@@ -97,7 +102,7 @@ const TIPOS = [
   });
 </script>
 
-<style>
+<style is:global>
   .faqc-grid {
     display: grid;
     grid-template-columns: 1.5fr 1fr;
@@ -158,10 +163,10 @@ const TIPOS = [
     background: var(--color-white);
     min-height: 48px;
   }
-  .cform__counter { align-self: flex-end; color: var(--color-gray); font-size: 0.75rem; }
+  .cform__counter { align-self: flex-end; color: var(--color-gray); font-size: .875rem; }
   .cform__hp { position: absolute; left: -9999px; }
   .cform__submit { width: 100%; }
-  .cform__note { font-size: 0.78rem; color: var(--color-gray); margin: 0.7rem 0; }
+  .cform__note { font-size: .875rem; color: var(--color-gray); margin: 0.7rem 0; }
   .cform__tel { display: flex; align-items: center; justify-content: center; min-height: 44px; text-align: center; font-size: 0.88rem; font-weight: 600; }
   @media (hover: hover) { .faqc-item summary:hover { color: var(--color-primary); } }
   @media (max-width: 767px) {
@@ -169,4 +174,5 @@ const TIPOS = [
     .faqc-card { order: -1; position: static; }
     .cform__submit { min-height: 48px; }
   }
+  .faqc-grid textarea { field-sizing: content; }
 </style>

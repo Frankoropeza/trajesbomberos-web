@@ -55,7 +55,7 @@ const { items, label, cols = 6 } = Astro.props as Props;
     background: var(--color-light);
     border-radius: var(--radius);
     color: var(--color-primary);
-    font-size: 0.78rem;
+    font-size: .875rem;
     font-weight: 800;
     text-align: center;
     font-variant-numeric: tabular-nums;
@@ -69,6 +69,6 @@ const { items, label, cols = 6 } = Astro.props as Props;
   @media (max-width: 767px) { .bc, .bc--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   @media (max-width: 639px) {
     .bc { gap: 0.5rem; }
-    .bc__btn { min-height: 48px; font-size: 0.86rem; }
+    .bc__btn { min-height: 48px; font-size: .875rem; }
   }
 </style>

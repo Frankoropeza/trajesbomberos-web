@@ -7,6 +7,7 @@ descRight: ["Material, capas, puño, talla y norma declarada se comparan por mod
 meta: ["Estructural y brigada", "Destreza con herramienta", "Puño y manga", "Inspección de pares"]
 resumen: "Guantes de bombero: diferencias entre estructural, rescate, forestal y brigada; comparación de Firemax VI, FPGS y Fire Pro II, talla e inspección."
 ancla: "Guantes de bombero"
+relatedServices: [{"href": "/guantes/", "label": "Guantes de bomberos estructurales, forestales y de rescate"}]
 categoria: "equipo"
 fecha: 2026-09-29
 autor: "Equipo técnico LORICA"

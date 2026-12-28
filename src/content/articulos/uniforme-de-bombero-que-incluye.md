@@ -12,6 +12,7 @@ meta:
   - "Brigada industrial"
   - "Compra por uso y talla"
 resumen: "Qué incluye el uniforme de bombero, cómo se diferencia del equipo de protección y qué pedir para estación, brigada, ataque estructural o incendio forestal."
+relatedServices: [{"href": "/trajes/", "label": "Trajes de bombero por tipo de riesgo"}]
 categoria: "comparativas"
 productos:
   - "/trajes/"

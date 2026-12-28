@@ -13,6 +13,7 @@ meta:
   - "Revisión por persona"
   - "Antes de cada simulacro"
 resumen: "Lista de verificación del equipo indispensable para brigadas contra incendio por nivel de actuación, con lo que exige la NOM-002-STPS-2010 y los documentos que conviene tener a la mano."
+relatedServices: [{"href": "/kits/kit-brigadista/", "label": "Kit brigadista contra incendio"}]
 categoria: "equipo"
 familia: "brigadista"
 productos:

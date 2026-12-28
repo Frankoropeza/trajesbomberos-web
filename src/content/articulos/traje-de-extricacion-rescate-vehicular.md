@@ -13,6 +13,7 @@ meta:
   - "Reposición por pieza"
 resumen: "Traje de extricación para rescate vehicular: piezas, riesgos, comparación con estructural, guantes, casco, herramienta hidráulica y descontaminación de escena."
 ancla: "Traje de extricación"
+relatedServices: [{"href": "/trajes/extricacion/", "label": "Traje de extricación para rescate vehicular"}]
 categoria: "comparativas"
 familia: "extricacion"
 fecha: 2026-09-29

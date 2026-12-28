@@ -4,6 +4,7 @@
 // brigadas, con artículo y cita literal verificada contra el texto oficial
 // (compuerta gate_g.py). Solo se genera para los estados con archivo en
 // src/data/leyes-proteccion-civil/<estado>.json (encargo G).
+import { completarFaq } from '@lib/faq';
 import PageLayout from '@layouts/PageLayout.astro';
 import SectionHeading from '@components/SectionHeading.astro';
 import TileGrid from '@components/home/TileGrid.astro';
@@ -43,6 +44,14 @@ const d1 = `${ley.nombreOficial}: qué exige a empresas, inmuebles y brigadas, c
 const description = d1.length <= 160 ? d1 : `Ley de Protección Civil ${DE}: qué exige a empresas, inmuebles y brigadas, con artículo y enlace al texto vigente.`;
 const keywords = [`ley de protección civil ${DE.replace(/^del? (la )?/, '')}`, `ley de protección civil del estado ${DE}`, `protección civil ${enEstado(e)}`] as const;
 
+const faqs = completarFaq(ley.faqs, [
+  { q: `¿Con qué nombre se publicó la ley de protección civil ${DE}?`,
+    a: `La ficha ${DE} identifica el texto como «${ley.nombreOficial}».` },
+  { q: `¿Dónde y cuándo se publicó la ley de protección civil ${DE}?`,
+    a: `La publicación ${DE} consta en ${ley.publicacion.medio} con fecha del ${fechaLarga(ley.publicacion.fecha)}.` },
+  { q: `¿Qué autoridad estatal identifica la ficha de protección civil ${DE}?`,
+    a: `La ficha ${DE} identifica a ${ley.autoridadEstatal.nombre} y cita ${ley.autoridadEstatal.articulo}.` },
+]);
 const menuItems = [
   { label: 'Qué regula', href: '#ficha' },
   { label: 'Obligaciones', href: '#obligaciones' },
@@ -89,13 +98,13 @@ const ctaText = `Con ${MARCA.experiencia} de experiencia, ${MARCA.nombre} cotiza
     `Revisión: ${REVISION}`,
   ]}
   descRight={[]}
-  faqs={ley.faqs}
+  faqs={faqs}
   article={article}
 >
   <aside class="aviso-ley container" aria-label="Aviso">
     <p>
       Resumen informativo, no es asesoría legal. El texto con validez es el publicado en
-      {ley.publicacion.medio}; consulta la <a href={ley.urlOficial} target="_blank" rel="noopener nofollow">versión vigente
+      {ley.publicacion.medio}; consulta la <a href={ley.urlOficial} target="_blank" rel="noopener external">versión vigente
       de la {ley.nombreOficial}</a> antes de tomar decisiones.
     </p>
   </aside>
@@ -160,11 +169,11 @@ const ctaText = `Con ${MARCA.experiencia} de experiencia, ${MARCA.nombre} cotiza
   <section class="section section--alt" id="faq">
     <div class="container">
       <SectionHeading eyebrow="Preguntas frecuentes" title={`Ley de Protección Civil ${DE}: preguntas frecuentes`} />
-      <FAQWithContact items={ley.faqs} />
+      <FAQWithContact items={faqs} />
       <div class="ley-fuentes">
         <p class="ley-fuentes__t">Fuentes</p>
         <ul>
-          {ley.fuentes.map((f) => <li><a href={f.url} target="_blank" rel="noopener nofollow">{f.nombre}</a></li>)}
+          {ley.fuentes.map((f) => <li><a href={f.url} target="_blank" rel="noopener external">{f.nombre}</a></li>)}
         </ul>
       </div>
     </div>
@@ -172,6 +181,7 @@ const ctaText = `Con ${MARCA.experiencia} de experiencia, ${MARCA.nombre} cotiza
 </PageLayout>
 
 <style>
+  .aviso-ley a, .ley-fuentes a { display: inline-block; min-height: 24px; }
   .aviso-ley { margin-top: 1.25rem; }
   .aviso-ley p {
     margin: 0;
@@ -182,7 +192,7 @@ const ctaText = `Con ${MARCA.experiencia} de experiencia, ${MARCA.nombre} cotiza
     font-size: 0.95rem;
     line-height: 1.55;
   }
-  .ley-sanciones { margin-top: clamp(2rem, 4vw, 3rem); }
+  .ley-sanciones { margin-top: clamp(2rem, 4vi, 3rem); }
   .ley-fuentes { margin-top: 2rem; font-size: 0.92rem; color: var(--color-gray); }
   .ley-fuentes__t { font-family: var(--font-display); font-weight: 600; margin: 0 0 0.4rem; color: var(--color-dark); }
   .ley-fuentes ul { margin: 0; padding-left: 1.1rem; }

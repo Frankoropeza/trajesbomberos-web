@@ -13,6 +13,7 @@ meta:
   - "EN 1891 · EN 892"
 resumen: "Cuerda estática o dinámica para rescate: en qué se diferencian, cuándo usar cada una, clases NFPA, diámetros, inspección y cómo comprarla sin errores."
 ancla: "Cuerda estática o dinámica"
+relatedServices: [{"href": "/rescate/cuerda-de-rescate/", "label": "Cuerda de rescate estática para trabajo en altura"}]
 categoria: "herramientas-rescate"
 fecha: 2026-10-05
 autor: "Equipo técnico LORICA"

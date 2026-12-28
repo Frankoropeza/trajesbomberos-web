@@ -1,0 +1,11 @@
+---
+import sharp from 'sharp';
+import { resolve } from 'node:path';
+import { dimensiones } from '@lib/img';
+
+interface Props { src: string; alt?: string; title?: string; width?: number; height?: number }
+const { src, alt = '', title, width, height } = Astro.props;
+const medida = width && height ? { width, height } : dimensiones(src) ??
+  (src.startsWith('/images/') ? await sharp(resolve('public', '.' + src)).metadata() : undefined);
+---
+<img {src} {alt} {title} width={medida?.width} height={medida?.height} loading="lazy" decoding="async" />

@@ -15,3 +15,7 @@ export function waUrl(message: string): string {
 export function franjaCta(sub?: string): { label: string; href: string; sub?: string } {
   return { label: 'Contacto y cotización', href: '/contacto/', sub };
 }
+
+export function telUrl(): string {
+  return `tel:${CONTACT.telefonoHref}`;
+}

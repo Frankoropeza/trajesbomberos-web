@@ -1,4 +1,5 @@
 ---
+import Prosa from '@components/Prosa.astro';
 // L3 · hub de sección del catálogo (/cascos/, /botas/, …) con la plantilla CategoriaL2, igual que
 // las L2. Texto: src/content/categorias/<seccion>.md (Zod estricto; sin .md, el build falla).
 // Datos de catálogo: tipos (cards y enlaces), modelos (retícula, tabla e ItemList) y guías.
@@ -57,4 +58,4 @@ const directoryItems = [
 ];
 const guias = await guiasL2(d);
 ---
-<CategoriaL2 {d} {tiles} {spotlights} {modelos} {filasModelos} {directoryItems} {guias} parent={l2DeSeccion(seccion.slug)}><Content /></CategoriaL2>
+<CategoriaL2 {d} {tiles} {spotlights} {modelos} {filasModelos} {directoryItems} {guias} parent={l2DeSeccion(seccion.slug)}><Prosa contenido={Content} /></CategoriaL2>

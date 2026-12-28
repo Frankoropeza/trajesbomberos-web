@@ -9,6 +9,7 @@ descRight:
 meta: ["Corte y golpe", "Apalancamiento", "Alcance controlado", "Resguardo por unidad"]
 resumen: "Hacha de bombero, barra Halligan y gancho bichero: funciones, datos de la Romak HAC1007, criterios de compra, cuidado y límites operativos."
 ancla: "Hacha de bombero y Halligan"
+relatedServices: [{"href": "/herramientas/barra-halligan/", "label": "Herramienta Halligan para bomberos y entrada forzada"}]
 categoria: "herramientas-rescate"
 fecha: 2026-09-29
 autor: "Equipo técnico LORICA"

@@ -13,6 +13,7 @@ meta:
   - "Capucha y máscara"
 resumen: "Tipos de casco de bombero: tradicional, europeo, forestal, rescate técnico y brigada industrial; cómo comparar visor, uso, norma declarada e interfaz con capucha y máscara."
 ancla: "Tipos de casco de bombero"
+relatedServices: [{"href": "/cascos/casco-estructural-tradicional/", "label": "Casco estructural tradicional para bombero estilo americano"}]
 categoria: "equipo"
 fecha: 2026-09-29
 autor: "Equipo técnico LORICA"

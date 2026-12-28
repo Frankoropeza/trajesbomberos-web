@@ -1,4 +1,5 @@
 ---
+import { relExterno } from '@lib/enlaces-externos';
 // EstacionCard: ficha de una estación dentro de la página de estado.
 // Homologada con las cards del sitio (borde superior rojo, franja de
 // tipo en rojo, botón principal al fondo). Solo muestra campos con
@@ -41,7 +42,7 @@ const compacta = telefonos.length === 0 && !s.direccion;
           <dd class="st__tels">{telefonos.map((t) => <a href={`tel:${telHref(t)}`}>{telTexto(t)}</a>)}</dd>
         </div>
       )}
-      {s.sitioWeb && (<div><dt>Sitio oficial</dt><dd><a href={s.sitioWeb} target="_blank" rel="nofollow noopener">{dominio(s.sitioWeb)}</a></dd></div>)}
+      {s.sitioWeb && (<div><dt>Sitio oficial</dt><dd><a href={s.sitioWeb} target="_blank" rel={relExterno(s.sitioWeb)}>{dominio(s.sitioWeb)}</a></dd></div>)}
     </dl>
 
     {servicios.length > 0 && (
@@ -56,12 +57,12 @@ const compacta = telefonos.length === 0 && !s.direccion;
       {fuentes.length > 0 && (
         <details class="st__src">
           <summary>{fuentes.length > 1 ? `Fuentes (${fuentes.length})` : 'Fuente'}</summary>
-          <p>{fuentes.map(([d, url]) => <a href={url} target="_blank" rel="nofollow noopener">{d} ↗</a>)}</p>
+          <p>{fuentes.map(([d, url]) => <a href={url} target="_blank" rel={relExterno(url)}>{d} ↗</a>)}</p>
         </details>
       )}
     </div>
 
-    <a class="st__cta" href={mapsUrl(s)} target="_blank" rel="nofollow noopener">
+    <a class="st__cta" href={mapsUrl(s)} target="_blank" rel="noopener external">
       <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12zm0-9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z" fill="currentColor" /></svg>
       Ubicación en Google Maps
     </a>
@@ -91,15 +92,15 @@ const compacta = telefonos.length === 0 && !s.direccion;
     background: var(--color-primary);
     color: var(--color-white);
     font-family: var(--font-display);
-    font-size: 0.75rem;
+    font-size: .875rem;
     font-weight: 800;
     letter-spacing: 0.08em;
     text-transform: uppercase;
   }
-  .st__rol { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--color-gray); text-align: right; }
+  .st__rol { font-size: .875rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--color-gray); text-align: right; }
   .st__body { display: flex; flex-direction: column; flex: 1; padding: 0.95rem 1.15rem 1.2rem; }
   .st__name { margin: 0; font-size: 1.05rem; line-height: 1.28; color: var(--color-dark); }
-  .st__corp { margin: 0.3rem 0 0; font-size: 0.84rem; color: var(--color-gray); line-height: 1.4; }
+  .st__corp { margin: 0.3rem 0 0; font-size: .875rem; color: var(--color-gray); line-height: 1.4; }
 
   .st__data { margin: 0.9rem 0 0; border-top: 1px solid rgb(20 22 26 / 0.12); }
   .st__data div {
@@ -109,7 +110,7 @@ const compacta = telefonos.length === 0 && !s.direccion;
     padding: 0.55rem 0;
     border-bottom: 1px solid rgb(20 22 26 / 0.12);
   }
-  dt { font-size: 0.75rem; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; color: var(--color-gray); padding-top: 0.12rem; }
+  dt { font-size: .875rem; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; color: var(--color-gray); padding-top: 0.12rem; }
   dd { margin: 0; font-size: 0.88rem; line-height: 1.45; color: var(--color-dark); overflow-wrap: anywhere; }
   dd a { color: var(--color-primary); font-weight: 700; text-decoration: none; }
   dd a:hover { text-decoration: underline; text-underline-offset: 3px; }
@@ -123,13 +124,13 @@ const compacta = telefonos.length === 0 && !s.direccion;
     background: var(--color-light);
     border: 1px solid rgb(20 22 26 / 0.1);
     border-radius: var(--radius);
-    font-size: 0.75rem;
+    font-size: .875rem;
     font-weight: 600;
     color: var(--color-dark);
   }
   .st__serv .st__more { color: var(--color-gray); }
 
-  .st__meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.3rem 1rem; margin: 0.85rem 0 1.1rem; font-size: 0.76rem; font-weight: 700; color: var(--color-gray); }
+  .st__meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.3rem 1rem; margin: 0.85rem 0 1.1rem; font-size: .875rem; font-weight: 700; color: var(--color-gray); }
   .st__ubi::before { content: ''; display: inline-block; width: 7px; height: 7px; margin-right: 0.4rem; border-radius: 50%; background: currentColor; vertical-align: 0.05em; }
   .st__ubi--exacta { color: #176b3a; }
   .st__src summary { cursor: pointer; list-style: none; text-decoration: underline; text-underline-offset: 2px; }
@@ -158,7 +159,7 @@ const compacta = telefonos.length === 0 && !s.direccion;
     border-radius: var(--radius);
     color: var(--color-primary);
     font-family: var(--font-display);
-    font-size: 0.86rem;
+    font-size: .875rem;
     font-weight: 800;
     text-align: center;
     text-decoration: none;

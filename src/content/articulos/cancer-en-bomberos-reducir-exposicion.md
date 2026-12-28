@@ -13,6 +13,7 @@ meta:
   - "NFPA 1850"
 resumen: "Cáncer en bomberos: qué dijo la IARC, por dónde entran los contaminantes y qué hábitos de capucha, ERA y descontaminación reducen la exposición de tu gente."
 ancla: "Cáncer en bomberos"
+relatedServices: [{"href": "/capuchas/", "label": "Monja para bombero y capuchas de protección"}]
 categoria: "mantenimiento"
 fecha: 2026-10-05
 autor: "Equipo técnico LORICA"

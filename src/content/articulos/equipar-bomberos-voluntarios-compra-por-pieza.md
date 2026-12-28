@@ -13,6 +13,7 @@ meta:
   - "Documentación de entrega"
 resumen: "Cómo equipar a un cuerpo de bomberos voluntarios con compra por pieza: prioridades, kits, tallas, donaciones, equipo usado, documentos y reposición escalonada."
 ancla: "Equipo para bomberos voluntarios"
+relatedServices: [{"href": "/kits/", "label": "Equipo de bombero completo estructural, brigadista y forestal"}]
 categoria: "licitacion"
 fecha: 2026-09-29
 autor: "Equipo técnico LORICA"

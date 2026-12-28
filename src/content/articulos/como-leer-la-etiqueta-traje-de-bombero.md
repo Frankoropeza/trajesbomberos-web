@@ -13,6 +13,7 @@ meta:
   - "Recepción de equipo"
 resumen: "Etiqueta del traje de bombero: qué datos debe tener, cómo revisar norma, certificación, fecha, talla e instrucciones de cuidado al recibir, licitar y mantener equipo estructural."
 ancla: "Etiqueta del traje de bombero"
+relatedServices: [{"href": "/trajes/estructural/", "label": "Traje de bombero estructural para ataque interior"}]
 categoria: "normas"
 familia: "estructural"
 fecha: 2026-09-29

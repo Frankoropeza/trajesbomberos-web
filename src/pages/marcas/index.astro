@@ -1,4 +1,5 @@
 ---
+import Prosa from '@components/Prosa.astro';
 // L2 · /marcas/ — plantilla CategoriaL2 (ver src/components/l2/CategoriaL2.astro). Sustituye a la
 // plantilla genérica [seccion] para esta ruta (reservada en src/pages/[seccion]/index.astro); las
 // páginas de marca /marcas/<slug>/ siguen saliendo de [seccion]/[slug].astro.
@@ -28,4 +29,4 @@ const directoryItems = [
 ];
 const guias = await guiasL2(d);
 ---
-<CategoriaL2 {d} {tiles} {spotlights} {modelos} {filasModelos} {directoryItems} {guias}><Content /></CategoriaL2>
+<CategoriaL2 {d} {tiles} {spotlights} {modelos} {filasModelos} {directoryItems} {guias}><Prosa contenido={Content} /></CategoriaL2>

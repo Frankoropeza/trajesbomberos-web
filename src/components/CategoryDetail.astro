@@ -1,4 +1,5 @@
 ---
+import { relExterno } from '@lib/enlaces-externos';
 import { responsive, SIZES } from '@lib/img';
 // CategoryDetail: bloque "a fondo". Dos columnas — información
 // detallada a la izquierda (título, párrafos, puntos clave y CTA)
@@ -32,7 +33,7 @@ const { eyebrow, title, paragraphs, points, ctaLabel, ctaHref, external = false,
       class="btn"
       href={ctaHref}
       target={external ? '_blank' : undefined}
-      rel={external ? 'noopener nofollow' : undefined}
+      rel={external ? relExterno(ctaHref) : undefined}
     >{ctaLabel}</a>
   </div>
 
@@ -56,7 +57,7 @@ const { eyebrow, title, paragraphs, points, ctaLabel, ctaHref, external = false,
   .detail-grid {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
-    gap: clamp(2rem, 5vw, 5rem);
+    gap: var(--space-fluid-32-80);
     align-items: start;
   }
   h2 { font-size: var(--fs-h2); margin: 0 0 1rem; text-wrap: balance; }
@@ -88,7 +89,7 @@ const { eyebrow, title, paragraphs, points, ctaLabel, ctaHref, external = false,
     background: var(--color-primary-light);
     border: 1px solid rgb(200 16 46 / 0.28);
     color: var(--color-primary);
-    font-size: 0.75rem;
+    font-size: .875rem;
     font-weight: 800;
     line-height: 1;
   }

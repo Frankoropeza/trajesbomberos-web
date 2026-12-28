@@ -8,6 +8,7 @@ descRight:
   - "La talla, suspensión y compatibilidad se verifican con el resto del equipo puesto, no frente a un espejo ni sólo por medida de cabeza."
 meta: ["Estructural", "Forestal", "Rescate", "Compatibilidad con ERA"]
 resumen: "Guía para elegir casco de bombero: tipos de uso, ajuste, suspensión, protección ocular y compatibilidad con el resto del equipo."
+relatedServices: [{"href": "/cascos/", "label": "Casco de bombero estructural, forestal y de rescate"}]
 categoria: "especificacion"
 productos:
   - "/cascos/"

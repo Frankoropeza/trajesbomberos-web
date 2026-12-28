@@ -7,6 +7,7 @@ descRight: ["Puntera, entresuela, suela, altura y norma declarada se validan por
 meta: ["Hule y piel", "Puntera y planta", "Tallas por usuario", "Cuidado sin calor directo"]
 resumen: "Botas de bombero: comparación de Workman Fire, Sköld Workman, Croydon Filtrex, Fire Ranger y Strong Fire por tipo, materiales, altura, componentes y norma declarada."
 ancla: "Botas de bombero"
+relatedServices: [{"href": "/botas/", "label": "Botas de bomberos estructurales, forestales y de brigada"}]
 categoria: "equipo"
 fecha: 2026-09-29
 autor: "Equipo técnico LORICA"

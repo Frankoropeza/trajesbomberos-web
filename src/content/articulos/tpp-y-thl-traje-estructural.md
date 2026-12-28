@@ -12,6 +12,7 @@ meta:
   - "Se leen juntos, nunca solos"
   - "Aplica al conjunto, no a la tela"
 resumen: "Qué mide el TPP, qué mide el THL, por qué van en direcciones opuestas y qué valores pedir en tu cotización para que dos ofertas sean realmente comparables."
+relatedServices: [{"href": "/trajes/estructural/", "label": "Traje de bombero estructural para ataque interior"}]
 categoria: "especificacion"
 familia: "estructural"
 productos:

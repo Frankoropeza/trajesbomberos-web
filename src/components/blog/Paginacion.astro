@@ -19,7 +19,7 @@ const { pagina, totalPaginas, total, base } = Astro.props;
       {pagina > 1 ? (
         <a
           href={paginaUrl(base, pagina - 1)}
-          aria-label="Artículos sobre trajes para bomberos, página anterior"
+          aria-label={`← Página ${pagina - 1}, artículos sobre trajes para bomberos`}
         >
           ← Página {pagina - 1}
         </a>
@@ -44,7 +44,7 @@ const { pagina, totalPaginas, total, base } = Astro.props;
       {pagina < totalPaginas ? (
         <a
           href={paginaUrl(base, pagina + 1)}
-          aria-label="Artículos sobre trajes para bomberos, página siguiente"
+          aria-label={`Página ${pagina + 1} →, artículos sobre trajes para bomberos`}
         >
           Página {pagina + 1} →
         </a>
@@ -62,7 +62,7 @@ const { pagina, totalPaginas, total, base } = Astro.props;
 
 <style>
   .paginacion {
-    margin-top: clamp(2rem, 4vw, 3rem);
+    margin-top: var(--space-fluid-32-48);
     padding-top: 1.25rem;
     border-top: var(--border);
   }
@@ -112,4 +112,5 @@ const { pagina, totalPaginas, total, base } = Astro.props;
     color: var(--color-gray);
     font-size: var(--fs-xs);
   }
+  .paginacion__controls, .paginacion__controls ol { min-width: 0; flex-wrap: wrap; }
 </style>

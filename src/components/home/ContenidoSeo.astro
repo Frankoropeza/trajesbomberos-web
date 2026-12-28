@@ -1,0 +1,13 @@
+---
+import { CONTENIDO_PORTADA } from '@config/site';
+---
+  <section class="section" aria-labelledby="contenido-portada">
+    <div class="container"><h2 id="contenido-portada">{CONTENIDO_PORTADA.title}</h2>
+      <div class="lectura"><p>Empieza por la operación. En el <a href="/trajes/">catálogo de trajes para bomberos</a> puedes comparar las familias y pasar del conjunto a la pieza que necesitas reponer.</p>
+      <p>Si ya tienes un modelo en mente, revisa en su ficha cómo se describe cada capa. La <a href="/blog/materiales-del-traje-de-bombero/">guía de materiales del traje</a> explica la diferencia entre capa exterior, barrera de humedad y barrera térmica.</p></div>
+    </div>
+  </section>
+<style>
+  .lectura { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 28rem), 1fr)); gap: var(--space-md); }
+  .lectura p { max-width: 68ch; }
+</style>

@@ -46,7 +46,7 @@ const ICONS: Record<IconKey, string> = {
     display: flex;
     gap: 0.9rem;
     align-items: flex-start;
-    padding: 1.6rem clamp(1rem, 2vw, 2.2rem);
+    padding: 1.6rem var(--space-fluid-16-35);
     border-left: var(--border);
   }
   .trustbar__item:first-child { border-left: 0; padding-left: 0; }
@@ -62,7 +62,7 @@ const ICONS: Record<IconKey, string> = {
     color: var(--color-primary);
   }
   .trustbar__title { margin: 0 0 0.15rem; font-size: 0.95rem; font-weight: 800; font-family: var(--font-display); color: var(--color-dark); }
-  p { margin: 0; font-size: 0.83rem; color: var(--color-gray); line-height: 1.5; }
+  p { margin: 0; font-size: .875rem; color: var(--color-gray); line-height: 1.5; }
 
   @media (max-width: 1023px) {
     .trustbar-grid { grid-template-columns: repeat(2, 1fr); }

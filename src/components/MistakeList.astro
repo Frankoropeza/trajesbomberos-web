@@ -52,14 +52,14 @@ const ERRORES: Error[] = [
   .mistake {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
-    gap: clamp(1.5rem, 4vw, 4rem);
+    gap: var(--space-fluid-24-64);
     padding: 1.4rem 0;
     border-bottom: var(--border);
     align-items: start;
   }
   .mistake__error { display: flex; gap: 0.9rem; align-items: baseline; }
   .mistake__n {
-    font-size: 0.78rem;
+    font-size: .875rem;
     font-weight: 800;
     color: var(--color-primary);
     letter-spacing: 0.06em;

@@ -13,6 +13,7 @@ meta:
   - "Aire respirable"
 resumen: "Cilindro de fibra de carbono para ERA: construcción, presión de 4,500 psi, autonomía nominal, etiqueta DOT, inspección, prueba hidrostática, carga y almacenamiento."
 ancla: "Cilindro de fibra de carbono para ERA"
+relatedServices: [{"href": "/equipo-de-respiracion-autonoma/cilindros-de-fibra-de-carbono/", "label": "Cilindros de fibra de carbono para ERA de 4,500 psi"}]
 categoria: "mantenimiento"
 fecha: 2026-09-29
 autor: "Equipo técnico LORICA"

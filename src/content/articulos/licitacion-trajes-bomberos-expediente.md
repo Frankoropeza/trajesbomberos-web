@@ -12,6 +12,7 @@ meta:
   - "CFDI 4.0"
   - "Junta de aclaraciones"
 resumen: "Qué documentos pide un pliego mexicano de equipo contra incendios, qué descalifica una propuesta y cómo armar el expediente técnico completo antes de la junta de aclaraciones."
+relatedServices: [{"href": "/trajes/", "label": "Trajes de bombero por tipo de riesgo"}]
 categoria: "licitacion"
 productos:
   - "/trajes/"

@@ -21,7 +21,7 @@ const { stats } = Astro.props as Props;
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 1.25rem;
     list-style: none;
-    margin: 0 0 clamp(2rem, 3.5vw, 3rem);
+    margin: 0 0 var(--space-fluid-32-48);
     padding: 0;
   }
   .sr__item {
@@ -35,14 +35,14 @@ const { stats } = Astro.props as Props;
   }
   .sr__n {
     font-family: var(--font-display);
-    font-size: clamp(2.2rem, 3vw, 2.9rem);
+    font-size: var(--text-fluid-35-46);
     font-weight: 700;
     line-height: 1;
     color: var(--color-dark);
     font-variant-numeric: tabular-nums;
   }
   .sr__label { margin-top: 0.5rem; font-weight: 700; color: var(--color-dark); }
-  .sr__note { margin-top: 0.15rem; font-size: 0.84rem; color: var(--color-gray); }
+  .sr__note { margin-top: 0.15rem; font-size: .875rem; color: var(--color-gray); }
   @media (max-width: 1023px) { .sr { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; } }
   @media (max-width: 479px) { .sr__item { padding: 1rem; } }
 </style>

@@ -31,7 +31,7 @@ const { conjunto } = Astro.props;
 </div>
 
 <style>
-  .l2-guia { display: grid; grid-template-columns: minmax(16rem, .72fr) minmax(0, 1.28fr); gap: clamp(2rem, 5vw, 5rem); align-items: start; }
+  .l2-guia { display: grid; grid-template-columns: minmax(16rem, .72fr) minmax(0, 1.28fr); gap: var(--space-fluid-32-80); align-items: start; }
   .l2-guia__card { position: sticky; top: calc(var(--sticky-offset) + 1.2rem); background: var(--color-white); border: var(--border); border-top: 3px solid var(--color-primary); border-radius: var(--radius); padding: 1.7rem; box-shadow: var(--shadow); }
   .l2-guia__card h3 { margin: 0 0 .5rem; }
   .l2-guia__card p { margin: 0; color: var(--color-gray); line-height: 1.6; }
@@ -42,9 +42,9 @@ const { conjunto } = Astro.props;
   .l2-guia__dato { font-size: var(--fs-xs); }
   .l2-guia__actions { display: grid; gap: .7rem; margin-top: 1.25rem; }
   .l2-guia__actions .btn { width: 100%; }
-  .l2-prose :global(h3) { margin: 2.4rem 0 1rem; padding-top: 2.4rem; border-top: var(--border); font-family: var(--font-display); font-size: clamp(1.25rem, 1.6vw, 1.5rem); }
+  .l2-prose :global(h3) { margin: 2.4rem 0 1rem; padding-top: 2.4rem; border-top: var(--border); font-family: var(--font-display); font-size: var(--text-fluid-20-24); }
   .l2-prose :global(h3:first-child) { margin-top: 0; padding-top: 0; border-top: 0; }
-  .l2-prose :global(h4) { margin: 1.5rem 0 .55rem; color: var(--color-primary); font-size: .78rem; font-weight: 800; letter-spacing: var(--tracking-wide); text-transform: uppercase; }
+  .l2-prose :global(h4) { margin: 1.5rem 0 .55rem; color: var(--color-primary); font-size: .875rem; font-weight: 800; letter-spacing: var(--tracking-wide); text-transform: uppercase; }
   .l2-prose :global(p) { max-width: 72ch; color: var(--color-gray); line-height: 1.7; }
   .l2-prose :global(ul) { list-style: none; padding: 0; max-width: 72ch; }
   .l2-prose :global(li) { position: relative; padding-left: 1rem; margin: .55rem 0; color: var(--color-gray); line-height: 1.6; }

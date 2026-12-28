@@ -13,6 +13,7 @@ meta:
   - "Tallas por usuario"
 resumen: "Kit de bombero estructural, brigadista o forestal: qué trae cada uno, modelos que surtimos, normas, cómo elegir el tuyo y los errores que encarecen la compra."
 ancla: "Kit de bombero por operación"
+relatedServices: [{"href": "/kits/", "label": "Equipo de bombero completo estructural, brigadista y forestal"}]
 categoria: "comparativas"
 fecha: 2026-10-05
 autor: "Equipo técnico LORICA"

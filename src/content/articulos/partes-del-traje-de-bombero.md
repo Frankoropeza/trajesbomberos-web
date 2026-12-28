@@ -13,6 +13,7 @@ meta:
   - "Prueba de movilidad"
 resumen: "Las partes del traje de bombero, su función dentro del equipo estructural y qué revisar en fichas, tallas e interfaces antes de comprar o reponer."
 ancla: "Partes traje de bombero"
+relatedServices: [{"href": "/trajes/estructural/chaqueton/", "label": "Chaquetón estructural para bombero de tres capas"}]
 categoria: "especificacion"
 familia: "estructural"
 fecha: 2026-09-29

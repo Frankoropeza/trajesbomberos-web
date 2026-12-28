@@ -13,6 +13,7 @@ meta:
   - "Interfaz con ERA"
 resumen: "Sköld Hero Nomex IIIA frente a Hero PBI MAX: exterior, estatus publicado, componentes del catálogo y qué solicitar en una cotización estructural."
 ancla: "Sköld Hero Nomex vs PBI Max"
+relatedServices: [{"href": "/trajes/estructural/modelos/skold-hero-nomex/", "label": "Traje de bombero estructural Sköld Hero Nomex IIIA"}]
 categoria: "comparativas"
 familia: "estructural"
 fecha: 2026-09-29

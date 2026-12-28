@@ -13,6 +13,7 @@ meta:
   - "Reposición trazable"
 resumen: "Cómo tomar medidas para un traje de bombero, qué registrar para chaquetón, pantalonera, guantes y botas, y cómo validar el conjunto en movimiento antes de ordenar."
 ancla: "Medidas para traje de bombero"
+relatedServices: [{"href": "/trajes/estructural/chaqueton/", "label": "Chaquetón estructural para bombero de tres capas"}]
 categoria: "especificacion"
 familia: "estructural"
 fecha: 2026-09-29

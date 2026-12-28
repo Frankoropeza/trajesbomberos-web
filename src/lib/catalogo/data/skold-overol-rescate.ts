@@ -24,6 +24,7 @@ export const data: { modelos: Modelo[] } = {
       'La marca ofrece acabado repelente al agua y personalización con costo adicional. Indica si necesitas bordado antes de pedir precio por lote. Disponibilidad y plazo se consultan por configuración.',
     ],
     faq: [
+      { q: '¿Dónde queda el bolsillo para radio del overol Sköld?', a: 'El bolsillo está en el pecho izquierdo. La prenda también lleva presillas para lámpara y micrófono.' },
       { q: '¿Qué cubre la referencia NFPA 2112?', a: 'Sköld la menciona para la tela y la cinta. La página del fabricante no documenta una certificación del conjunto para extricación.' },
       { q: '¿Qué debo indicar para solicitar disponibilidad?', a: 'Cantidad por talla, color, tipo de reflejante y lugar de entrega. Si requieres bordado, agrega el diseño y su ubicación.' },
     ],

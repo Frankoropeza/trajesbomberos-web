@@ -13,6 +13,7 @@ meta:
   - "Aplica a compra pública y privada"
 resumen: "El orden correcto para decidir: primero la operación, luego la familia de traje, luego el composite y hasta el final el precio. Con la tabla que usamos por teléfono y los cinco datos que hacen comparable una cotización."
 ancla: "Cómo elegir traje para bomberos"
+relatedServices: [{"href": "/trajes/estructural/", "label": "Traje de bombero estructural para ataque interior"}]
 categoria: "especificacion"
 productos:
   - "/trajes/estructural/"

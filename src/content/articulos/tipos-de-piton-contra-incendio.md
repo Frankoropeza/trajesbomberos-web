@@ -13,6 +13,7 @@ meta:
   - "NFPA 1960"
 resumen: "Tipos de pitón contra incendio: chorro sólido, niebla fija, seleccionable y automática. Cómo elegirlo por caudal, presión y reacción, y cómo mantenerlo."
 ancla: "Tipos de pitón contra incendio"
+relatedServices: [{"href": "/mangueras-y-accesorios/piton-boquilla/", "label": "Chiflón, pitón o boquilla para manguera contra incendio"}]
 categoria: "herramientas-rescate"
 fecha: 2026-10-05
 autor: "Equipo técnico LORICA"

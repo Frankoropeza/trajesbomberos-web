@@ -7,6 +7,7 @@ descRight: ["PASS, cámara térmica, lámpara, goggles y maleta requieren una pa
 meta: ["Dispositivo PASS", "Cámara térmica", "Iluminación", "Protección ocular"]
 resumen: "Accesorios para bombero: qué revisar en dispositivo PASS, cámara térmica, lámpara Streamlight Vantage, goggles ESS Striketeam XTO y maleta Romak BPS1005."
 ancla: "Accesorios para bombero"
+relatedServices: [{"href": "/accesorios/", "label": "Accesorios para bombero iluminación, protección ocular y transporte"}]
 categoria: "equipo"
 fecha: 2026-09-29
 autor: "Equipo técnico LORICA"

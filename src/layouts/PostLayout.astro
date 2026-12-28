@@ -1,4 +1,5 @@
 ---
+import Prosa from '@components/Prosa.astro';
 import { responsive, SIZES } from '@lib/img';
 // PostLayout (artículo del blog).
 // Jerarquía canónica: BaseLayout → PageLayout → PostLayout, la
@@ -132,7 +133,7 @@ const article = {
   footerCta={{ title: PRESET_CONTACTO.title, text: PRESET_CONTACTO.text, secondary: { label: 'Blog técnico de trajes para bomberos', href: '/blog/' } }}
 >
   <div class="reading-progress-global" aria-hidden="true"><span data-reading-progress-global></span></div>
-  <div class="section">
+  <div class="section post-contenido">
     <div class="container layout-grid layout-grid--post">
       <div class="layout-main">
         <article id="articulo" class="post">
@@ -153,7 +154,7 @@ const article = {
           )}
 
           <div class="prosa">
-            <Content />
+            <Prosa contenido={Content} />
           </div>
 
           {ENLACE_DIRECTORIO_POSTS.has(post.id) && <EnlaceDirectorio />}
@@ -173,9 +174,7 @@ const article = {
               <a class="btn btn--wa" href="#preguntas">
                 Preguntas frecuentes sobre equipo para bomberos
               </a>
-              {d.familia && (
-                <a class="btn btn--ghost" href={`/trajes/${d.familia}/`}>Cotizar {familiaPorSlug(d.familia)?.nombreWa.toLowerCase() ?? 'trajes para bomberos'}</a>
-              )}
+              {d.relatedServices.map(({ href, label }) => <a class="btn btn--ghost" href={href}>{label}</a>)}
             </div>
           </div>
           <aside class="post__author" aria-label="Autoría">
@@ -205,6 +204,7 @@ const article = {
   {faqs.length > 0 && (
     <section class="section" id="preguntas" aria-label="Preguntas frecuentes del artículo">
       <div class="container">
+        <h2>Preguntas frecuentes sobre {d.title}</h2>
         <FAQWithContact items={faqs} asunto={d.title} />
       </div>
     </section>
@@ -247,12 +247,14 @@ const article = {
 </PageLayout>
 
 <style>
+  .post-contenido { padding-bottom: 0; }
+  #preguntas h2 { margin: 0 0 var(--space-md); }
   .post { min-width: 0; container: post / inline-size; }
 
   .post__fin {
     display: grid;
     gap: 1rem;
-    margin-top: clamp(2.5rem, 4vw, 3.6rem);
+    margin-top: var(--space-fluid-40-58);
   }
   @container post (min-width: 760px) {
     .post__fin { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); align-items: stretch; }}
@@ -267,7 +269,7 @@ const article = {
     margin: 0 0 2rem;
     padding-bottom: 1.1rem;
     border-bottom: var(--border);
-    font-size: 0.78rem;
+    font-size: .875rem;
     color: var(--color-gray);
     font-weight: 600;
   }
@@ -277,14 +279,14 @@ const article = {
     letter-spacing: var(--tracking-wide);
     color: var(--color-primary);
     text-decoration: none;
-    font-size: 0.75rem;
+    font-size: .875rem;
   }
   .post__cat:hover { text-decoration: underline; }
   .post__dot { color: var(--color-gray-light); }
 
   .post__cierre {
     margin: 0;
-    padding: clamp(1.5rem, 2.4vw, 2.2rem);
+    padding: var(--space-fluid-24-35);
     background: var(--color-light);
     border: var(--border);
     border-left: 3px solid var(--color-primary);
@@ -292,7 +294,7 @@ const article = {
   }
   .post__cover { margin: 0 0 2rem; }
   .post__cover img { width: 100%; aspect-ratio: 21 / 9; object-fit: cover; border: var(--border); border-radius: var(--radius-lg); }
-  .post__cover figcaption { margin-top: 0.55rem; color: var(--color-gray); font-size: 0.8rem; line-height: 1.45; }
+  .post__cover figcaption { margin-top: 0.55rem; color: var(--color-gray); font-size: .875rem; line-height: 1.45; }
   .post__cierre-t { margin: 0 0 0.4rem; font-weight: 800; font-size: 1.05rem; }
   .post__cierre-p { margin: 0 0 1.2rem; color: var(--color-gray); font-size: 0.92rem; }
   .post__cierre-cta { display: flex; flex-wrap: wrap; gap: 0.7rem; }

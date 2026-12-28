@@ -13,6 +13,7 @@ meta:
   - "Diferencia de 3 a 5 veces en precio"
   - "Se decide por análisis de riesgo"
 resumen: "En qué se diferencian de verdad, qué exige la NOM-002-STPS-2010 a una brigada industrial y cómo saber cuál corresponde a tu riesgo antes de pedir tres cotizaciones que no se pueden comparar."
+relatedServices: [{"href": "/trajes/brigadista/", "label": "Traje de bombero brigadista completo para brigada industrial"}]
 categoria: "comparativas"
 familia: "brigadista"
 productos:

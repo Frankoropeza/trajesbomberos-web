@@ -12,7 +12,7 @@
 //   · Cualquier otro cambio (layouts, componentes, datos del catálogo, estilos)
 //     afecta a todas las páginas → se envía el sitemap completo.
 // La clave pública vive en /public/<KEY>.txt, como exige el protocolo.
-import { execSync } from 'node:child_process';
+import { execFileSync } from 'node:child_process';
 
 const HOST = 'trajesbomberos.com';
 const SITE = `https://${HOST}`;
@@ -21,7 +21,7 @@ const before = process.env.BEFORE && !/^0+$/.test(process.env.BEFORE) ? process.
 
 function changedFiles() {
   try {
-    return execSync(`git diff --name-only ${before} HEAD`, { encoding: 'utf8' }).split('\n').filter(Boolean);
+    return execFileSync('git', ['diff', '--name-only', '--end-of-options', before, 'HEAD', '--'], { encoding: 'utf8' }).split('\n').filter(Boolean);
   } catch {
     return null; // historial insuficiente → se trata como cambio global
   }
