@@ -43,3 +43,6 @@
     min-height: 44px;
   }
 }
+
+/* Una ruta o clave larga se parte antes de ensanchar la página. */
+code { overflow-wrap: anywhere; }
