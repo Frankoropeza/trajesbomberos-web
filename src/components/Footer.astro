@@ -2,6 +2,7 @@
 // Footer en seis zonas: CTA, catálogo, empresa y soporte, normas, legales y
 // acento. Las rutas internas se validan antes de renderizar; BaseLayout emite
 // el JSON-LD, por lo que este componente no añade datos estructurados.
+import CreditoWeb from './CreditoWeb.astro';
 import { CONTACT, EMPRESA, FOOTER, SOCIAL, MARCA, SITE, WA_MESSAGES, type FooterColumn, type FooterLink, DIRECCION } from '@config/site';
 import { rutaExiste } from '@lib/rutas';
 import { waUrl, telUrl } from '@lib/wa';
@@ -116,7 +117,7 @@ const secondary = cta?.secondary && rutaExiste(cta.secondary.href) ? cta.seconda
   <!-- Zona 5 · Legales -->
   <div class="fbottom footer__bottom">
     <div class="container fbottom__inner">
-      <p>© {year} {EMPRESA.razonSocial ?? SITE.legalName}. Todos los derechos reservados. <span aria-hidden="true">·</span> Presencia en los 32 estados de México</p>
+      <p>© {year} {EMPRESA.razonSocial ?? SITE.legalName}. Todos los derechos reservados. <span aria-hidden="true">·</span> Presencia en los 32 estados de México <CreditoWeb /></p>
       <nav aria-label="Enlaces legales">{legales.map((link) => <a href={link.href}>{link.label}</a>)}</nav>
     </div>
   </div>
