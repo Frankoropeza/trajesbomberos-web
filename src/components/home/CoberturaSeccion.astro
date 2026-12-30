@@ -10,7 +10,7 @@ import SectionHeading from '../SectionHeading.astro';
         'La propuesta identifica la configuración y las tallas de cada partida. Las condiciones de entrega quedan por escrito.']} />
     <h3>Directorio de estaciones por entidad</h3>
     <div class="regiones">
-      {REGIONES.map(region => <details>
+      {REGIONES.map(region => <details data-grupo-movil="h4">
         <summary>{region.nombre}</summary>
         <ul>{estadosDeRegion(region.slug).map(estado => <li><a href={rutaEstado(estado.slug)}>{estado.nombre}</a></li>)}</ul>
       </details>)}
