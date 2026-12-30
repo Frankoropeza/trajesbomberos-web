@@ -8,7 +8,7 @@ export const data: { modelos: Modelo[] } = {
     marca: 'Sköld',
     fabricante: 'Sköld Safety',
     nombre: 'Overol de rescate',
-    title: 'Overol de rescate Sköld | Configuración y cotización',
+    title: 'Overol de rescate Sköld para bombero',
     description: 'Consulta las opciones del overol de rescate Sköld: cinta reflejante, porta radio, bolsas cargo y personalización. Solicita disponibilidad por talla y color.',
     material: 'Tela ignífuga con costuras de hilo Kevlar',
     estatusNorma: 'materiales',
