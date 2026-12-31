@@ -18,6 +18,7 @@ import Aviso911 from '@components/directorio/Aviso911.astro';
 import BotonesConteo from '@components/directorio/BotonesConteo.astro';
 import EstacionCard from '@components/directorio/EstacionCard.astro';
 import StatsRow from '@components/directorio/StatsRow.astro';
+import BannerLateral from '@components/BannerLateral.astro';
 import DirectorioSidebar from '@components/directorio/DirectorioSidebar.astro';
 import DataTable from '@components/directorio/DataTable.astro';
 import { tilesEquipo } from '@lib/directorio-equipo';
@@ -248,6 +249,7 @@ const ley = leyPC(e.slug);
             />
           </div>
         </section>
+        <BannerLateral apilaHasta={9999} />
       </div>
 
       <DirectorioSidebar e={e} pageIndex={menuItems} />

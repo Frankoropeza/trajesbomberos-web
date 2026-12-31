@@ -1,4 +1,5 @@
 ---
+import BannerLateral from './BannerLateral.astro';
 import { responsive, SIZES } from '@lib/img';
 // BlogSidebar: columna de apoyo del blog, sin scroll propio.
 //  · indice / categoria → Buscar, Guías esenciales, Temas, comprador,
@@ -112,6 +113,8 @@ const toc = esArticulo ? headings.filter((heading) => heading.depth === 2) : [];
       </ul>
     </nav>
   )}
+
+  {variant === 'articulo' && <BannerLateral />}
 
   <!-- Temas del blog. -->
   {!esArticulo && (

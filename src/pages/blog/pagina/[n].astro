@@ -7,6 +7,7 @@ import type { GetStaticPaths } from 'astro';
 import PageLayout from '@layouts/PageLayout.astro';
 import SectionHeading from '@components/SectionHeading.astro';
 import BlogListado from '@components/blog/BlogListado.astro';
+import BannerLateral from '@components/BannerLateral.astro';
 import BlogSidebar from '@components/BlogSidebar.astro';
 import { PRESET_CONTACTO } from '@lib/cta-presets';
 import { SITE, BLOG_CATEGORIES } from '@config/site';
@@ -85,6 +86,7 @@ const menuItems = [
           base="/blog/"
           ask
         />
+        <BannerLateral apilaHasta={9999} />
       </div>
       <BlogSidebar variant="indice" visiblePostIds={pagina.posts.map((post) => post.id)} />
     </div>

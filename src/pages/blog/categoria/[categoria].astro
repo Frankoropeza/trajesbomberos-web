@@ -7,6 +7,7 @@ import type { GetStaticPaths } from 'astro';
 import PageLayout from '@layouts/PageLayout.astro';
 import SectionHeading from '@components/SectionHeading.astro';
 import BlogListado from '@components/blog/BlogListado.astro';
+import BannerLateral from '@components/BannerLateral.astro';
 import BlogSidebar from '@components/BlogSidebar.astro';
 import { PRESET_CONTACTO } from '@lib/cta-presets';
 import { SITE, BLOG_CATEGORIES } from '@config/site';
@@ -89,6 +90,7 @@ const menuItems = [
           </section>
         )}
         <p class="volver"><a href="/blog/">← Blog técnico de trajes para bomberos</a></p>
+        <BannerLateral apilaHasta={9999} />
       </div>
       <BlogSidebar variant="categoria" visiblePostIds={pagina.posts.map((post) => post.id)} />
     </div>

@@ -5,6 +5,7 @@
 // de contacto. Sticky en desktop; en móvil se apila arriba del
 // contenido para que el usuario vea primero por dónde moverse.
 // Data-driven desde site.ts (SSoT). Regla D4: waUrl para WhatsApp.
+import BannerLateral from './BannerLateral.astro';
 import { PRODUCT_CATEGORIES, CONTACT, WA_MESSAGES } from '@config/site';
 import { waUrl } from '@lib/wa';
 import { PIEZAS } from '@lib/piezas';
@@ -81,6 +82,8 @@ const RECURSOS = [
       ))}
     </ul>
   </nav>
+
+  <BannerLateral />
 
   {articulos.length > 0 && (
     <nav class="sb-block" aria-label="Artículos del blog">
